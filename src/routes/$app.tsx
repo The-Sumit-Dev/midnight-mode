@@ -51,20 +51,22 @@ function WorkspacePage() {
         </div>
       ) : (
         <div className="p-6 md:p-8">
-          <BlurFade delay={0.05}>
-            <div className="flex items-center gap-2.5">
-              <item.icon className="w-7 h-7 md:w-8 md:h-8" />
-              <div className="relative inline-block pb-3 pr-2">
-                <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-foreground">
-                  {item.title}
-                </h1>
-                <ZigzagUnderline
-                  className="absolute bottom-0 left-0 w-[calc(100%-0.5rem)] h-[7px] overflow-visible text-primary"
-                  delay={0.7}
-                />
+          {app !== "users" && (
+            <BlurFade delay={0.05}>
+              <div className="flex items-center gap-2.5">
+                <item.icon className="w-7 h-7 md:w-8 md:h-8" />
+                <div className="relative inline-block pb-3 pr-2">
+                  <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-foreground">
+                    {item.title}
+                  </h1>
+                  <ZigzagUnderline
+                    className="absolute bottom-0 left-0 w-[calc(100%-0.5rem)] h-[7px] overflow-visible text-primary"
+                    delay={0.7}
+                  />
+                </div>
               </div>
-            </div>
-          </BlurFade>
+            </BlurFade>
+          )}
           {app !== "users" && app !== "cookies" && (
             <BlurFade delay={0.18}>
               <p className="mt-2 text-[15px] font-medium text-foreground/70">

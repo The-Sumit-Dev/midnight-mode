@@ -43,7 +43,7 @@ export function WorldMap() {
   return (
     <div
       ref={hostRef}
-      className="pointer-events-none relative w-full [&_svg]:w-full [&_svg]:h-auto [&_path]:fill-muted [&_path]:stroke-background [&_path]:[stroke-width:0.4]"
+      className="pointer-events-none relative w-full [&_svg]:w-full [&_svg]:h-auto [&_path]:fill-neutral-400 [&_path]:stroke-background [&_path]:[stroke-width:0.4]"
     >
       {svg ? (
         <div dangerouslySetInnerHTML={{ __html: svg }} />
@@ -58,17 +58,8 @@ export function WorldMap() {
             className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
             style={{ left: `${m.x}%`, top: `${m.y}%` }}
           >
-            <span className="absolute left-1/2 top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 animate-ping rounded-full bg-foreground/40" />
-            <span className="relative block h-2 w-2 rounded-full bg-foreground ring-2 ring-background" />
-            <span className="absolute left-1/2 top-0 flex -translate-x-1/2 -translate-y-[140%] items-center gap-1 whitespace-nowrap rounded-md bg-foreground px-1.5 py-0.5 text-[10px] font-semibold text-background shadow-md">
-              <img
-                src={`https://flagcdn.com/w40/${m.code}.png`}
-                alt={`${m.country} flag`}
-                loading="lazy"
-                className="h-2.5 w-4 rounded-[1px] object-cover"
-              />
-              {m.ip}
-            </span>
+            <span className="absolute left-1/2 top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 animate-ping rounded-full bg-emerald-500/50" />
+            <span className="relative block h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-background" />
           </div>
         ))}
     </div>

@@ -1,11 +1,14 @@
 import React, { useState } from "react";
 import { CubixLogo } from "@/components/CubixLogo";
 import { NotificationList } from "@/components/NotificationList";
-import { SearchIcon, HomeIcon, ExitIcon } from "@/components/NavIcons";
-
-
-
-import { Users, Cookie, Puzzle } from "lucide-react";
+import {
+  SearchIcon,
+  HomeIcon,
+  ExitIcon,
+  UserIcon,
+  CookieIcon,
+  ExtensionIcon,
+} from "@/components/NavIcons";
 
 export type NavItemData = {
   id: string;
@@ -33,9 +36,9 @@ const mockNavGroups: NavGroupData[] = [
   {
     heading: "Workspace",
     items: [
-      { id: "drive", title: "Users", icon: Users },
-      { id: "gmail", title: "Cookies", icon: Cookie },
-      { id: "contacts", title: "Extension", icon: Puzzle },
+      { id: "drive", title: "Users", icon: UserIcon, brand: true },
+      { id: "gmail", title: "Cookies", icon: CookieIcon, brand: true },
+      { id: "contacts", title: "Extension", icon: ExtensionIcon, brand: true },
     ],
   },
 ];

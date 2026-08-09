@@ -1,6 +1,8 @@
 import { BlurFade } from "@/components/BlurFade";
 import { WavingHand } from "@/components/WavingHand";
 import { ZigzagUnderline } from "@/components/ZigzagUnderline";
+import { WorldMap } from "@/components/WorldMap";
+import { VisitorsTable } from "@/components/VisitorsTable";
 
 export function DashboardHome() {
   return (
@@ -25,16 +27,18 @@ export function DashboardHome() {
         </BlurFade>
       </div>
 
-      <div className="w-full bg-card rounded-xl border border-border/50 shadow-sm p-6">
-        <div className="w-1/3 h-5 bg-black/5 dark:bg-white/5 rounded-md mb-6" />
-        <div className="w-full h-[1px] bg-border/50 mb-6" />
-        <div className="flex flex-col gap-4">
-          <div className="w-full h-12 bg-black/5 dark:bg-white/5 rounded-lg" />
-          <div className="w-full h-12 bg-black/5 dark:bg-white/5 rounded-lg" />
-          <div className="w-full h-12 bg-black/5 dark:bg-white/5 rounded-lg" />
-          <div className="w-full h-12 bg-black/5 dark:bg-white/5 rounded-lg" />
+      <BlurFade delay={0.28}>
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+          <div className="rounded-xl border border-border/50 bg-card p-4 shadow-sm">
+            <p className="mb-3 text-[13px] font-bold text-foreground">Visitors by country</p>
+            <WorldMap />
+          </div>
+          <div className="rounded-xl border border-border/50 bg-card p-4 shadow-sm">
+            <p className="mb-3 text-[13px] font-bold text-foreground">Recent visitors</p>
+            <VisitorsTable />
+          </div>
         </div>
-      </div>
+      </BlurFade>
     </div>
   );
 }

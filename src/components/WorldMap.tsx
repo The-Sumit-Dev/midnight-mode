@@ -1,20 +1,21 @@
 import { useEffect, useRef, useState } from "react";
 import worldAsset from "@/assets/world.svg.asset.json";
 
-// Positions derived from the map's geoViewBox (equirectangular projection),
-// one dot per IP in the recent users table.
+// One dot per IP in the recent users table. Positions are resolved from the
+// map's own country shapes (ISO-2 path ids), so each dot lands on its country.
 const markers = [
-  { code: "in", country: "India", ip: "103.216.82.15", x: 68.97, y: 44.33 },
-  { code: "us", country: "United States", ip: "185.199.108.25", x: 19.61, y: 30.82 },
-  { code: "de", country: "Germany", ip: "51.68.23.156", x: 49.92, y: 22.8 },
-  { code: "br", country: "Brazil", ip: "187.124.45.67", x: 32.29, y: 66.08 },
-  { code: "fr", country: "France", ip: "152.88.196.13", x: 47.7, y: 26.04 },
-  { code: "jp", country: "Japan", ip: "202.14.88.201", x: 85.49, y: 33.36 },
+  { code: "in", iso: "IN", ip: "103.216.82.15" },
+  { code: "us", iso: "US", ip: "185.199.108.25", ax: 0.62, ay: 0.72 },
+  { code: "de", iso: "DE", ip: "51.68.23.156" },
+  { code: "br", iso: "BR", ip: "187.124.45.67" },
+  { code: "fr", iso: "FR", ip: "152.88.196.13", ax: 0.55, ay: 0.35 },
+  { code: "jp", iso: "JP", ip: "202.14.88.201" },
 ];
 
 export function WorldMap() {
   const hostRef = useRef<HTMLDivElement>(null);
   const [svg, setSvg] = useState<string>("");
+  const [points, setPoints] = useState<Record<string, { x: number; y: number }>>({});
 
   useEffect(() => {
     let active = true;
@@ -35,11 +36,35 @@ export function WorldMap() {
     const el = host.querySelector("svg");
     if (el) {
       el.setAttribute("width", "100%");
-      el.setAttribute("height", "100%");
+      el.removeAttribute("height");
       if (!el.getAttribute("viewBox")) el.setAttribute("viewBox", "0 0 1009.6727 665.96301");
       el.setAttribute("preserveAspectRatio", "xMidYMid meet");
       el.classList.add("w-full", "h-auto");
     }
+
+    const measure = () => {
+      const hostRect = host.getBoundingClientRect();
+      if (!hostRect.width || !hostRect.height) return;
+      const next: Record<string, { x: number; y: number }> = {};
+      for (const m of markers) {
+        const shape = host.querySelector(`#${m.iso}`);
+        if (!shape) continue;
+        const r = (shape as SVGGraphicsElement).getBoundingClientRect();
+        if (!r.width || !r.height) continue;
+        const ax = m.ax ?? 0.5;
+        const ay = m.ay ?? 0.5;
+        next[m.code] = {
+          x: ((r.left - hostRect.left + r.width * ax) / hostRect.width) * 100,
+          y: ((r.top - hostRect.top + r.height * ay) / hostRect.height) * 100,
+        };
+      }
+      setPoints(next);
+    };
+
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(host);
+    return () => ro.disconnect();
   }, [svg]);
 
   return (
@@ -54,16 +79,21 @@ export function WorldMap() {
       )}
 
       {svg &&
-        markers.map((m) => (
+        markers.map((m) => {
+          const p = points[m.code];
+          if (!p) return null;
+          return (
           <div
             key={m.code}
             className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
-            style={{ left: `${m.x}%`, top: `${m.y}%` }}
+            style={{ left: `${p.x}%`, top: `${p.y}%` }}
+            title={m.ip}
           >
             <span className="absolute left-1/2 top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 animate-ping rounded-full bg-orange-500/50" />
             <span className="relative block h-2 w-2 rounded-full bg-orange-500 ring-2 ring-background" />
           </div>
-        ))}
+          );
+        })}
     </div>
   );
 }

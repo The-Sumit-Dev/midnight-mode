@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { WorkspaceShell } from "@/components/WorkspaceShell";
 import Loader from "@/components/kokonutui/loader";
 import { navItems, workspaceIds } from "@/components/SidebarNav";
-import { ContactsTable } from "@/components/ContactsTable";
+import { DevicesTable } from "@/components/DevicesTable";
 import { GmailList } from "@/components/GmailList";
 import { BlurFade } from "@/components/BlurFade";
 import { ZigzagUnderline } from "@/components/ZigzagUnderline";
@@ -75,7 +75,7 @@ function WorkspacePage() {
 
           <div className="mt-8">
             {app === "users" ? (
-              <ContactsTable />
+              <DevicesTable />
             ) : app === "cookies" ? (
               <GmailList />
             ) : (

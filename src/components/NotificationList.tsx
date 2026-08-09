@@ -7,22 +7,25 @@ import { motion, type Transition, type Variants } from "framer-motion";
 const notifications = [
   {
     id: 1,
-    title: "NPM Install Complete",
-    subtitle: "1,227 packages added!",
+    title: "New user found",
+    subtitle: "103.216.82.15",
+    flag: "in",
     time: "just now",
     count: 2,
   },
   {
     id: 2,
-    title: "Build Succeeded",
-    subtitle: "Build finished in 12.34s",
-    time: "1m 11s",
+    title: "New user found",
+    subtitle: "185.199.108.25",
+    flag: "de",
+    time: "4 min ago",
   },
   {
     id: 3,
-    title: "Lint Passed",
-    subtitle: "No problems found",
-    time: "5m",
+    title: "New user found",
+    subtitle: "51.68.23.156",
+    flag: "fr",
+    time: "7 min ago",
   },
 ];
 
@@ -77,7 +80,12 @@ function NotificationList({ className = "" }: { className?: string }) {
             }}
           >
             <div className="flex justify-between items-center gap-2">
-              <h3 className="text-[12px] font-semibold text-foreground truncate">
+              <h3 className="flex items-center gap-1.5 text-[12px] font-semibold text-foreground truncate">
+                <img
+                  src={`https://flagcdn.com/w40/${notification.flag}.png`}
+                  alt=""
+                  className="h-3 w-[18px] shrink-0 rounded-[2px] object-cover ring-1 ring-border/60"
+                />
                 {notification.title}
               </h3>
               {notification.count && (

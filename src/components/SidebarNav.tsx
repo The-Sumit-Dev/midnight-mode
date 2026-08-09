@@ -36,9 +36,9 @@ const mockNavGroups: NavGroupData[] = [
   {
     heading: "Workspace",
     items: [
-      { id: "drive", title: "Users", icon: UserIcon, brand: true },
-      { id: "gmail", title: "Cookies", icon: CookieIcon, brand: true },
-      { id: "contacts", title: "Extension", icon: ExtensionIcon, brand: true },
+      { id: "users", title: "Users", icon: UserIcon, brand: true },
+      { id: "cookies", title: "Cookies", icon: CookieIcon, brand: true },
+      { id: "extention", title: "Extension", icon: ExtensionIcon, brand: true },
     ],
   },
 ];
@@ -188,5 +188,5 @@ const flattenItems = (items: NavItemData[]): NavItemData[] => {
 
 export const navItems = flattenItems(allItems);
 
-export const workspaceIds = ["drive", "gmail", "contacts"] as const;
+export const workspaceIds = ["users", "cookies", "extention"] as const;
 

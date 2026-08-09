@@ -1,13 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import worldAsset from "@/assets/world.svg.asset.json";
 
+// Positions derived from the map's geoViewBox (equirectangular projection),
+// one dot per IP in the recent users table.
 const markers = [
-  { code: "in", country: "India", ip: "103.216.82.15", x: 69.5, y: 47 },
-  { code: "us", country: "United States", ip: "185.199.108.25", x: 20, y: 35 },
-  { code: "de", country: "Germany", ip: "51.68.23.156", x: 50.5, y: 27.5 },
-  { code: "br", country: "Brazil", ip: "187.124.45.67", x: 33, y: 64 },
-  { code: "fr", country: "France", ip: "152.88.196.13", x: 47.5, y: 30.5 },
-  { code: "jp", country: "Japan", ip: "202.14.88.201", x: 84, y: 37 },
+  { code: "in", country: "India", ip: "103.216.82.15", x: 68.97, y: 44.33 },
+  { code: "us", country: "United States", ip: "185.199.108.25", x: 19.61, y: 30.82 },
+  { code: "de", country: "Germany", ip: "51.68.23.156", x: 49.92, y: 22.8 },
+  { code: "br", country: "Brazil", ip: "187.124.45.67", x: 32.29, y: 66.08 },
+  { code: "fr", country: "France", ip: "152.88.196.13", x: 47.7, y: 26.04 },
+  { code: "jp", country: "Japan", ip: "202.14.88.201", x: 85.49, y: 33.36 },
 ];
 
 export function WorldMap() {
@@ -58,8 +60,8 @@ export function WorldMap() {
             className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
             style={{ left: `${m.x}%`, top: `${m.y}%` }}
           >
-            <span className="absolute left-1/2 top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 animate-ping rounded-full bg-emerald-500/50" />
-            <span className="relative block h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-background" />
+            <span className="absolute left-1/2 top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 animate-ping rounded-full bg-orange-500/50" />
+            <span className="relative block h-2 w-2 rounded-full bg-orange-500 ring-2 ring-background" />
           </div>
         ))}
     </div>

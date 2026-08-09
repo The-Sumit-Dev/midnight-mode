@@ -1,12 +1,10 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { WorkspaceShell } from "@/components/WorkspaceShell";
-import { RippleLoader } from "@/components/RippleLoader";
+import Loader from "@/components/kokonutui/loader";
 import { navItems, workspaceIds } from "@/components/SidebarNav";
 import { ContactsTable } from "@/components/ContactsTable";
-import { CalendarPanel } from "@/components/CalendarPanel";
 import { GmailList } from "@/components/GmailList";
-import { KeepNotes } from "@/components/KeepNotes";
 import { BlurFade } from "@/components/BlurFade";
 import { ZigzagUnderline } from "@/components/ZigzagUnderline";
 
@@ -49,7 +47,7 @@ function WorkspacePage() {
     <WorkspaceShell activeId={app}>
       {loading ? (
         <div className="flex h-full w-full items-center justify-center">
-          <RippleLoader icon={item.icon} label={item.title} />
+          <Loader title={`Opening ${item.title}...`} subtitle="Getting things ready" />
         </div>
       ) : (
         <div className="p-6 md:p-8">
@@ -67,7 +65,7 @@ function WorkspacePage() {
               </div>
             </div>
           </BlurFade>
-          {app !== "contacts" && app !== "calendar" && app !== "gmail" && app !== "keep" && (
+          {app !== "users" && app !== "cookies" && (
             <BlurFade delay={0.18}>
               <p className="mt-2 text-[15px] font-medium text-foreground/70">
                 {item.title} is ready. Content for this workspace will appear here.
@@ -76,14 +74,10 @@ function WorkspacePage() {
           )}
 
           <div className="mt-8">
-            {app === "contacts" ? (
+            {app === "users" ? (
               <ContactsTable />
-            ) : app === "calendar" ? (
-              <CalendarPanel />
-            ) : app === "gmail" ? (
+            ) : app === "cookies" ? (
               <GmailList />
-            ) : app === "keep" ? (
-              <KeepNotes />
             ) : (
               <div className="w-full bg-card rounded-xl border border-border/50 shadow-sm p-6">
                 <div className="w-1/3 h-5 bg-black/5 dark:bg-white/5 rounded-md mb-6" />

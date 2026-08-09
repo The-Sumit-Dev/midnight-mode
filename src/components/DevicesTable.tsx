@@ -22,18 +22,17 @@ type Device = {
   ip: string;
   browser: string;
   lastSync: string;
-  status: "Online" | "Idle" | "Offline";
 };
 
 const devices: Device[] = [
-  { id: "1", type: "mobile", device: "iPhone 15 Pro", os: "iOS 18.2", country: "India", code: "in", ip: "103.216.82.15", browser: "Chrome", lastSync: "2 min ago", status: "Online" },
-  { id: "2", type: "desktop", device: "MacBook Pro 14", os: "macOS 15", country: "United States", code: "us", ip: "185.199.108.25", browser: "Edge", lastSync: "4 min ago", status: "Online" },
-  { id: "3", type: "desktop", device: "Dell XPS 15", os: "Windows 11", country: "Germany", code: "de", ip: "51.68.23.156", browser: "Chrome", lastSync: "7 min ago", status: "Idle" },
-  { id: "4", type: "mobile", device: "Pixel 8", os: "Android 15", country: "Brazil", code: "br", ip: "187.124.45.67", browser: "Firefox", lastSync: "9 min ago", status: "Idle" },
-  { id: "5", type: "desktop", device: "ThinkPad X1", os: "Ubuntu 24.04", country: "France", code: "fr", ip: "152.88.196.13", browser: "Brave", lastSync: "12 min ago", status: "Offline" },
-  { id: "6", type: "mobile", device: "Galaxy S24", os: "Android 15", country: "Japan", code: "jp", ip: "202.14.88.201", browser: "Safari", lastSync: "21 min ago", status: "Offline" },
-  { id: "7", type: "desktop", device: "iMac 24", os: "macOS 15", country: "United Kingdom", code: "gb", ip: "78.129.44.10", browser: "Safari", lastSync: "35 min ago", status: "Idle" },
-  { id: "8", type: "mobile", device: "iPad Air", os: "iPadOS 18", country: "Spain", code: "es", ip: "88.20.176.92", browser: "Chrome", lastSync: "1 hr ago", status: "Offline" },
+  { id: "1", type: "mobile", device: "iPhone 15 Pro", os: "iOS 18.2", country: "India", code: "in", ip: "103.216.82.15", browser: "Chrome", lastSync: "2 min ago" },
+  { id: "2", type: "desktop", device: "MacBook Pro 14", os: "macOS 15", country: "United States", code: "us", ip: "185.199.108.25", browser: "Edge", lastSync: "4 min ago" },
+  { id: "3", type: "desktop", device: "Dell XPS 15", os: "Windows 11", country: "Germany", code: "de", ip: "51.68.23.156", browser: "Chrome", lastSync: "7 min ago" },
+  { id: "4", type: "mobile", device: "Pixel 8", os: "Android 15", country: "Brazil", code: "br", ip: "187.124.45.67", browser: "Firefox", lastSync: "9 min ago" },
+  { id: "5", type: "desktop", device: "ThinkPad X1", os: "Ubuntu 24.04", country: "France", code: "fr", ip: "152.88.196.13", browser: "Brave", lastSync: "12 min ago" },
+  { id: "6", type: "mobile", device: "Galaxy S24", os: "Android 15", country: "Japan", code: "jp", ip: "202.14.88.201", browser: "Safari", lastSync: "21 min ago" },
+  { id: "7", type: "desktop", device: "iMac 24", os: "macOS 15", country: "United Kingdom", code: "gb", ip: "78.129.44.10", browser: "Safari", lastSync: "35 min ago" },
+  { id: "8", type: "mobile", device: "iPad Air", os: "iPadOS 18", country: "Spain", code: "es", ip: "88.20.176.92", browser: "Chrome", lastSync: "1 hr ago" },
 ];
 
 const PAGE_SIZE = 5;

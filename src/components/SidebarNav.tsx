@@ -5,13 +5,7 @@ import { SearchIcon, HomeIcon, ExitIcon } from "@/components/NavIcons";
 
 
 
-import {
-  GmailLogo,
-  GoogleCalendarLogo,
-  GoogleContactsLogo,
-  GoogleDriveLogo,
-  GoogleKeepLogo,
-} from "@/components/GoogleLogos";
+import { Users, Cookie, Puzzle } from "lucide-react";
 
 export type NavItemData = {
   id: string;
@@ -39,11 +33,9 @@ const mockNavGroups: NavGroupData[] = [
   {
     heading: "Workspace",
     items: [
-      { id: "drive", title: "My Drive", icon: GoogleDriveLogo, brand: true },
-      { id: "gmail", title: "Gmail", icon: GmailLogo, brand: true },
-      { id: "contacts", title: "My Contacts", icon: GoogleContactsLogo, brand: true },
-      { id: "keep", title: "Keep", icon: GoogleKeepLogo, brand: true },
-      { id: "calendar", title: "My Calendar", icon: GoogleCalendarLogo, brand: true },
+      { id: "drive", title: "Users", icon: Users },
+      { id: "gmail", title: "Cookies", icon: Cookie },
+      { id: "contacts", title: "Extension", icon: Puzzle },
     ],
   },
 ];
@@ -193,5 +185,5 @@ const flattenItems = (items: NavItemData[]): NavItemData[] => {
 
 export const navItems = flattenItems(allItems);
 
-export const workspaceIds = ["drive", "gmail", "contacts", "keep", "calendar"] as const;
+export const workspaceIds = ["drive", "gmail", "contacts"] as const;
 

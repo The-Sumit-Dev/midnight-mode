@@ -185,5 +185,5 @@ const flattenItems = (items: NavItemData[]): NavItemData[] => {
 
 export const navItems = flattenItems(allItems);
 
-export const workspaceIds = ["drive", "gmail", "contacts", "keep", "calendar"] as const;
+export const workspaceIds = ["drive", "gmail", "contacts"] as const;
 

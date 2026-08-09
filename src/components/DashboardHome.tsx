@@ -28,13 +28,13 @@ export function DashboardHome() {
       </div>
 
       <BlurFade delay={0.28}>
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
-          <div className="rounded-xl border border-border/50 bg-card p-4 shadow-sm">
-            <p className="mb-3 text-[13px] font-bold text-foreground">Visitors by country</p>
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+          <div>
+            <p className="mb-3 text-[13px] font-bold text-foreground">Users by country</p>
             <WorldMap />
           </div>
-          <div className="rounded-xl border border-border/50 bg-card p-4 shadow-sm">
-            <p className="mb-3 text-[13px] font-bold text-foreground">Recent visitors</p>
+          <div>
+            <p className="mb-3 text-[13px] font-bold text-foreground">Recent users</p>
             <VisitorsTable />
           </div>
         </div>

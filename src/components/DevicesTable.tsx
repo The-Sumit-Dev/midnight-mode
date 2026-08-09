@@ -38,6 +38,15 @@ const devices: Device[] = [
 const PAGE_SIZE = 5;
 type SortKey = "device" | "country" | "ip" | "lastSync";
 
+function deviceLabel(d: Device) {
+  if (d.type === "desktop") return d.os;
+  const lower = d.os.toLowerCase();
+  if (lower.startsWith("android")) return "Android";
+  if (lower.startsWith("ipados")) return "iPadOS";
+  if (lower.startsWith("ios")) return "iOS";
+  return d.os;
+}
+
 export function DevicesTable() {
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: "device", desc: false });
@@ -83,11 +92,7 @@ export function DevicesTable() {
 
   return (
     <div className="rounded-xl border border-border/60 bg-card shadow-sm">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border/60 p-4">
-        <div>
-          <h2 className="text-sm font-semibold text-foreground">All devices</h2>
-          <p className="text-xs text-foreground/60">{rows.length} devices</p>
-        </div>
+      <div className="flex flex-wrap items-center justify-end gap-3 border-b border-border/60 p-4">
         <div className="relative w-full max-w-xs">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-foreground/40" />
           <Input

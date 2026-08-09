@@ -3,7 +3,9 @@ import worldAsset from "@/assets/world.svg.asset.json";
 
 // One dot per IP in the recent users table. Positions are resolved from the
 // map's own country shapes (ISO-2 path ids), so each dot lands on its country.
-const markers = [
+type Marker = { code: string; iso: string; ip: string; ax?: number; ay?: number };
+
+const markers: Marker[] = [
   { code: "in", iso: "IN", ip: "103.216.82.15" },
   { code: "us", iso: "US", ip: "185.199.108.25", ax: 0.62, ay: 0.72 },
   { code: "de", iso: "DE", ip: "51.68.23.156" },

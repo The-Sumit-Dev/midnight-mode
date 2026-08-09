@@ -1,7 +1,6 @@
 import { BlurFade } from "@/components/BlurFade";
 import { WavingHand } from "@/components/WavingHand";
 import { ZigzagUnderline } from "@/components/ZigzagUnderline";
-import { WorkspaceWidgets } from "@/components/WorkspaceWidgets";
 
 export function DashboardHome() {
   return (
@@ -25,12 +24,6 @@ export function DashboardHome() {
           <p className="mt-2 text-[15px] font-medium text-foreground/70">Nice to meet you.</p>
         </BlurFade>
       </div>
-
-      <BlurFade delay={0.26}>
-        <div className="mb-10">
-          <WorkspaceWidgets />
-        </div>
-      </BlurFade>
 
       <div className="w-full bg-card rounded-xl border border-border/50 shadow-sm p-6">
         <div className="w-1/3 h-5 bg-black/5 dark:bg-white/5 rounded-md mb-6" />

@@ -118,9 +118,6 @@ export function DevicesTable() {
                 Browser
               </TableHead>
               <SortHeader label="Last sync" sortKey="lastSync" />
-              <TableHead className="text-right text-xs font-semibold uppercase tracking-wide text-foreground/60">
-                Status
-              </TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
@@ -134,8 +131,7 @@ export function DevicesTable() {
                       <DesktopIcon className="h-5 w-5 shrink-0 text-foreground" />
                     )}
                     <div className="min-w-0">
-                      <div className="truncate text-sm font-semibold text-foreground">{d.device}</div>
-                      <div className="truncate text-xs text-foreground/60">{d.os}</div>
+                      <div className="truncate text-sm font-semibold text-foreground">{deviceLabel(d)}</div>
                     </div>
                   </div>
                 </TableCell>
@@ -153,14 +149,11 @@ export function DevicesTable() {
                 <TableCell className="font-mono text-[13px] text-foreground/80">{d.ip}</TableCell>
                 <TableCell className="text-sm text-foreground/80">{d.browser}</TableCell>
                 <TableCell className="text-sm text-foreground/60">{d.lastSync}</TableCell>
-                <TableCell className="text-right">
-                  <Badge variant={d.status === "Online" ? "default" : "secondary"}>{d.status}</Badge>
-                </TableCell>
               </TableRow>
             ))}
             {pageRows.length === 0 && (
               <TableRow>
-                <TableCell colSpan={6} className="py-10 text-center text-sm text-foreground/60">
+                <TableCell colSpan={5} className="py-10 text-center text-sm text-foreground/60">
                   No devices found.
                 </TableCell>
               </TableRow>
@@ -174,11 +167,25 @@ export function DevicesTable() {
           Page {current + 1} of {pageCount}
         </p>
         <div className="flex gap-2">
-          <Button variant="outline" size="sm" disabled={current === 0} onClick={() => setPage(current - 1)}>
-            Previous
+          <Button
+            variant="outline"
+            size="icon"
+            className="h-8 w-8"
+            disabled={current === 0}
+            onClick={() => setPage(current - 1)}
+            aria-label="Previous page"
+          >
+            <ChevronLeft className="h-4 w-4" />
           </Button>
-          <Button variant="outline" size="sm" disabled={current >= pageCount - 1} onClick={() => setPage(current + 1)}>
-            Next
+          <Button
+            variant="outline"
+            size="icon"
+            className="h-8 w-8"
+            disabled={current >= pageCount - 1}
+            onClick={() => setPage(current + 1)}
+            aria-label="Next page"
+          >
+            <ChevronRight className="h-4 w-4" />
           </Button>
         </div>
       </div>

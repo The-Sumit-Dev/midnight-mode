@@ -1,3 +1,5 @@
+const VIEWBOX = { w: 1009.6727, h: 665.96301 };
+
 import { useEffect, useRef, useState } from "react";
 import worldAsset from "@/assets/world.svg.asset.json";
 
@@ -24,7 +26,13 @@ export function WorldMap() {
     fetch(worldAsset.url)
       .then((r) => r.text())
       .then((t) => {
-        if (active) setSvg(t);
+        if (!active) return;
+        let out = t;
+        if (!/viewBox=/.test(out)) {
+          out = out.replace(/<svg\b/, `<svg viewBox="0 0 ${VIEWBOX.w} ${VIEWBOX.h}"`);
+        }
+        out = out.replace(/(<svg\b[^>]*?)\swidth="[^"]*"/, "$1").replace(/(<svg\b[^>]*?)\sheight="[^"]*"/, "$1");
+        setSvg(out);
       })
       .catch(() => {});
     return () => {
@@ -36,37 +44,22 @@ export function WorldMap() {
     const host = hostRef.current;
     if (!host || !svg) return;
     const el = host.querySelector("svg");
-    if (el) {
-      el.setAttribute("width", "100%");
-      el.removeAttribute("height");
-      if (!el.getAttribute("viewBox")) el.setAttribute("viewBox", "0 0 1009.6727 665.96301");
-      el.setAttribute("preserveAspectRatio", "xMidYMid meet");
-      el.classList.add("w-full", "h-auto");
+    if (el) el.setAttribute("preserveAspectRatio", "xMidYMid meet");
+
+    const next: Record<string, { x: number; y: number }> = {};
+    for (const m of markers) {
+      const shape = host.querySelector(`#${m.iso}`) as SVGGraphicsElement | null;
+      if (!shape || typeof shape.getBBox !== "function") continue;
+      const b = shape.getBBox();
+      if (!b.width || !b.height) continue;
+      const ax = m.ax ?? 0.5;
+      const ay = m.ay ?? 0.5;
+      next[m.code] = {
+        x: ((b.x + b.width * ax) / VIEWBOX.w) * 100,
+        y: ((b.y + b.height * ay) / VIEWBOX.h) * 100,
+      };
     }
-
-    const measure = () => {
-      const hostRect = host.getBoundingClientRect();
-      if (!hostRect.width || !hostRect.height) return;
-      const next: Record<string, { x: number; y: number }> = {};
-      for (const m of markers) {
-        const shape = host.querySelector(`#${m.iso}`);
-        if (!shape) continue;
-        const r = (shape as SVGGraphicsElement).getBoundingClientRect();
-        if (!r.width || !r.height) continue;
-        const ax = m.ax ?? 0.5;
-        const ay = m.ay ?? 0.5;
-        next[m.code] = {
-          x: ((r.left - hostRect.left + r.width * ax) / hostRect.width) * 100,
-          y: ((r.top - hostRect.top + r.height * ay) / hostRect.height) * 100,
-        };
-      }
-      setPoints(next);
-    };
-
-    measure();
-    const ro = new ResizeObserver(measure);
-    ro.observe(host);
-    return () => ro.disconnect();
+    setPoints(next);
   }, [svg]);
 
   return (

@@ -1,0 +1,1154 @@
+{
+  "anime": [
+    {
+      "style": "anime",
+      "title": "Lain Iwakura",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b2219-K3wzEOVwdUhL.png",
+      "local_path": "avatars/anime/2219_lain_iwakura.png"
+    },
+    {
+      "style": "anime",
+      "title": "Motoko Kusanagi",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b1795-vKakY5aXVyCl.jpg",
+      "local_path": "avatars/anime/1795_motoko_kusanagi.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Spike Spiegel",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b1-ChxaldmieFlQ.png",
+      "local_path": "avatars/anime/1_spike_spiegel.png"
+    },
+    {
+      "style": "anime",
+      "title": "Lelouch Lamperouge",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png",
+      "local_path": "avatars/anime/417_lelouch_lamperouge.png"
+    },
+    {
+      "style": "anime",
+      "title": "Killua Zoldyck",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
+      "local_path": "avatars/anime/27_killua_zoldyck.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Ken Kaneki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
+      "local_path": "avatars/anime/87275_ken_kaneki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Satoru Gojou",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+      "local_path": "avatars/anime/127691_satoru_gojou.png"
+    },
+    {
+      "style": "anime",
+      "title": "Makima",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png",
+      "local_path": "avatars/anime/137080_makima.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kurisu Makise",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b34470-Jw2LXZBL5R8i.png",
+      "local_path": "avatars/anime/34470_kurisu_makise.png"
+    },
+    {
+      "style": "anime",
+      "title": "Shougo Makishima",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/n69725-Seck1SZfwQiR.jpg",
+      "local_path": "avatars/anime/69725_shougo_makishima.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Rei Ayanami",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/86-cA1zL7fyls8E.jpg",
+      "local_path": "avatars/anime/86_rei_ayanami.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Guts",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b422-XTaiTuvRohsV.png",
+      "local_path": "avatars/anime/422_guts.png"
+    },
+    {
+      "style": "anime",
+      "title": "Alucard",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/n601-CVySkaFQgsPW.jpg",
+      "local_path": "avatars/anime/601_alucard.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Itachi Uchiha",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
+      "local_path": "avatars/anime/14_itachi_uchiha.png"
+    },
+    {
+      "style": "anime",
+      "title": "Zoro Roronoa",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
+      "local_path": "avatars/anime/62_zoro_roronoa.png"
+    },
+    {
+      "style": "anime",
+      "title": "Levi",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+      "local_path": "avatars/anime/45627_levi.png"
+    },
+    {
+      "style": "anime",
+      "title": "Luffy Monkey",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png",
+      "local_path": "avatars/anime/40_luffy_monkey.png"
+    },
+    {
+      "style": "anime",
+      "title": "Eren Yeager",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg",
+      "local_path": "avatars/anime/40882_eren_yeager.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Emilia",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b88572-IzTwXEHSobRs.jpg",
+      "local_path": "avatars/anime/88572_emilia.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "L Lawliet",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
+      "local_path": "avatars/anime/71_l_lawliet.png"
+    },
+    {
+      "style": "anime",
+      "title": "Mikasa Ackerman",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png",
+      "local_path": "avatars/anime/40881_mikasa_ackerman.png"
+    },
+    {
+      "style": "anime",
+      "title": "Arataka Reigen",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89334-OPj1hCzvrt7X.png",
+      "local_path": "avatars/anime/89334_arataka_reigen.png"
+    },
+    {
+      "style": "anime",
+      "title": "Maomao",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b126824-MqsCncTO1qpv.png",
+      "local_path": "avatars/anime/126824_maomao.png"
+    },
+    {
+      "style": "anime",
+      "title": "Frieren",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
+      "local_path": "avatars/anime/176754_frieren.png"
+    },
+    {
+      "style": "anime",
+      "title": "Thorfinn Karlsefni",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b10138-zOPrka0ddZOR.png",
+      "local_path": "avatars/anime/10138_thorfinn_karlsefni.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kakashi Hatake",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
+      "local_path": "avatars/anime/85_kakashi_hatake.png"
+    },
+    {
+      "style": "anime",
+      "title": "Rintarou Okabe",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b35252-DY9TW6pusqeh.png",
+      "local_path": "avatars/anime/35252_rintarou_okabe.png"
+    },
+    {
+      "style": "anime",
+      "title": "Yuuji Itadori",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
+      "local_path": "avatars/anime/127212_yuuji_itadori.png"
+    },
+    {
+      "style": "anime",
+      "title": "Mai Sakurajima",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b127222-Jh5hhP7vZ7s1.png",
+      "local_path": "avatars/anime/127222_mai_sakurajima.png"
+    },
+    {
+      "style": "anime",
+      "title": "Denji",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
+      "local_path": "avatars/anime/130102_denji.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kurapika",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
+      "local_path": "avatars/anime/28_kurapika.png"
+    },
+    {
+      "style": "anime",
+      "title": "Light Yagami",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png",
+      "local_path": "avatars/anime/80_light_yagami.png"
+    },
+    {
+      "style": "anime",
+      "title": "Shigeo Kageyama",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png",
+      "local_path": "avatars/anime/89616_shigeo_kageyama.png"
+    },
+    {
+      "style": "anime",
+      "title": "Power",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b137079-6yLEUYR3bmpr.png",
+      "local_path": "avatars/anime/137079_power.png"
+    },
+    {
+      "style": "anime",
+      "title": "Violet Evergarden",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b90169-4wr1Zehnsac8.png",
+      "local_path": "avatars/anime/90169_violet_evergarden.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kaguya Shinomiya",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b120649-NPaWaIpWy60E.png",
+      "local_path": "avatars/anime/120649_kaguya_shinomiya.png"
+    },
+    {
+      "style": "anime",
+      "title": "Edward Elric",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
+      "local_path": "avatars/anime/11_edward_elric.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Naruto Uzumaki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
+      "local_path": "avatars/anime/17_naruto_uzumaki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Tanjirou Kamado",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+      "local_path": "avatars/anime/126071_tanjirou_kamado.png"
+    },
+    {
+      "style": "anime",
+      "title": "Sakura Matou",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b500-NQrLbnBr1sDv.png",
+      "local_path": "avatars/anime/500_sakura_matou.png"
+    },
+    {
+      "style": "anime",
+      "title": "Megumi Fushiguro",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
+      "local_path": "avatars/anime/126635_megumi_fushiguro.png"
+    },
+    {
+      "style": "anime",
+      "title": "Marin Kitagawa",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b133676-kV2czE3C8Qls.png",
+      "local_path": "avatars/anime/133676_marin_kitagawa.png"
+    },
+    {
+      "style": "anime",
+      "title": "Joseph Joestar",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+      "local_path": "avatars/anime/6356_joseph_joestar.png"
+    },
+    {
+      "style": "anime",
+      "title": "Shouto Todoroki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
+      "local_path": "avatars/anime/89220_shouto_todoroki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Askeladd",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b13020-ZdiYlNmpRUNS.png",
+      "local_path": "avatars/anime/13020_askeladd.png"
+    },
+    {
+      "style": "anime",
+      "title": "Megumin",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89361-tq8PQQ4MmF0M.png",
+      "local_path": "avatars/anime/89361_megumin.png"
+    },
+    {
+      "style": "anime",
+      "title": "Rem",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b88575-Ayu8UPDA8NS6.png",
+      "local_path": "avatars/anime/88575_rem.png"
+    },
+    {
+      "style": "anime",
+      "title": "Katsuki Bakugou",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png",
+      "local_path": "avatars/anime/88892_katsuki_bakugou.png"
+    },
+    {
+      "style": "anime",
+      "title": "Osamu Dazai",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89198-qKmRTw4Y3PRC.png",
+      "local_path": "avatars/anime/89198_osamu_dazai.png"
+    },
+    {
+      "style": "anime",
+      "title": "Subaru Natsuki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b88573-F8yMTK9GhnTA.png",
+      "local_path": "avatars/anime/88573_subaru_natsuki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Gintoki Sakata",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b672-cP5VPriN67xJ.png",
+      "local_path": "avatars/anime/672_gintoki_sakata.png"
+    },
+    {
+      "style": "anime",
+      "title": "Chika Fujiwara",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b121103-UGLxT8utLPnq.png",
+      "local_path": "avatars/anime/121103_chika_fujiwara.png"
+    },
+    {
+      "style": "anime",
+      "title": "Itsuki Nakano",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b126375-dEe9IyQ9By09.png",
+      "local_path": "avatars/anime/126375_itsuki_nakano.png"
+    },
+    {
+      "style": "anime",
+      "title": "Ichigo",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b124382-bSBkjtYjJQtr.png",
+      "local_path": "avatars/anime/124382_ichigo.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kiyotaka Ayanokouji",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b123212-ewZgUQr9vvEM.png",
+      "local_path": "avatars/anime/123212_kiyotaka_ayanokouji.png"
+    },
+    {
+      "style": "anime",
+      "title": "Gon Freecss",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
+      "local_path": "avatars/anime/30_gon_freecss.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Senkuu Ishigami",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b124142-XUO1g7wRqkaT.png",
+      "local_path": "avatars/anime/124142_senkuu_ishigami.png"
+    },
+    {
+      "style": "anime",
+      "title": "Sanji",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png",
+      "local_path": "avatars/anime/305_sanji.png"
+    },
+    {
+      "style": "anime",
+      "title": "Saitama",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b73935-ON5d0mAcrItd.jpg",
+      "local_path": "avatars/anime/73935_saitama.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Miko Iino",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b125886-TQbmqAaSgBLS.png",
+      "local_path": "avatars/anime/125886_miko_iino.png"
+    },
+    {
+      "style": "anime",
+      "title": "Jin-U Seong",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png",
+      "local_path": "avatars/anime/129928_jin-u_seong.png"
+    },
+    {
+      "style": "anime",
+      "title": "Robin Nico",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
+      "local_path": "avatars/anime/61_robin_nico.png"
+    },
+    {
+      "style": "anime",
+      "title": "Kusuo Saiki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png",
+      "local_path": "avatars/anime/90107_kusuo_saiki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Ichigo Kurosaki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
+      "local_path": "avatars/anime/5_ichigo_kurosaki.png"
+    },
+    {
+      "style": "anime",
+      "title": "Asuka Langley Souryuu",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b94-d631a3Z2KPvd.png",
+      "local_path": "avatars/anime/94_asuka_langley_souryuu.png"
+    },
+    {
+      "style": "anime",
+      "title": "Hitagi Senjougahara",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg",
+      "local_path": "avatars/anime/22037_hitagi_senjougahara.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Aki Hayakawa",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
+      "local_path": "avatars/anime/137081_aki_hayakawa.png"
+    },
+    {
+      "style": "anime",
+      "title": "Zero Two",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b124381-2gAVq76HPfL2.png",
+      "local_path": "avatars/anime/124381_zero_two.png"
+    },
+    {
+      "style": "anime",
+      "title": "Izumi Miyamura",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b66173-g8eU1LGWPB8O.png",
+      "local_path": "avatars/anime/66173_izumi_miyamura.png"
+    },
+    {
+      "style": "anime",
+      "title": "Inosuke Hashibira",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg",
+      "local_path": "avatars/anime/129130_inosuke_hashibira.jpg"
+    },
+    {
+      "style": "anime",
+      "title": "Nezuko Kamado",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png",
+      "local_path": "avatars/anime/127518_nezuko_kamado.png"
+    },
+    {
+      "style": "anime",
+      "title": "Shouyou Hinata",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png",
+      "local_path": "avatars/anime/64769_shouyou_hinata.png"
+    },
+    {
+      "style": "anime",
+      "title": "Roy Mustang",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png",
+      "local_path": "avatars/anime/68_roy_mustang.png"
+    },
+    {
+      "style": "anime",
+      "title": "Yuu Ishigami",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b121102-tiQFxnSEIAwm.png",
+      "local_path": "avatars/anime/121102_yuu_ishigami.png"
+    },
+    {
+      "style": "anime",
+      "title": "Yor Forger",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b138102-ZOAu9jI2d5ke.png",
+      "local_path": "avatars/anime/138102_yor_forger.png"
+    },
+    {
+      "style": "anime",
+      "title": "Hisoka Morow",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
+      "local_path": "avatars/anime/31_hisoka_morow.png"
+    },
+    {
+      "style": "anime",
+      "title": "Armin Arlert",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png",
+      "local_path": "avatars/anime/46494_armin_arlert.png"
+    },
+    {
+      "style": "anime",
+      "title": "Joutarou Kuujou",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png",
+      "local_path": "avatars/anime/4003_joutarou_kuujou.png"
+    },
+    {
+      "style": "anime",
+      "title": "Hange Zoe",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png",
+      "local_path": "avatars/anime/71121_hange_zoe.png"
+    },
+    {
+      "style": "anime",
+      "title": "Izuku Midoriya",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png",
+      "local_path": "avatars/anime/89028_izuku_midoriya.png"
+    },
+    {
+      "style": "anime",
+      "title": "Shinobu Oshino",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b23602-Z4MDNYcoAWZu.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Zenitsu Agatsuma",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Kento Nanami",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Rimuru Tempest",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Sasuke Uchiha",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Nobara Kugisaki",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b133700-f6sOO3TcgLV6.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Anya Forger",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Maki Zenin",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Erwin Smith",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Yato",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b84677-PFmohzIXD1ud.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Rin Toosaka",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b498-lwawtSpLyATL.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Hitori Gotou",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Hachiman Hikigaya",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Koyomi Araragi",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b22036-Ed3CjwPlDLp4.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Homura Akemi",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b38005-T3NR8p2f021x.jpg",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Tobio Kageyama",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b64771-BuCVs7B8bBdh.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Giyuu Tomioka",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Artoria Pendragon",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Sukuna",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Kana Arima",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b188783-77orwP7vNuNg.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Kyouko Hori",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b66171-o2vk3689wWFK.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Yuuta Okkotsu",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Shouko Nishimiya",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b80243-RzxE51iUU5eq.png",
+      "local_path": ""
+    },
+    {
+      "style": "anime",
+      "title": "Roxy Migurdia",
+      "source": "AniList (official anime/manga character art)",
+      "url": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png",
+      "local_path": ""
+    }
+  ],
+  "hacker": [
+    {
+      "style": "hacker",
+      "title": "Egyptian Guy Fawkes Mask",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Egyptian_Guy_Fawkes_Mask.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_004_egyptian_guy_fawkes_mask.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Guy Fawkes Mask Black and White",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Guy_Fawkes_Mask_Black_and_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_005_guy_fawkes_mask_black_and_white.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Guy Fawkes Mask Image",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Guy_Fawkes_Mask_Image.jpg/960px-Guy_Fawkes_Mask_Image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_006_guy_fawkes_mask_image.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Guy fawkes mask by nacreouss-d462juf",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Guy_fawkes_mask_by_nacreouss-d462juf.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_009_guy_fawkes_mask_by_nacreouss-d462juf.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Htoo Wunna Ko Ko , Silent Slayer , Hacker , Cracker , Guy Fawkes Mask , Anonymous Mask",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Htoo_Wunna_Ko_Ko_%2C_Silent_Slayer_%2C_Hacker_%2C_Cracker_%2C_Guy_Fawkes_Mask_%2C_Anonymous_Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_011_htoo_wunna_ko_ko_silent_slayer_hacker_cr.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Alpine Linux 3.11 Xfce - English",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alpine_Linux_3.11_Xfce_-_English.png/960px-Alpine_Linux_3.11_Xfce_-_English.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_012_alpine_linux_3_11_xfce_-_english.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Alter Linux is XfceTerminal",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Alter_Linux_is_XfceTerminal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_013_alter_linux_is_xfceterminal.png"
+    },
+    {
+      "style": "hacker",
+      "title": "BunsenLabs Linux Boron terminal about - English",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/BunsenLabs_Linux_Boron_terminal_about_-_English.png/960px-BunsenLabs_Linux_Boron_terminal_about_-_English.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_014_bunsenlabs_linux_boron_terminal_about_-_.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Linux command-line. Bash. GNOME Terminal. screenshot",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linux_command-line._Bash._GNOME_Terminal._screenshot.png/960px-Linux_command-line._Bash._GNOME_Terminal._screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_015_linux_command-line_bash_gnome_terminal_s.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Nova Linux Screenshot - terminal emulator",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nova_Linux_Screenshot_-_terminal_emulator.png/960px-Nova_Linux_Screenshot_-_terminal_emulator.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_016_nova_linux_screenshot_-_terminal_emulato.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Terminal-linux-root",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Terminal-linux-root.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_017_terminal-linux-root.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Terminal-linux-ubuntu",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Terminal-linux-ubuntu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_018_terminal-linux-ubuntu.png"
+    },
+    {
+      "style": "hacker",
+      "title": "VirtualBox Kali Linux 21.01 x64 Terminal (root) GER 26 02 2021 16 59 57",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/VirtualBox_Kali_Linux_21.01_x64_Terminal_%28root%29_GER_26_02_2021_16_59_57.png/960px-VirtualBox_Kali_Linux_21.01_x64_Terminal_%28root%29_GER_26_02_2021_16_59_57.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_019_virtualbox_kali_linux_21_01_x64_terminal.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Void Linux 20210930 Xfce terminal running - English",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Void_Linux_20210930_Xfce_terminal_running_-_English.png/960px-Void_Linux_20210930_Xfce_terminal_running_-_English.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_020_void_linux_20210930_xfce_terminal_runnin.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Void Linux 20230628 alternate wallpaper xfce4-terminal running xbps - English",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Void_Linux_20230628_alternate_wallpaper_xfce4-terminal_running_xbps_-_English.png/960px-Void_Linux_20230628_alternate_wallpaper_xfce4-terminal_running_xbps_-_English.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_021_void_linux_20230628_alternate_wallpaper_.png"
+    },
+    {
+      "style": "hacker",
+      "title": "2016 Japan Nagoya 81 (33038233234)",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2016_Japan_Nagoya_81_%2833038233234%29.jpg/960px-2016_Japan_Nagoya_81_%2833038233234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_023_2016_japan_nagoya_81_33038233234.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Japan (15608018214)",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Japan_%2815608018214%29.jpg/960px-Japan_%2815608018214%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_026_japan_15608018214.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Mirrors are more fun - 30336527237",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mirrors_are_more_fun_-_30336527237.jpg/960px-Mirrors_are_more_fun_-_30336527237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_027_mirrors_are_more_fun_-_30336527237.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Neon Skyscrapers at Night",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Neon_Skyscrapers_at_Night.jpg/960px-Neon_Skyscrapers_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_028_neon_skyscrapers_at_night.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Osaka Dotonbori Ebisu Bridge",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg/960px-Osaka_Dotonbori_Ebisu_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_031_osaka_dotonbori_ebisu_bridge.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Osaka Lights - panoramio",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Osaka_Lights_-_panoramio.jpg/960px-Osaka_Lights_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_032_osaka_lights_-_panoramio.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Circuit Board (260854457)",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Circuit_Board_%28260854457%29.jpeg/960px-Circuit_Board_%28260854457%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_035_circuit_board_260854457.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Green circuit board II (2389301870)",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Green_circuit_board_II_%282389301870%29.jpg/960px-Green_circuit_board_II_%282389301870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_036_green_circuit_board_ii_2389301870.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Labyrinthine circuit board lines - Flickr - quapan",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Labyrinthine_circuit_board_lines_-_Flickr_-_quapan.jpg/960px-Labyrinthine_circuit_board_lines_-_Flickr_-_quapan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_037_labyrinthine_circuit_board_lines_-_flick.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Macro circuit board",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Macro_circuit_board.JPG/960px-Macro_circuit_board.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_045_macro_circuit_board.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "2026-04-03 Glitch art von einem Panoramavideo Vlcsnap-2026-04-03-10h49m51s567",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2026-04-03_Glitch_art_von_einem_Panoramavideo_Vlcsnap-2026-04-03-10h49m51s567.png/960px-2026-04-03_Glitch_art_von_einem_Panoramavideo_Vlcsnap-2026-04-03-10h49m51s567.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_047_2026-04-03_glitch_art_von_einem_panorama.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Glitch Art by James Connolly and Eric Pellegrino",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Glitch_Art_by_James_Connolly_and_Eric_Pellegrino.jpg/960px-Glitch_Art_by_James_Connolly_and_Eric_Pellegrino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_051_glitch_art_by_james_connolly_and_eric_pe.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Glitch art is dead 2022 logo",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Glitch_art_is_dead_2022_logo.jpg/960px-Glitch_art_is_dead_2022_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_054_glitch_art_is_dead_2022_logo.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Green.qt slippage",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Green.qt_slippage.jpg/960px-Green.qt_slippage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_055_green_qt_slippage.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Personal computer - Museo scienza tecnologia Milano 14617 03",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Personal_computer_-_Museo_scienza_tecnologia_Milano_14617_03.jpg/960px-Personal_computer_-_Museo_scienza_tecnologia_Milano_14617_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_058_personal_computer_-_museo_scienza_tecnol.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Personal computer - Museo scienza tecnologia Milano 14617 04",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Personal_computer_-_Museo_scienza_tecnologia_Milano_14617_04.jpg/960px-Personal_computer_-_Museo_scienza_tecnologia_Milano_14617_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_059_personal_computer_-_museo_scienza_tecnol.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Personal computer con interfaccia a riga di comando, portatile - Museo scienza tecnologia Milano 15751 01",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Personal_computer_con_interfaccia_a_riga_di_comando%2C_portatile_-_Museo_scienza_tecnologia_Milano_15751_01.jpg/960px-Personal_computer_con_interfaccia_a_riga_di_comando%2C_portatile_-_Museo_scienza_tecnologia_Milano_15751_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_060_personal_computer_con_interfaccia_a_riga.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Manjaro Linux 22.1 Xfce Desktop English",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Manjaro_Linux_22.1_Xfce_Desktop_English.png/960px-Manjaro_Linux_22.1_Xfce_Desktop_English.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_033_manjaro_linux_22_1_xfce_desktop_english.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Pt-BR MATE DE on Void Linux",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Pt-BR_MATE_DE_on_Void_Linux.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_034_pt-br_mate_de_on_void_linux.png"
+    },
+    {
+      "style": "hacker",
+      "title": "VirtualBox Manjaro Linux with XFCE Desktop 23.0.4 231015 08 12 2023 19 13 49",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/VirtualBox_Manjaro_Linux_with_XFCE_Desktop_23.0.4_231015_08_12_2023_19_13_49.png/960px-VirtualBox_Manjaro_Linux_with_XFCE_Desktop_23.0.4_231015_08_12_2023_19_13_49.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_035_virtualbox_manjaro_linux_with_xfce_deskt.png"
+    },
+    {
+      "style": "hacker",
+      "title": "VirtualBox Ubuntu 23.10 10 12 2023 13 46 55",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png/960px-VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_036_virtualbox_ubuntu_23_10_10_12_2023_13_46.png"
+    },
+    {
+      "style": "hacker",
+      "title": "GarudalinuxKDE desktopScreenshot 20210427",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/GarudalinuxKDE_desktopScreenshot_20210427.png/960px-GarudalinuxKDE_desktopScreenshot_20210427.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_037_garudalinuxkde_desktopscreenshot_2021042.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Gentoo-sway-window-manager",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Gentoo-sway-window-manager.png/960px-Gentoo-sway-window-manager.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_038_gentoo-sway-window-manager.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Htop",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Htop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_039_htop.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Kali-screenshot-20221021",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kali-screenshot-20221021.png/960px-Kali-screenshot-20221021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_040_kali-screenshot-20221021.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Kali 2016-1",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kali_2016-1.png/960px-Kali_2016-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_041_kali_2016-1.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Kali Linux 2021.2",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kali_Linux_2021.2.png/960px-Kali_Linux_2021.2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_042_kali_linux_2021_2.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Kali Linux Desktop",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kali_Linux_Desktop.png/960px-Kali_Linux_Desktop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_043_kali_linux_desktop.png"
+    },
+    {
+      "style": "hacker",
+      "title": "VirtualBox Kali Linux 21.01 x64 Desktop GER 26 02 2021 16 59 25",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/VirtualBox_Kali_Linux_21.01_x64_Desktop_GER_26_02_2021_16_59_25.png/960px-VirtualBox_Kali_Linux_21.01_x64_Desktop_GER_26_02_2021_16_59_25.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_044_virtualbox_kali_linux_21_01_x64_desktop_.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Wcubuntu24041ltsenusvbox20241030",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Wcubuntu24041ltsenusvbox20241030.png/960px-Wcubuntu24041ltsenusvbox20241030.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_045_wcubuntu24041ltsenusvbox20241030.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Wcubuntu24041ltszhtwvbox20241030",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wcubuntu24041ltszhtwvbox20241030.png/960px-Wcubuntu24041ltszhtwvbox20241030.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_046_wcubuntu24041ltszhtwvbox20241030.png"
+    },
+    {
+      "style": "hacker",
+      "title": "كالي لينكس",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%D9%83%D8%A7%D9%84%D9%8A_%D9%84%D9%8A%D9%86%D9%83%D8%B3.png/960px-%D9%83%D8%A7%D9%84%D9%8A_%D9%84%D9%8A%D9%86%D9%83%D8%B3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_047_avatar.png"
+    },
+    {
+      "style": "hacker",
+      "title": "4K Linux desktop on Steam Deck",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/4K_Linux_desktop_on_Steam_Deck.jpg/960px-4K_Linux_desktop_on_Steam_Deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_048_4k_linux_desktop_on_steam_deck.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch-Linux-Gnome-Elegent-Theme",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Arch-Linux-Gnome-Elegent-Theme.png/960px-Arch-Linux-Gnome-Elegent-Theme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_049_arch-linux-gnome-elegent-theme.png"
+    },
+    {
+      "style": "hacker",
+      "title": "ArchLabs Linux desktop",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ArchLabs_Linux_desktop.png/960px-ArchLabs_Linux_desktop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_050_archlabs_linux_desktop.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch Linux 2014",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Arch_Linux_2014.png/960px-Arch_Linux_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_051_arch_linux_2014.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch Linux ARM-Asahi Linux Desktop English 07-2023",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Arch_Linux_ARM-Asahi_Linux_Desktop_English_07-2023.png/960px-Arch_Linux_ARM-Asahi_Linux_Desktop_English_07-2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_052_arch_linux_arm-asahi_linux_desktop_engli.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch Linux system update via pacman on an Acer laptop",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg/960px-Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_053_arch_linux_system_update_via_pacman_on_a.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch Linux telegram-desktop-bin bug 3",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Arch_Linux_telegram-desktop-bin_bug_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_054_arch_linux_telegram-desktop-bin_bug_3.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Arch Linux with KDE",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Arch_Linux_with_KDE.png/960px-Arch_Linux_with_KDE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_055_arch_linux_with_kde.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Break Arcade Games Out running on Arch Linux using Proton",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Break_Arcade_Games_Out_running_on_Arch_Linux_using_Proton.png/960px-Break_Arcade_Games_Out_running_on_Arch_Linux_using_Proton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_056_break_arcade_games_out_running_on_arch_l.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Desktop BlackArch Linux 11 01 2020 10 43 10",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Desktop_BlackArch_Linux_11_01_2020_10_43_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "local_path": "avatars/hacker/wiki_057_desktop_blackarch_linux_11_01_2020_10_43.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Nyarch Linux GNOME 50 Desktop Screenshot",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nyarch_Linux_GNOME_50_Desktop_Screenshot.png/960px-Nyarch_Linux_GNOME_50_Desktop_Screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_058_nyarch_linux_gnome_50_desktop_screenshot.png"
+    },
+    {
+      "style": "hacker",
+      "title": "Buildings with colorful neon street signs at blue hour, Shinjuku, Tokyo",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg/960px-Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_059_buildings_with_colorful_neon_street_sign.jpg"
+    },
+    {
+      "style": "hacker",
+      "title": "Colorful illuminated facades of buildings at night, with green, blue and pink lights, Kabukicho, Shinjuku, Tokyo",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Colorful_illuminated_facades_of_buildings_at_night%2C_with_green%2C_blue_and_pink_lights%2C_Kabukicho%2C_Shinjuku%2C_Tokyo.jpg/960px-Colorful_illuminated_facades_of_buildings_at_night%2C_with_green%2C_blue_and_pink_lights%2C_Kabukicho%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "local_path": "avatars/hacker/wiki_060_colorful_illuminated_facades_of_building.jpg"
+    }
+  ]
+}

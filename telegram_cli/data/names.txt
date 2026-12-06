@@ -1,0 +1,10000 @@
+Cache.sys|Panic
+Kenshin|Neko ✿
+Glitch //|Systemd
+Madoka|Akihabara ☾
+Obsidian.x64|DevNull
+Loid|Kamado ✦
+Dev|Backdoor 0xFEED
+Askeladd|Kyomu
+Cyber|Bash
+Hange|Zoldyck ★
+Key.sec|Nix
+Kaneki 氷|Tokito
+Stack|Circuit
+Ren|Hanagaki ⛩
+Zero|Panic
+Celty 夢|NeoTokyo
+Omega Vim|0x404
+★ Shinji|Osaka 07
+Byte.v2|Bash
+Merlin //|Oikawa [魂]
+Nmap.pgp|Disasm
+Kiyotaka|Matsuno ✿
+Void|Debugger 0xE7
+Gen //|Ackerman [焔]
+Ghost|Netfilter 0xC0
+Thorfinn //|Hanagaki [凪]
+Vector|Vim
+Ayanokoji 零|Starfall
+Deep ::|Specter
+Hitsugaya|Zoldyck ✿
+Syntax|Seeker 0xDEAD
+Gintoki ||Kage [氷]
+Crimson ::|Zero
+Arima 狐|Okkotsu
+Arc ::|Grid
+Rika|Reaper ⛩
+Boot|Grid 0xF0
+Rika|Senpai
+Fork Bash|0x00
+Merlin ||Kamado [猫]
+Shell //|Vim
+Tengen|Nocturne
+Frame OpenBSD|0x13
+Byakuya ·|Yeager [紅]
+Trace //|Cracker
+★ Luffy|Kenma 24
+Sudo|Packet 0xC0
+Kafka 月|Forger
+Key.tty0|Vector
+Violet|Uzumaki
+Specter ·|DevNull
+Tenma ·|Tokyo [零]
+Byte|Debugger 0xCD80
+Asta|Geass ⛩
+Octal|Exploit
+Miyuki|Eclipse ✿
+Wraith.tor|Breaker
+Hitsugaya|Chan ⚡
+Lock ||Hypervisor
+Tanjiro|Yami ✦
+Dev|Kernel 0xFF
+Stark|Lawliet ✦
+Block Sniffer|0xCAFE
+Albedo|Spiegel
+Vortex.tor|Hypervisor
+Kurapika|Ame
+Beacon ::|Hypervisor
+Hitsugaya 黒|Kun
+Ping //|Socket
+Gojo 雨|Abyss
+Nano|Shellcode
+Jiraiya 風|Trafalgar
+Patch|Exploit
+Spike ·|Oikawa [星]
+Nmap|Shadow 0x777
+Mina ||Ronin [夜]
+Side //|Nix
+Sanji|Wired ✿
+Proxy|Daemon
+Momo|Akaashi
+Token Gateway|0x01
+Starrk|Yeager ⛩
+Netcat|Pulse 0xDEAD
+Araragi //|Umi [雷]
+Raw Vortex|0x41
+Tanjiro ·|Osaka [猫]
+Sudo Probe|0x07
+Okabe|Sapporo ★
+Entropy.ssh|Systemd
+Dabi 雨|Donquixote
+Netcat|Syscall
+Mikasa 星|Spiegel
+Firm Sector|0xE7
+Levi 夜|Nakahara
+Glitch.sec|OpenBSD
+Eto|Kocho
+Deep|Pulse
+Ging ||Hollow [夢]
+Sudo|Syscall
+Takasugi ·|Okkotsu [魂]
+Core Root|0xA1
+Hoshina|Hinata ⚡
+Vector //|Onyx
+Yor|Geass ⛩
+Side|Carbon
+Akaza 侍|Twilight
+Specter|Hypervisor 0x8080
+Kisuke ·|Lamperouge [雪]
+Salt|Gateway
+Ryuk //|Umi [剣]
+Nano|Zsh 0x01
+Chahae ·|Chan [零]
+Trust //|Kernel
+Rimuru|Ame ✦
+Null|Kernel
+Kikoru|Agatsuma
+Fault|Linux
+⛩ Dante|Shinazugawa 777
+Fork|Breaker
+★ Asuna|Itadori JP
+Lock|Register 0x41
+Sukuna 忍|Baji
+Daemonx.x64|Payload
+Kikoru|Shinigami
+Cache Ghost|0xFF
+⚡ Hiei|Sensei 02
+Nano|Linux 0xCAFE
+☾ Lelouch|Osaka EX
+Kernel|Overflow 0x64
+Gogol|Uzumaki
+Stealth ·|Sector
+✿ Kaneki|Sama JP
+Buffer Bash|0x07
+Jinshi|Shinjuku
+Mesh.x64|One
+Mash|Baji
+Alpha|Loopback
+⚡ Nagato|Trafalgar 777
+Chrome|Systemd 0xEF
+Jinwoo|Kokoro
+Nmap //|Handler
+Mine|Spiegel ★
+Port Firmware|0x42
+Kisuke|Hashibira
+Mutex Silicon|0xCD80
+Neferpitou //|Senju [零]
+Ghost //|POSIX
+Anos|Itadori
+Glitch Bash|0x7F
+Toji|Donquixote ✿
+Onyx ·|Beacon
+Yato 虚|Osaka
+Trace Sandbox|0xABCD
+Asuka|Vinsmoke
+Echo.eof|Bootloader
+Obito 猫|Kun
+Binary|Phantom
+Fyodor ·|Kenma [月]
+Cert.ring0|Vortex
+Todoroki ·|Ackerman [影]
+Onyx ||Exploit
+Ciel|Shinazugawa
+Trust ·|Sector
+Kisuke //|Kyoto [猫]
+Under Terminal|0xCD80
+☾ Netero|Agatsuma 99
+Byte.ssh|Vector
+Megumi|Okkotsu
+Panic.ssh|TTY0
+Kisuke ||Agatsuma [零]
+Wraith|Allocator 0x404
+Asuka //|Midnight [夢]
+Bin ·|Specter
+Greed //|Kage [影]
+Daemon ::|Silicon
+Kakashi 光|Uzumaki
+Proxy.ring0|Localhost
+Jiraiya ||Gojo [剣]
+Salt.tor|Exploit
+✦ Muichiro|Setsuna XL
+Stealth ::|Nexus
+Mereoleona|Ackerman ★
+Shell Daemon|0xABCD
+Yuno ·|Tokito [雪]
+Vault|Payload 0x90
+Anya|Nara ★
+Loop|Cobalt
+Yato //|Uzumaki [闇]
+Route|Syscall
+David 雨|Osaka
+Daemon|Glitch
+⛩ Meruem|Abyss 404
+Hex|Kernel 0x2A
+Greed 猫|Shiro
+Trust ::|Subnet
+Vash|Sapporo ⚡
+Chroot ||Ghost
+★ Dabi|Shinazugawa 404
+Static.v2|Cluster
+★ Jinwoo|Twilight XL
+Gate.ring0|Encoder
+Baki 龍|Tokyo
+Key|Systemd 0x9090
+✿ Lucy|Kaze XL
+Edge|Relay
+Aki ·|Kohai [夢]
+Raw|Linker 0xF0
+Gon|Kamado ⚡
+Fork Auditor|0xDEAD
+Kojiro ·|Matsuno [桜]
+Netcat|Debugger
+Jellal|Hyuga
+Kernel ::|Circuit
+✿ Tsunade|Yami 24
+Trap Shell|0x0A
+Yato|Zoldyck ★
+Deep|Runner
+Kogami|Sensei
+Buffer ||Specter
+Aizen|Valkyrie ☾
+Null ||Backdoor
+Giyu 月|Shinobi
+Alpha|Horizon
+Mikasa|Itadori ☾
+Ghostly.tty0|Node
+Zoro //|Makise [風]
+Onion|Nexus 0x1F
+✦ Shinobu|San JP
+Pulse|Nexus
+Inuyasha|Shinjuku
+Loop Bash|0xC0
+Tatsumi ||Tokito [星]
+Crimson.tor|Horizon
+Kagome ·|Forger [桜]
+Cipher|Firewall 0x404
+Meruem|Kuroo
+Patch Watcher|0xCD80
+Jiraiya|Osaka
+Syntax|Drift
+Feitan|Kamado ⚡
+Pipe Backdoor|0xABCD
+Nezuko 魂|Zero
+Crimson.x64|Vector
+Sagiri|Sora
+Socket|Nix 0xA1
+Yuta|Oni ✦
+Lock Void|0x8080
+Scar 鬼|Tomioka
+Cyber.bin|Mainframe
+Dabi ||Kuroo [風]
+Mirror.tor|Relay
+⛩ Rimuru|Valkyrie OVA
+Binary ||Cobalt
+Akutagawa|Nara ★
+Void|Protocol
+⚡ Tatsumi|Sensei 404
+Bin|Vim
+Edward 凪|Kaze
+Nmap|Gentoo 0xD3
+Yami|Uzumaki ⛩
+Quantum|One 0x55
+Kakashi|Kaze
+Daemon|Segment
+Mina 虚|Vinsmoke
+Mirror Scheduler|0xD3
+Osamu|Kocho ✿
+Edge|Tmux
+✿ Netero|Setsuna 02
+Alpha|Allocator 0x90
+Saito ||NeoTokyo [影]
+Chrome.tty0|Drift
+David ·|Agatsuma [侍]
+Shard|Subnet 0x80
+Chrollo|Valkyrie
+Mutex|Tmux 0xFF
+Nagato|Kaze
+Neon|Keygen 0xBEEF
+Ohma 零|Raiden
+Prism Shellcode|0xCAFE
+Shunsui 霧|Lamperouge
+Loop ||Bootloader
+Geto 影|Trafalgar
+Cert ·|Initrd
+Kenpachi //|Baji [魂]
+Hash //|Backdoor
+Akutagawa ||Roronoa [紅]
+Vector|Vim 0xFF
+Tsukasa|Senju ⚡
+Byte.ssh|Bootloader
+Shikamaru|Osaka
+Block Packet|0x41
+Merlin 凪|Elric
+Cold|Circuit
+Anos 龍|Nara
+Loop|Debugger 0x0D0A
+Gintoki //|Uchiha [侍]
+Frame ||Allocator
+⚡ Ban|Sensei EX
+Loop ·|Daemon
+Kisuke ||Shinigami [侍]
+Cold|Relay 0xF0
+✿ Kojiro|Hashibira 404
+Raw ||One
+Tatsumi ·|Yagami [雷]
+Sudo ::|Shell
+Anos|San
+Delta.eof|Wraith
+Osamu 桜|Tamashii
+Ghost|Systemd 0x0D0A
+Giyu //|Valkyrie [夢]
+Static.tor|Scheduler
+Izaya //|Umi [月]
+Syscall|Scheduler
+Mami|Matsuno
+Socket ::|Watcher
+Natsu //|Abyss [夢]
+Jump|OpenBSD
+Armin 雪|Yeager
+Trace|Gateway 0xCAFE
+Grimmjow|Lamperouge
+Shadow Shell|0x0D0A
+Reigen|Bokuto ✦
+Deep ::|Sniffer
+✿ Kafka|Yeager 02
+Syscall.dev|Interrupt
+Saito 零|Zenin
+Sudo ||Gateway
+Erwin 夜|Sano
+Binary Shellcode|0x404
+Ciel|Setsuna
+Vex|Linker
+⛩ Zerotwo|Tokito 07
+Alpha|Void
+Todoroki|Elric
+Fault.eof|Sector
+✦ Gojo|Okkotsu EX
+Firm|Fuzzer 0x0D0A
+⛩ Kobeni|Shinobi JP
+Vector|Machine
+Alucard 夢|Agatsuma
+Cold Gateway|0x777
+Todoroki //|Valkyrie [黒]
+Onyx|Chrome
+Ayanokoji //|Kage [狐]
+Packet Chrome|0x64
+Shinji|Rengoku
+Hex //|Watcher
+⚡ Kyoko|Zenin 24
+Micro //|DevNull
+Kokushibo ·|Kuroo [忍]
+Shell //|One
+Tatsumi|Tsuki
+Nano ||Vim
+Near|Ame
+Shadow.pgp|Pulse
+⚡ Alice|Shiro 99
+Node ·|Seeker
+Jellal|Yuki ☾
+Mirror|Shadow 0x8080
+Tengen|Starfall ✦
+Patch|Protocol
+Neferpitou 氷|Zoldyck
+Echo Ghost|0xC0
+Kuro|Bokuto ✦
+Raw|Linker
+Ban 月|Lawliet
+Mesh ||Daemon
+Kagome 月|Kenma
+Block|Beacon
+Gray|Tomioka ✦
+Syntax.eof|Drift
+⚡ Killua|Fushiguro 02
+Pulse|Firewall 0xABCD
+Loid|Akaashi ⛩
+Trace|Socket
+Gintoki|Lawliet ✦
+Syscall.sec|Circuit
+Giyu 月|Ryuguji
+Grid|Glitch
+Motoko ·|Lamperouge [猫]
+Vault|Subnet
+Asuna|Lawliet
+Arc //|Void
+Grimmjow 桜|Zoldyck
+Trust|Initrd
+Yuta|Ronin ✿
+Ghost Exploit|0xDEAD
+Chrollo|Geass ☾
+Chroot|Linker
+Kenpachi //|Wired [雨]
+Dark|Bytecode 0x1337
+Power 雷|Agatsuma
+Mesh|Subnet
+✦ Mello|Lawliet 777
+Null.tty0|Panic
+Kurisu|Wired ☾
+Cache.v2|Wireguard
+Chuuya ·|Yagami [蒼]
+Wraith.sys|DevNull
+Hyakkimaru|Okabe ⛩
+Glitch|Kernel
+Merlin|Itadori ⚡
+Cobalt|Runner 0x55
+Rei|Hashibira
+Proxy|Compiler
+⚡ Madara|Nakahara 404
+Bin|Firmware 0x42
+Akira|Sora ✿
+Panic|Runner
+Gojo|Makise
+Trust|Linker
+Ainz|Tomioka ⚡
+Dark.sec|Onyx
+Kagome|Domain
+Pulse|Tmux
+Mereoleona 紅|Yami
+Cipher.dev|Horizon
+Tatsuya|Nocturne ⚡
+Loop|One 0x90
+Kafka 雷|Kuro
+Jump.tty0|Wraith
+Akame 焔|Hyuga
+Probe|Encoder
+Spike ·|Sora [狐]
+Crimson ·|Phantom
+Muichiro|Itadori
+Heap|Debugger 0x42
+Zoro|Setsuna ⛩
+Ash.bin|Cluster
+Hitsugaya //|Kohai [零]
+Raw ·|Bytecode
+Sanji|Ronin
+Binary|Allocator 0x64
+Eris //|Satou [黒]
+Ash ::|Register
+Kogami ||Bokuto [零]
+Route|Nexus 0x0A
+Todoroki|Osaka
+Alpha Obsidian|0xB4
+Eugeo|Nakahara
+Core.sys|Netrunner
+Ayanokoji 霧|Osaka
+Boot //|Allocator
+Gray|Akihabara ⚡
+Sys ·|Debugger
+Kaito 虚|Senpai
+Buffer|Cipher 0x64
+✦ Winry|Kokoro OVA
+Deep|Horizon 0xEF
+✦ Batou|Kuro OVA
+Raw|Console
+Makishima|Umi
+Buffer.dev|Disasm
+Sasuke 桜|Kurosaki
+Payload Void|0x64
+Muichiro|Ryuguji ✿
+Syscall ||Obsidian
+Zoro|Tsuki ☾
+Net|Firewall
+Fern|Starfall
+Back Drift|0x90
+Akira ·|Rengoku [風]
+Proxy|Tunnel 0x01
+Shigeo|Sama ★
+Arc|Cluster 0xC0
+✿ Yuno|Kuro XL
+Payload Parser|0xFF
+Kaito //|Kurosaki [龍]
+Dev //|Probe
+Inosuke 紅|Forger
+Glitch ·|Cluster
+Alphonse|Ryuguji
+Null|Panic 0x3F
+★ Trafalgar|Forger 99
+Echo|Abyss 0xCC
+Juuzou //|Solstice [雷]
+Void|Grid 0xB4
+Kagome|Spiegel
+Trap ::|Auditor
+Reno|Dazai
+Nonce Drift|0x1337
+⚡ Feitan|Yuki 07
+Crypt Chrome|0xFFFF
+Denji|Phantom ✦
+Sub.sys|Packet
+Zenitsu|Kuroo ☾
+Proxy|Shell 0xFEED
+★ Okabe|Satou 404
+Token Spoofer|0x3F
+Near 蒼|Portgas
+Vault|POSIX 0xE7
+Levi|Trafalgar
+Fork //|Panic
+✦ Shanks|Zoldyck JP
+Relay.x64|Protocol
+Sukuna ||Donquixote [影]
+Cache.x64|Debugger
+⛩ Ryo|Hollow OVA
+Net Pointer|0xDEAD
+☾ Gabimaru|Fushiguro OVA
+Packet|Payload
+Saitama|Shinobi
+Gate|Watcher
+Inuyasha //|Hatake [鬼]
+Sigma.tor|Compiler
+⛩ Reno|Tengu XL
+Prism ::|Pulse
+✦ Sukuna|Okabe XL
+Pulse Fuzzer|0xE7
+Yujiro //|Kamado [凪]
+Sys|Fuzzer 0x7F
+Subaru //|Shinigami [夜]
+Delta ::|Firewall
+Gray|Shibuya ★
+Over.ssh|Grid
+Himmel|Yume
+Phantom|Console
+Todoroki //|Hyuga [氷]
+Salt Plan9|0x13
+Minato|Kenma ★
+Quantum ·|Firmware
+Lelouch 焔|Hanagaki
+Cold|Chrome 0x00
+Takasugi|Shinigami
+Neon|Vector
+✦ Saitama|Kyoto 777
+Sigma|Carbon
+Kenpachi 光|Hyuga
+Net ::|Shell
+⛩ Nero|Raiden 99
+Ghostly.x64|Shadow
+Gojo|Hyuga ☾
+Route|Operator
+Ranpo|Kenma
+Frost|Keygen
+⚡ Kiyotaka|Kun XL
+Wraith|Tunnel
+Okarun|Bokuto
+Edge Linux|0xC0DE
+Zenitsu|Hyuga ✿
+Grid|Hasher 0xBAAD
+Yami|Kyoto
+Prism ||Register
+Gaara 狐|Reaper
+Null|Hypervisor
+Natsu 魂|Kuroo
+Hook.tty0|Backdoor
+Kurisu ||Hashibira [蒼]
+Mesh.x64|Sniffer
+Touka|Hoshi
+Glitch ||Allocator
+✿ Starrk|Phantom 02
+Mirror|Plan9
+Alucard|Shinazugawa
+Mesh.v2|Hypervisor
+Sasuke|Hollow
+Sub|Bootloader
+⛩ Trafalgar|Fushiguro OVA
+Trace|Daemon
+Yoruichi|Oni
+Opcode Fuzzer|0xC0
+Nia //|Hoshi [凪]
+Awk //|Linux
+Violet 夢|Hinata
+Tor|Firmware 0xFFFF
+Hijikata|Donquixote ☾
+Awk|Debugger 0xC0
+★ Jinwoo|Tsuki 02
+Jump Loopback|0x0A
+⛩ Yami|Elric JP
+Wraith //|Vector
+⛩ Rei|Kamado 02
+Frame|Hypervisor
+☾ Itachi|NeoTokyo EX
+Lib|Shadow 0xFEED
+Fyodor|Fushiguro
+Nonce ||Socket
+Kirito 夢|Otaku
+Byte|Machine
+Reigen ||Spiegel [月]
+Wraith.x64|Shell
+⛩ Jellal|Geass 404
+Nmap Vector|0x3F
+Saito 風|Sama
+Frost|Gentoo
+Kagura|Raiden ⛩
+Signal|Auditor
+Zoro|Spiegel ☾
+Vault.sys|Linux
+Giyu|Forger
+Socket ||DevNull
+Ranpo ·|Bankai [星]
+Lock Pulse|0x0F
+Nagato|Nocturne ☾
+Syntax|Cipher 0x0F
+Vash|Tomioka ⚡
+Thread Localhost|0xE7
+Okita 風|Hashibira
+Opcode Seeker|0x9090
+✦ Zenitsu|Akaashi 07
+Cipher|Operator
+Stark|Neko
+Salt.sys|Machine
+Kaito 夢|Sensei
+Void ::|Panic
+Toji //|Shiro [凪]
+Vex ·|Disasm
+Gen|NeoTokyo
+Vector|Systemd
+Kirito|Okkotsu
+Chrome.sys|Bash
+Nia|Hashibira ⛩
+Mirror|Interrupt 0x64
+Sasuke 魂|Hoshi
+Thread ::|Tmux
+Tetsuo|Hashibira
+Token.pgp|Relay
+Thorfinn 零|Kamado
+Onion|Vim
+✿ Sanji|Kitsune OVA
+Bin.v2|Node
+☾ Obito|Starfall OVA
+Arc.x64|Scheduler
+Erwin ||Kyomu [闇]
+Beacon|Circuit
+⚡ Celty|Ame 777
+Firm Specter|0x90
+Reigen|San ⚡
+Tor|Tunnel 0x00
+Ichigo|Yuki
+Obsidian Chrome|0x3F
+★ Chahae|Shinigami EX
+Ghostly //|Nix
+Shanks|Yagami ⚡
+Dark|Systemd
+⚡ Shisui|Tamashii 02
+Block Node|0xF0
+Rengoku|Yagami
+Hook|Ghost 0x90
+Hange 神|Raiden
+Onyx //|Keygen
+✦ Shigeo|Senpai 404
+Nyx Gentoo|0xF0
+Ciel 凪|Midnight
+Under ::|Compiler
+Mako|Tokyo ⚡
+Onyx|One 0x55
+Dazai 闇|Fushiguro
+Binary|Packet 0xCAFE
+Neferpitou|Twilight ⚡
+Payload ·|Localhost
+Celty 焔|Yume
+Chroot ::|Bytecode
+Asuna|Fushiguro ★
+Quantum|Grid 0xB4
+✿ Kishibe|Hoshi OVA
+Mirror.tty0|Daemon
+☾ Obito|Valkyrie 07
+Nano.ssh|Terminal
+✿ Musashi|Ryuguji 24
+Dark|Disasm 0x07
+Emilia|Baji
+Payload ::|Firewall
+Kagome|Dazai
+Stack Pulse|0x0F
+Makishima //|Tamashii [夜]
+Glitch ||Handler
+Ren 影|Kuro
+Arc|Arch
+Johan|Shiro ✿
+Vector Relay|0x8080
+Ainz|Gojo ☾
+Stack.tor|Cobalt
+Stark 夜|Itadori
+Salt Runner|0xEF
+Hitsugaya 風|Kenma
+Vex Tmux|0x42
+Illumi //|Lawliet [虚]
+Pipe.x64|Wraith
+Yhwach|Raiden ⛩
+Dead|Abyss
+Madara 忍|Rengoku
+Sigma Vector|0x3F
+⚡ Zeref|Zenin 99
+Glitch|Bytecode 0xA1
+Hiei ·|Valkyrie [夜]
+Cold.ssh|Drift
+Tsukasa 蒼|Otaku
+Byte ::|Vector
+Frieren|Raiden ⛩
+Dev.tty0|Systemd
+⚡ Ren|Vinsmoke EX
+Ping|Phantom
+⚡ Tengen|Roronoa 777
+Sigma.sys|Breaker
+Kurapika|Satou
+Back Segment|0x3F
+Hiei|Ryuguji ⚡
+Trust|Proxy
+✿ Shiro|Hyuga JP
+Quantum ·|Segment
+Yoko //|Neko [凪]
+Sub Tunnel|0x1F
+Sebastian 雪|Setsuna
+Node ·|OpenBSD
+Tanya 猫|Sapporo
+Hex Allocator|0xABCD
+Ryo 焔|Shinazugawa
+Side.x64|TTY0
+Kisuke|Osaka
+Daemon|DevNull
+Kanao 焔|Twilight
+Alpha|Tmux 0x1F
+Nia ||Kamado [侍]
+Hard|Exploit 0x404
+✿ Kaguya|Ronin 404
+Lib Horizon|0x00
+⚡ Natsu|Yeager 777
+Nyx|Pulse
+Reno 桜|NeoTokyo
+Lock|OpenBSD 0x3F
+Gogol|Tokito
+Crimson|Payload
+Kuwabara|Sano ⛩
+Bin.sec|Disasm
+Chahae ||Nara [黒]
+Sys Chrome|0x404
+Yujiro|Zero ✿
+Fault Vim|0xF0
+Nanami|Umi
+Ghost.tty0|Seeker
+Homura ||Kuro [雪]
+Trust Gentoo|0x42
+Yujiro|Trafalgar ⚡
+Mesh|Bootloader 0x07
+Kirito 雪|Sapporo
+Byte ||Gateway
+Ohma //|Kyoto [夜]
+ZeroDay Plan9|0xEF
+Nezuko ·|Shiro [蒼]
+Thread|Kernel 0xFFFF
+⛩ Reno|Otaku 777
+Zero ·|Plan9
+✿ Kojiro|Forger 99
+Nonce Linker|0xBAAD
+Erwin ||Sama [剣]
+Hex.eof|Parser
+Kamina|Trafalgar
+Net ·|Matrix
+Saitama|Sora
+Edge|Wire 0x90
+Shizuo|Sama ⛩
+Wraith|DevNull
+Kanao //|Tokito [雷]
+Sub|POSIX
+Tatsumi|Donquixote
+Relay Packet|0xF0
+Akira //|Senpai [霧]
+Syntax|Relay
+Sungjin|Rengoku
+Quantum.sec|Null
+Askeladd 夜|Setsuna
+Daemonx|Phantom
+Nero|Portgas
+Chroot|Node
+Makishima|Akaashi
+Daemon //|Zsh
+Mako|Akaashi
+Onion|Machine 0x00
+Zeref //|Setsuna [凪]
+Mesh Shell|0x0D0A
+Feitan|Senpai
+Loop Encoder|0x404
+Kaneki|Tokito ✦
+Cipher|Bytecode
+⚡ Katsura|Kori 02
+Cache|Protocol 0x13
+Kurapika|Yeager ⚡
+Octal|Bootloader 0x777
+David 龍|Nakahara
+Mirror ::|Auditor
+Tsunade //|Mugen [雪]
+Daemon Null|0x64
+Shanks 影|Briefs
+Binary.dev|Arch
+Ren ·|Sama [桜]
+Live.dev|Sandbox
+Gojo ||Hinata [鬼]
+Mutex Packet|0x0F
+Rukia //|Zoldyck [凪]
+Proxy //|Syscall
+Johan|Kun ⛩
+Hard|Null 0x0A
+Baki|Spiegel ☾
+Shell ·|Operator
+Maki|Sano ✦
+Netcat.tty0|Shadow
+Kisuke 鬼|Tsuki
+Fork ·|Panic
+Akutagawa|Neko
+Rogue Encoder|0xE7
+Giyu|Senpai ★
+Block ::|DevNull
+Chuuya|Setsuna ☾
+Byte|Scanner
+⚡ Baki|Reaper 24
+Kernel|DevNull
+Ulquiorra|Gojo ✦
+Netcat|Mainframe
+✿ Kuro|Kuro EX
+Signal.tty0|Bash
+✿ Yhwach|Kohai 07
+Cipher|Wireguard 0xA1
+Yusuke 忍|Sensei
+Drift|Probe
+✿ Undertaker|Kuro 24
+Opcode Nexus|0x404
+✿ Near|Otaku 07
+Route|Ghost 0xB4
+Baki //|Shinobi [剣]
+Pipe One|0xCC
+⚡ Hiei|Ronin 07
+Omega.dev|Cobalt
+Ohma 光|Akaashi
+Ghost|Matrix 0x0A
+Simon ||Okabe [氷]
+Shell Drift|0x404
+Zeref 風|Zero
+Fault.dev|Neovim
+Neferpitou ||Reaper [狐]
+Sudo|Plan9
+✦ Madoka|Uchiha 99
+Mesh|TTY0
+Kirito|Kuro ⛩
+Relay|One
+Mami 剣|Zero
+Null.eof|Ghost
+⛩ Saitama|Kaze 404
+Trap ||Matrix
+Rimuru ||Eclipse [侍]
+Dev|Spoofer 0xABCD
+Kaneki ||Dazai [雨]
+Syscall|Runner
+Orochimaru ·|Sensei [紅]
+Syscall|Phantom
+Ryuk|Chan ⚡
+Live.ssh|Null
+Johan ||Spiegel [神]
+Opcode.ssh|Auditor
+Musashi 黒|Rengoku
+ZeroDay|Operator 0xD3
+Akame|Kitsune ★
+Alpha|Obsidian
+Sanji|Kokoro
+Syntax|Loopback 0x0F
+Mami 凪|Kenma
+Relay|Encoder 0xABCD
+Thorfinn 狐|Vinsmoke
+Mesh ::|Packet
+Ryo 零|Kusanagi
+Pipe|Protocol 0x9090
+Eto ||Kageyama [雨]
+Buffer.x64|Packet
+David|Rengoku ✿
+Nonce Linux|0xB4
+Rika|Okabe
+Socket ||Syscall
+Ciel //|Hyuga [焔]
+Ping ||Register
+Shunsui|Sora
+Syscall|Tmux 0x404
+Yoko //|Shinjuku [霧]
+Binary Socket|0x00
+⛩ Sasuke|Hanagaki OVA
+Loop|Machine 0x3F
+Byakuya 紅|Valkyrie
+Chroot.bin|Pointer
+Miyuki|Kori
+Nyx Relay|0xBEEF
+☾ Araragi|Uchiha JP
+Root.x64|Vector
+Yhwach|Rengoku ✦
+Chroot.pgp|Operator
+Merlin|Ryuguji
+Entropy|Kernel 0x00
+★ Kakashi|Kenma 99
+Ash.x64|Wraith
+☾ Sanji|Sapporo 777
+Frame Initrd|0x8080
+Akane|Kenma
+Ghost|Daemon
+Hiei ·|Shinobi [蒼]
+Patch Cracker|0xF0
+⛩ Meliodas|Shibuya 02
+Mirror|Trace 0x90
+Kagura 神|Kohai
+Raw.tty0|Zsh
+Hoshina|Kageyama ✦
+Buffer|Grid
+Okabe|Moonlight ✿
+Bin Overflow|0xE7
+✦ Choso|Hashibira 404
+Alpha.ssh|Debugger
+Lucy 闇|Starfall
+Vortex.x64|Panic
+Nanami ·|Tsuki [夢]
+Trace.sys|Shell
+Kanao ||Nakahara [虚]
+Signal ::|Rootfs
+Obito 焔|Midnight
+Live ||Glitch
+Spike 星|Shiro
+Delta Loopback|0x1337
+Sasuke //|Tokyo [闇]
+Cert ::|Pointer
+✦ Eugeo|Reaper 07
+Payload.pgp|Linux
+Kagome|Otaku ✦
+Drift ·|Vim
+Izaya ||Nara [雪]
+Thread Gentoo|0x3F
+⛩ Juuzou|Oikawa 404
+Probe.v2|Daemon
+Kikoru|Kenma
+Buffer.sec|Segment
+Yuno 月|Neko
+Thread ::|Sector
+Sukuna 猫|Kun
+Thread|DevNull 0x8080
+Shikamaru ·|Tokyo [狐]
+Daemonx ::|Trace
+Yoko|Satou
+Firm Encoder|0xCD80
+Yusuke ·|Tsuki [風]
+Trap.dev|Probe
+✦ Edward|Shinigami 02
+Chrome.ssh|Allocator
+★ Himmel|Okabe 777
+Token ||Wireguard
+Itachi|Gojo ✿
+Onion Hypervisor|0x64
+Genos|Yuki
+Proxy.sec|Initrd
+Makima|Kohai
+Hash.ssh|Firewall
+Eugeo|NeoTokyo
+Crimson|Specter 0xF0
+Chahae //|Tamashii [星]
+Nonce|Circuit 0xFEED
+Mash 神|Tomioka
+Opcode|Nexus
+★ Mello|Nakahara OVA
+Zero|Plan9
+Atsushi|Midnight ✿
+Gate ||Shellcode
+Ban 狐|Yeager
+Hash|Machine 0x9090
+Celty|Hanagaki ✦
+Krypt|Null
+Eris ·|Bokuto [風]
+Block Shadow|0x42
+Greed ||Chan [龍]
+Nano|Carbon 0x1F
+Rengoku 闇|Tengu
+Fault|Pulse
+⛩ Shizuo|Oikawa 02
+Back.ssh|Hypervisor
+✿ Gojo|Kusanagi 404
+Wraith.x64|Cipher
+Sanji|Briefs ⚡
+Wraith Seeker|0x07
+Madara ·|Kyoto [剣]
+Onyx Firmware|0x80
+Hange ||Elric [黒]
+Sub Initrd|0x1F
+Fyodor 狐|Rengoku
+Stack ||Packet
+Homura ||Elric [忍]
+Nyx|Encoder
+Feitan ·|Setsuna [忍]
+Shell Proxy|0xD3
+Mine ·|Ame [夢]
+Mesh.ring0|Trace
+Kafka|Hashibira ⛩
+Chroot.sec|Vortex
+⛩ Yami|Raiden 99
+Loop.eof|Vim
+Violet ·|Moonlight [神]
+Edge.dev|Netfilter
+Grimmjow|Tokyo ✿
+Deep|Kernel
+✿ Megumi|NeoTokyo EX
+Node //|Firewall
+⚡ Hitsugaya|Uzumaki 99
+Key|OpenBSD
+Sukuna ·|Makise [氷]
+Wraith Linker|0xBEEF
+Yujiro 零|Zenin
+Opcode.ring0|Wireguard
+Yato|Domain ✦
+Omega|Overflow 0x1337
+Geto 雨|Hyuga
+Root Void|0xA1
+☾ Quanxi|Zenin 404
+Omega|Cluster
+Shikamaru|Phantom
+Nyx|Specter
+Meliodas|Yami
+Dev|Loopback 0x777
+⚡ Winry|Kuroo XL
+Micro Cluster|0x64
+Kaito 剣|Ame
+Key|Console
+⚡ Garou|Kurosaki JP
+Thread|Netfilter
+✿ Tsukasa|Bokuto OVA
+Loop Localhost|0x0D0A
+Jellal //|Lamperouge [魂]
+Obsidian|Gentoo
+Jellal ||Kurosaki [霧]
+Awk.dev|Gateway
+Power|Kenma ⚡
+Octal ||Ring0
+Zerotwo|Satou
+Cert|Firmware
+Meliodas|Kocho
+Binary //|Exploit
+☾ Hange|Yume 07
+Cobalt.sys|Hypervisor
+Tsukasa 月|Zenin
+Mesh.eof|Glitch
+Frieren|Moonlight ⛩
+Vector ·|Void
+Ryo 雨|Okabe
+Mirror ·|Onyx
+✦ Kagura|Yami OVA
+Ash|Chrome 0x64
+Johan ·|Shibuya [月]
+Vortex Interrupt|0xBEEF
+Kuwabara|Tamashii ✦
+Kernel.ssh|Horizon
+Vash|Satou
+Arc ::|Protocol
+Shizuo 魂|Okkotsu
+Node|Debugger
+Scar|Ame ⛩
+Octal ·|Hasher
+⛩ Eto|Abyss 07
+Silent|Vector
+Subaru //|Itadori [風]
+Prism ::|Zsh
+Kisuke ||Trafalgar [焔]
+Pulse|Ghost 0xCAFE
+Jinwoo|Kaze
+Beacon //|Carbon
+⛩ Sanji|Shinigami OVA
+Ping ||Nix
+Luffy //|Matsuno [桜]
+Prism Vector|0x8080
+Asuka 夜|Midnight
+Side|Firewall
+Sora|Kuroo
+Relay|Operator 0xB4
+Akira 蒼|Vinsmoke
+Fault|Bytecode
+Anya 零|San
+Netcat ·|Nix
+Denji 霧|Tengu
+Thread|Specter
+Madara 神|Osaka
+Dark ·|Ghost
+Igris ·|Neko [風]
+Node|Bootloader 0xEF
+Thorfinn 龍|Shinjuku
+Sub|Socket
+⛩ Shikamaru|Chan XL
+Heap.bin|Exploit
+Fyodor //|Okabe [夜]
+Cache Segment|0x13
+Dabi|Solstice
+Route ||Proxy
+Akira //|Kenma [夜]
+Drift|Initrd
+Rimuru|Kamado
+Payload|Sniffer
+✿ Megumi|Phantom 24
+Cipher Handler|0xFEED
+Guts //|Elric [焔]
+Chroot Debugger|0x55
+Kikoru 凪|Uzumaki
+Awk //|Node
+Meliodas 雨|Tsuki
+Raw //|Breaker
+Hisoka|Shinobi ✦
+Port //|Panic
+Kikoru 桜|Geass
+Cache.bin|Machine
+Hyakkimaru //|Hoshi [蒼]
+Root Loopback|0x777
+Tenma 夢|Lawliet
+Panic //|Matrix
+Okabe 雨|Tokito
+Nonce.ring0|Kernel
+Obito|Roronoa
+Chrome|Seeker 0x0F
+Alucard|Twilight ✦
+Live|Breaker
+Illumi|Neko ✿
+Glitch ·|Arch
+Killua|Yume
+Neon.eof|Socket
+Tsukasa|Kyomu ☾
+Grep.bin|Node
+Hiei ·|Wired [雨]
+Vortex POSIX|0xB4
+✦ Jinwoo|Kenma 02
+Cobalt|Gentoo 0x55
+Rimuru|Hatake
+Over.tor|Zsh
+Shinobu|Donquixote ✦
+Grid Netrunner|0xF0
+Asuka //|Sama [氷]
+Syntax|Exploit
+Erwin //|Bokuto [剣]
+Opcode|Fuzzer 0xBEEF
+Toji 桜|Hollow
+Omega.bin|Circuit
+⛩ Sanji|Shinazugawa 99
+Proxy Nix|0xABCD
+✿ Dante|Kokoro EX
+Ghost ::|Wireguard
+Yujiro 星|Lawliet
+Raw Subnet|0x404
+Kaito ·|Nara [雷]
+Vault|Root 0xEF
+⛩ Katsura|Tokyo 99
+Echo.v2|Firmware
+Power|Uzumaki ⚡
+Node|Neovim 0x404
+✿ Akame|Nara OVA
+Awk Sector|0xC0DE
+Kakashi 月|Zoldyck
+Shadow Linker|0xCD80
+Tetsuo ·|Hyuga [氷]
+Vex|Void 0x7F
+Sanji ||Mugen [猫]
+Thread.sec|Machine
+Jellal 鬼|Forger
+Cache.ssh|Specter
+Dororo 凪|Solstice
+Cipher|Scheduler
+Tsukasa|Kenma
+Onyx|Syscall
+✦ Yhwach|Yuki 07
+Nonce ||Segment
+Dabi|Starfall
+Wraith //|Spoofer
+Scar 夜|Kaze
+Mirror|Runner
+Mereoleona|Kuroo ⛩
+Port.eof|Linux
+Ulquiorra|Uchiha ★
+Specter|Hypervisor
+Inosuke|Yume ✿
+Jump|Daemon
+Sinon|Neko ☾
+Beacon|Overflow 0xABCD
+Anya ||Sora [神]
+Panic.bin|Grid
+Yusuke //|Yume [星]
+Under ·|Scheduler
+Yuki ·|Hanagaki [影]
+Key|Firmware
+Shizuo 虚|Sensei
+Back|Bytecode 0xDEAD
+Quanxi //|Kun [夢]
+Glitch.pgp|Payload
+Kenshin|Hyuga ☾
+Patch.dev|Proxy
+Quanxi|Hanagaki ★
+Micro ||Tunnel
+✿ Himmel|Tamashii EX
+Crypt Probe|0xF0
+Feitan|Kamado ☾
+Void //|Overflow
+⛩ Kiyotaka|Geass XL
+Stealth.v2|Linux
+⛩ Starrk|Tamashii 404
+Panic.eof|OpenBSD
+Nagato|Shinjuku ⛩
+Back ::|Handler
+Ren|Kamado ★
+Raw.sys|Firmware
+★ Akaza|Kyomu 07
+Sudo|Onyx 0x80
+Yusuke 虚|Kohai
+Patch ::|Wire
+Sesshomaru ||Yume [光]
+Trace Allocator|0x55
+Touka|Itadori ★
+Vault|Keygen
+Giyu 霧|Sapporo
+Quantum.bin|Syscall
+Nanami 猫|Hollow
+Grid Subnet|0xFFFF
+Albedo 侍|Kaze
+Nano Trace|0x00
+Nanami ||Kohai [焔]
+Nmap|Gentoo
+Kokushibo 星|Ryuguji
+Dev.bin|Compiler
+Todoroki ||Geass [剣]
+Entropy|Vortex 0x42
+Akaza 蒼|Mugen
+Pulse //|Exploit
+Kuro|Fushiguro ⚡
+Kernel Initrd|0x777
+Yami ||Dazai [鬼]
+Obsidian|Exploit 0x42
+Baki 魂|Tamashii
+Hex|Pointer
+Fern|Briefs ✿
+Cache|Grid
+Kanao 影|Shinazugawa
+Frost //|Scheduler
+Mereoleona ·|Kyoto [虚]
+Patch //|Matrix
+Sinon|Otaku
+Ping Neovim|0xC0
+Hitsugaya 夜|Elric
+Quantum ||Shell
+✿ Esdeath|Kage JP
+Firm Pulse|0x01
+Yuki ·|Otaku [影]
+Fault|Firewall 0xBAAD
+✿ Saitama|Spiegel 404
+Token Auditor|0x404
+Erza|Trafalgar ★
+Onyx ::|Proxy
+Yuno|Vinsmoke
+Cache|Socket
+Armin ||Hinata [剣]
+Neon|Arch
+Dororo|Rengoku
+Lib|Payload
+Tanya|Briefs ⚡
+Vault.bin|Proxy
+Reigen|Midnight ⚡
+Wraith|Nix 0x64
+Starrk ||Bankai [月]
+Hook Breaker|0xFF
+Natsu|Kurosaki
+Chrome //|Seeker
+Netero //|Tengu [狐]
+Jump ||Daemon
+Yato|Yume ★
+Bin|Systemd
+Atsushi 雷|Eclipse
+Edge //|Vortex
+Jinshi ·|Midnight [剣]
+Daemon ·|Daemon
+Mikasa //|Briefs [狐]
+Bin|Circuit 0xF0
+Ohma|Shiro ⛩
+Under|Shellcode
+Akame|Hashibira
+Cold //|Watcher
+Akame|Shinjuku
+Stack.bin|Operator
+Kagura|Briefs
+Hard.tor|Circuit
+⚡ Jinwoo|Akaashi 07
+Prism ::|Circuit
+Kite|Sama ⚡
+Packet|Parser 0xCC
+Baki //|Akihabara [桜]
+Prism ::|Handler
+Eren 凪|NeoTokyo
+Entropy|Compiler
+Mina 黒|Hoshi
+Back Neovim|0xFF
+✿ Aizen|Okkotsu 24
+Proxy.sys|Rootfs
+Jellal ·|Shinobi [零]
+Block|Scanner
+Izaya ·|Kori [蒼]
+Shell Arch|0xCD80
+Thorfinn 忍|Setsuna
+Vex.tty0|Protocol
+★ Winry|Geass EX
+Shadow Bytecode|0x13
+Ryuk 霧|Sensei
+Dark ·|Zsh
+★ Reno|Gojo 99
+Dead|One
+Mash|Osaka
+Specter|Pointer 0x1F
+Gabimaru ||Tomioka [狐]
+Hash //|Netrunner
+Winry 鬼|Eclipse
+Prism Payload|0x3F
+Araragi 紅|Lawliet
+Pulse|Cobalt
+★ Shiro|Shinjuku 777
+Vector.x64|Wire
+Asta|Itadori ⛩
+Cyber|Sniffer 0x0F
+⛩ Kuwabara|Tamashii 777
+Trap Silicon|0x9090
+Gray ||Kaze [焔]
+Hash //|Silicon
+Hisoka 凪|Shinazugawa
+Stealth.bin|One
+Touka 龍|Portgas
+Back ·|Compiler
+Eren|Makise ⚡
+Ghostly|Drift 0x55
+Johan|Okkotsu
+Trace|Carbon
+Akira ||Agatsuma [月]
+Route Socket|0x1337
+Choso|Briefs
+Sigma|Localhost
+Dante ·|Portgas [零]
+Token Rootfs|0x0D0A
+Aizen|Shibuya
+Live ·|Allocator
+Mina|Uzumaki ✦
+Micro.tor|Operator
+Yoriichi|Sama ★
+Packet|Node
+Erwin ||Sama [闇]
+Token|Vector
+Asta 光|Umi
+Signal.sec|Operator
+Yoruichi|Gojo ★
+Over.bin|Loopback
+Akame ·|Rengoku [影]
+Mutex.v2|Specter
+Asta ||Akihabara [零]
+Dead.sys|Wire
+Erza|Kenma
+Route.tor|Subnet
+✦ Gon|Gojo 07
+Prism.tor|Cracker
+Arima ·|Oikawa [剣]
+Opcode.sec|Wraith
+Chahae //|Starfall [紅]
+Buffer|Wraith 0xFEED
+Rei 黒|Ronin
+Salt.tor|Sniffer
+☾ Kyoko|Hollow 777
+Node.eof|Initrd
+Yoruichi|Kitsune ⚡
+Obsidian|Register 0x90
+Erza ||Chan [桜]
+Dead.x64|Shell
+Toji|San
+Dead Phantom|0x64
+Takasugi ·|Neko [蒼]
+Patch //|Gentoo
+☾ Kurapika|Osaka 07
+Glitch.v2|Vim
+Yukine ·|Bankai [鬼]
+Proxy|Spoofer 0xFEED
+Fern|Sano ☾
+Krypt.bin|Nix
+Sora|Tokito
+Null Relay|0x01
+Kisuke|Lawliet
+Payload ::|Matrix
+⛩ Mako|Raiden 404
+Nano Phantom|0xC0DE
+Genos|Akihabara ⛩
+Hook|Bash 0x9090
+Illumi ||Kaze [月]
+Awk|Chrome 0xFF
+Ohma 黒|Kitsune
+Sys|Pulse 0x404
+Maomao|Sora
+ZeroDay|Runner
+Saitama|Portgas ☾
+Nyx ·|Protocol
+Albedo 魂|Tsuki
+Bin Silicon|0xD3
+Rei 風|Sano
+Specter|Systemd 0xFF
+Sukuna|Makise ✦
+Hard|Scanner
+Kakashi //|Forger [雨]
+Null ·|Void
+✦ Tanjiro|Iwakura EX
+Nyx Gateway|0x0A
+Shunsui|Nara ⚡
+Signal|Matrix
+Maomao ||Yeager [鬼]
+Relay ||Kernel
+✦ Johan|Domain 24
+Hex Relay|0xCAFE
+Armin|Kohai ☾
+Hash|Netfilter 0x1F
+Tanjiro 魂|Agatsuma
+Nmap ::|Packet
+☾ Mello|Forger XL
+Root TTY0|0x2A
+Makishima|Bokuto ✦
+Cold|Chrome
+Winry|Eclipse ✿
+Socket ·|Scanner
+Momo //|Uchiha [紅]
+Kernel|Carbon
+Kaito ||Itadori [黒]
+Gate|Grid
+✦ Gintoki|Hinata 404
+Cert ·|Shadow
+Illumi|Tokito ⛩
+Grep.ring0|Void
+Kuwabara ||NeoTokyo [月]
+Octal|Subnet 0x07
+Eugeo|Starfall
+Node Fuzzer|0xCC
+Fern //|Hollow [月]
+Proxy ||Panic
+Akaza|Sapporo
+Dev ::|Glitch
+Ichigo|Hatake
+ZeroDay|Subnet
+Tsukasa|Rengoku ☾
+Chroot.ring0|Systemd
+Yuno 蒼|Kitsune
+Daemon|Spoofer
+☾ Yuno|Akihabara 07
+Deep Daemon|0xCC
+Sanji 影|Osaka
+Frost ·|Silicon
+Guts 風|San
+Cobalt Zsh|0x64
+Giyu 龍|Nocturne
+Wraith.sec|Grid
+⚡ Tetsuo|Nara 24
+Omega ·|Daemon
+Hange 零|Valkyrie
+Shell|Phantom
+✦ Momo|Roronoa OVA
+Lock Sniffer|0xFFFF
+Asuka 虚|Shinazugawa
+Ash|TTY0 0xCC
+Power|Kusanagi ☾
+Krypt.tor|Tmux
+Zeref ·|Kitsune [魂]
+Echo|Chrome 0x3F
+Akame 黒|Eclipse
+Kernel|Loopback 0xCC
+Itachi ||Nakahara [忍]
+Patch.tty0|Terminal
+Anya //|Roronoa [魂]
+Cipher.eof|Linker
+✦ Albedo|Akaashi JP
+Cyber|Machine
+David 龍|Agatsuma
+Glitch ||Shadow
+Yujiro|Senju ✿
+Dark Ring0|0xC0
+Ichigo ·|Kenma [零]
+Socket //|Auditor
+✦ Dante|Itadori JP
+Gate.eof|Mainframe
+Killua|Yagami ✿
+Probe.pgp|Runner
+Nia|Tokito ⛩
+Buffer ||Auditor
+Kogami ·|Abyss [雷]
+Crypt Subnet|0x404
+Shikamaru 桜|Kyomu
+Onyx ||Cipher
+Rei|Sora
+Hard ·|Plan9
+★ Simon|Zenin EX
+Hard ::|Horizon
+Sungjin 闇|Itadori
+Awk.x64|Scanner
+Kagura|Zero ✦
+Phantom|Void 0xABCD
+☾ Musashi|Uchiha 07
+Proxy|Compiler 0xBAAD
+✿ Bishamon|Solstice 777
+Chrome Kernel|0x0F
+⛩ Byakuya|Uzumaki 02
+Void|Ghost
+⚡ Jellal|Trafalgar 07
+Cipher|Glitch 0xCAFE
+Mine|Shinazugawa ✿
+Nyx Backdoor|0xF0
+Aki ·|Tomioka [夜]
+Sub ::|Linker
+Lelouch|Uchiha ✿
+Firm //|Cracker
+Akutagawa //|Kitsune [猫]
+Lib|Null
+Jinshi ||Bokuto [星]
+Thread.v2|Kernel
+Giyu|Fushiguro ✿
+Shell //|Bytecode
+Illumi 星|Sano
+Ghost|Runner
+Ryuk|Yuki
+Nyx Spoofer|0x55
+Itachi 桜|Trafalgar
+Frost|Spoofer 0x8080
+Touka|Dazai ⛩
+Arc Null|0xD3
+Ging //|Ryuguji [猫]
+Cyber|Abyss 0x8080
+☾ Gogol|Yuki 777
+Glitch ·|Cipher
+Asuna ·|Akaashi [侍]
+Panic|Relay
+Yuno 猫|Spiegel
+Chrome|Panic 0x90
+⚡ Anos|Lamperouge 24
+Ghost|Zsh 0x90
+Yoruichi 夢|Nakahara
+Socket ·|Cipher
+⚡ Zenitsu|Twilight 777
+Glitch|OpenBSD 0x80
+Kamina|Tokyo ⚡
+Net|Loopback
+Shinobu ||Hyuga [星]
+Grep|Linux
+⚡ Levi|Agatsuma 24
+Trust //|Phantom
+Meruem|Fushiguro ⛩
+Salt|Interrupt 0xF0
+Yoko|Chan ⚡
+ZeroDay //|Systemd
+Feitan ·|Elric [忍]
+Vex.sec|Mainframe
+Yuji //|Zenin [夜]
+Fork.sec|Linux
+Kojiro 剣|Makise
+Ping|Hasher 0xC0
+Ayanokoji|Nakahara ✿
+Mutex|Trace 0x0F
+Sesshomaru 雨|Portgas
+Pulse Carbon|0xD3
+Okabe ||Uzumaki [紅]
+Netcat.eof|Vim
+⚡ Inuyasha|Nakahara EX
+Heap|Grid
+Sasuke|San
+Nano Bootloader|0x64
+Miyuki|Kusanagi
+Port Kernel|0x13
+Byakuya|Moonlight
+Chroot|Initrd 0xABCD
+Scar ||Lawliet [侍]
+Panic|Payload 0x90
+Haru 夢|Eclipse
+Drift.x64|Firewall
+Zeref ||Raiden [焔]
+Shadow ·|Localhost
+Meliodas|Nocturne ★
+Shard.tty0|Gentoo
+Rika|Twilight ✦
+Relay Carbon|0xFEED
+Ryuko|Sano ⛩
+Payload //|Keygen
+Tengen 剣|Shinigami
+Entropy|Carbon
+Fern 剣|Hoshi
+Alpha.sys|Debugger
+Shoto 雷|Shibuya
+Fault.tor|Register
+Esdeath 零|Ryuguji
+Block OpenBSD|0x1F
+Megumi ||Kenma [雨]
+Token ||Socket
+Near 忍|Hinata
+Net.ring0|Horizon
+✦ Ulquiorra|Osaka EX
+Cyber|Plan9 0x00
+Asta ||Kokoro [夢]
+Net|Netrunner
+☾ Gojo|Ronin 777
+Frame.pgp|Systemd
+Choso //|Zenin [雪]
+Live ·|POSIX
+Zoro|Tsuki ★
+Lib.tor|Overflow
+⚡ Hiei|Forger JP
+Trust Sandbox|0x777
+⚡ Yusuke|Gojo 777
+Buffer ||Gentoo
+Nagato //|Shiro [龍]
+Tor Bash|0xFEED
+Yoru 焔|Elric
+Hook.tor|Compiler
+Nezuko ·|Eclipse [紅]
+Onion Mainframe|0x8080
+Okabe|Tengu ✿
+Drift|Node 0x8080
+Levi ||Mugen [龍]
+Cyber ::|Hypervisor
+Tsukasa ||Shinjuku [狐]
+Patch|Tmux
+Kiyotaka 影|Yagami
+Mirror|TTY0
+★ Kagome|Lamperouge JP
+Chrome|Trace
+Yoriichi|Sora ⚡
+Key ·|Loopback
+Yujiro|Sano ✿
+Cold.tty0|Vortex
+✿ Mako|Akaashi 99
+Lib ||Overflow
+Shoto|Abyss
+Shell.sec|Localhost
+⛩ Igris|Itadori 404
+Awk ::|Encoder
+Alucard|Tomioka
+Back.ssh|Chrome
+Ban|Abyss
+Side ·|Specter
+Sora|Hyuga ✿
+Arc ::|Wraith
+☾ Levi|Okkotsu EX
+Quantum.eof|Nix
+Izaya|Elric ✦
+Root|Vector 0xD3
+Ichigo ||Midnight [霧]
+Dark|Carbon
+Saitama ·|Nara [星]
+Chrome|Encoder
+Yoruichi|Tsuki ★
+Ping ||Breaker
+☾ Reno|Shibuya JP
+Lib|Proxy 0x3F
+Sayaka|Twilight ★
+Tor|Hypervisor 0xF0
+Greed ||Gojo [影]
+Sigma ·|Carbon
+✦ Hiei|Kaze 07
+Key ·|Matrix
+Kaguya|Shinjuku
+Echo Seeker|0xA1
+✿ Albedo|Makise JP
+Firm|Keygen
+Megumi 夜|Dazai
+Panic|Systemd 0x777
+Esdeath ||Shinobi [凪]
+Heap //|Systemd
+Winry ||Rengoku [風]
+Deep|Drift
+☾ Inuyasha|Reaper XL
+Sudo|Zsh 0xCD80
+Dororo|Kage ⚡
+Buffer|Bytecode 0xE7
+Rukia|Ryuguji ✦
+Micro ::|Syscall
+Makima|Sensei
+Socket|Specter 0xFF
+Shiro|Forger
+Edge POSIX|0x41
+Kagura|Portgas ★
+Wraith|Allocator
+Shunsui|Kohai ✿
+Frost|Tmux
+Armin|Abyss ⛩
+Prism ||Cluster
+☾ Neferpitou|Domain 777
+Edge.tor|Wireguard
+Yami 星|Shiro
+Hook|Kernel
+Chahae //|Zoldyck [鬼]
+Phantom //|Grid
+Albedo 猫|Kokoro
+Patch ||Vector
+Mine ·|Nara [蒼]
+Pipe Sandbox|0x0F
+Jiraiya|Ackerman ✿
+Shadow Plan9|0x777
+☾ Ohma|Yume OVA
+Nyx|Chrome 0x3F
+Geto 星|Baji
+Octal|Kernel
+Yor|Spiegel ✿
+Ping ::|Neovim
+Quanxi|Sano
+Buffer ::|Loopback
+✦ Gabimaru|Shinjuku JP
+Cache ||Ghost
+Kaguya|Yagami ✿
+Gate ||TTY0
+Ayanokoji 星|Hashibira
+Firm|Auditor 0xFF
+Scar|Hatake
+Shard ::|Gentoo
+Yato ||Oni [月]
+Packet|Plan9
+⚡ Escanor|Kyoto 07
+Grid ·|Firmware
+Inuyasha 霧|Midnight
+Nyx|OpenBSD 0x3F
+Hijikata 雨|Briefs
+Payload|Rootfs 0x90
+✿ Juuzou|Reaper 777
+Core|Initrd
+Jellal 月|Lamperouge
+Trace ::|Allocator
+⚡ Stark|Kocho 02
+Mirror //|Cipher
+Sagiri ·|Kamado [虚]
+Grid Proxy|0xCD80
+★ Aoi|Kyomu OVA
+Static.eof|Relay
+Reigen ·|Kenma [夜]
+Kernel|Tunnel
+⛩ Gen|Rengoku 07
+Wraith|Tunnel 0x2A
+Jiraiya|Portgas ✿
+Zero Fuzzer|0xA1
+Tsukasa 忍|Tokyo
+Cobalt ::|Encoder
+Toji ||Okkotsu [風]
+Entropy Sniffer|0xCAFE
+Kogami 夢|Kaze
+Cold|Payload 0xC0
+Scar ||Yume [夜]
+Cobalt|Allocator
+★ Ayanokoji|Uchiha 02
+Rogue|Daemon
+Sanji 凪|Ackerman
+Vector Wraith|0xFEED
+Himmel ·|Sora [虚]
+Loop|Null
+Gabimaru|Nocturne ⛩
+Silent ||Arch
+Merlin ||Briefs [桜]
+Cert.dev|Onyx
+Akaza|Kun
+Delta|Root
+Tsukasa|Hoshi
+Grid Vortex|0xEF
+⚡ Kojiro|Elric OVA
+Thread ·|TTY0
+Merlin ·|Yagami [雪]
+Packet|Machine 0x8080
+Yor ||Kage [神]
+Mirror|Subnet
+Yoriichi 魂|Matsuno
+Sudo.bin|Vector
+Emilia ||Starfall [桜]
+Sigma ||Relay
+Asta 侍|Zenin
+Specter.pgp|Root
+Gintoki 雷|Kyomu
+Signal|Operator 0x01
+Asta ·|Sano [夜]
+Salt.v2|Glitch
+Luffy|Kun
+Probe|Tmux
+Kurama|Tengu
+Grep|Console 0xA1
+Tanjiro|Chan ★
+Nonce|Socket 0x1337
+Megumi 光|Shinobi
+Glitch ::|Circuit
+Momo|Kori
+Dev|Sniffer 0xF0
+Atsushi 狐|Kocho
+Lib Glitch|0x13
+Giyu ·|Kitsune [焔]
+Sudo ||Fuzzer
+Shinji|Senju
+Pulse|Probe
+Kurapika 黒|Shiro
+Ghost.x64|Exploit
+⛩ Rukia|Tokito EX
+Trap ||Exploit
+Gintoki|Uzumaki ★
+Thread|Tmux
+Kite //|Sano [猫]
+Pipe Initrd|0xCC
+Osamu|Iwakura
+Awk ::|Drift
+⚡ Tenma|Ryuguji OVA
+Kernel //|Drift
+Eris|Moonlight ⚡
+Hash DevNull|0xBEEF
+Grimmjow //|Kusanagi [星]
+Shadow.sec|Plan9
+Hoshina|NeoTokyo
+Net.ssh|Gentoo
+Orochimaru 魂|Forger
+Hash|Debugger 0xD3
+Nero 猫|Itadori
+Daemonx|Bytecode 0x0D0A
+⛩ Tsunade|Hanagaki OVA
+Pipe|Runner
+Tanjiro|Tengu ⛩
+Alpha.dev|Tunnel
+Yoriichi|Elric
+Byte Trace|0x7F
+Akane //|Akaashi [霧]
+Sys Terminal|0x07
+Rei|Kamado
+Binary|Circuit 0x07
+⛩ Muichiro|Chan 02
+Crimson.sec|Tmux
+Celty|Mugen ⚡
+Onyx ||Machine
+Rei|Gojo ☾
+Cipher.ssh|Initrd
+Atsushi|Tomioka ⚡
+Trace|Segment
+Obito|Dazai
+Hash|Disasm
+★ Zenitsu|Uzumaki OVA
+Jump|Spoofer
+Mikasa|Sensei ☾
+Syscall.pgp|Vortex
+Johan|Akaashi
+Obsidian|Root
+Makima|Spiegel ★
+Byte|Specter 0x9090
+Neferpitou|Zero ✦
+Hash|Circuit 0x64
+Hyakkimaru|Tokito ☾
+Echo|Null
+Levi 夜|Matsuno
+Hash|Initrd 0x55
+Sebastian|Rengoku
+Core|Sandbox 0xB4
+Dabi|Yami
+Nano|Hypervisor
+Meliodas //|Gojo [闇]
+Hex ·|Linux
+Lain ·|Wired [狐]
+Binary ||Shadow
+Todoroki|Tomioka ✿
+Shard|Neovim 0x777
+★ Tetsuo|Twilight 777
+Specter|Kernel
+Ging|Raiden ☾
+Root.sec|Firewall
+Kamina ·|Tokito [狐]
+Krypt ||Relay
+Levi 魂|Zenin
+Ghostly|Carbon 0xBAAD
+Tanjiro 狐|Tamashii
+Micro.dev|Void
+Nagato ||Elric [光]
+Ping|Obsidian
+Maki|Midnight
+Vex|Sniffer 0x07
+✦ Ren|Baji 02
+Mesh.sys|Overflow
+Shinji ||Valkyrie [紅]
+Opcode|Scheduler 0xE7
+Greed 闇|Fushiguro
+Ghost Tunnel|0xCC
+Ranpo|Kyoto
+Hash Seeker|0xFF
+⛩ Yami|Sensei OVA
+Vortex|Shellcode
+Stark ||NeoTokyo [光]
+Live|Register 0xBEEF
+Kirito|Zoldyck ⛩
+Tor Keygen|0x0D0A
+Kirito 月|Akihabara
+Nano|Linux 0xC0DE
+Yami 焔|Kamado
+Key ·|Arch
+Kishibe ·|Eclipse [狐]
+Token|Initrd
+Batou 闇|Kyoto
+Ash|Keygen
+Erza 雷|Portgas
+Gate.tty0|Overflow
+⚡ Yor|Kitsune XL
+Arc|Wraith
+Mina|Okkotsu ✿
+Nyx //|Ring0
+☾ Gen|Baji 24
+Ghost|Horizon 0x1337
+Nagato|Ronin ⛩
+Trust DevNull|0xCC
+✦ Hyakkimaru|Kocho XL
+Cold Shellcode|0xA1
+Akaza|Nocturne ⛩
+Vector|Carbon 0xC0DE
+Rengoku //|Hatake [剣]
+Crimson|Netfilter 0x41
+Yato 焔|Vinsmoke
+Silent.dev|Crackme
+⚡ Sebastian|Tsuki EX
+Frost Cipher|0xD3
+✦ Senku|Oikawa 02
+Salt.tty0|Machine
+Erwin ||Moonlight [零]
+Onyx.tor|Zsh
+Tatsuya 霧|Kohai
+Port.ring0|Breaker
+Kurapika 鬼|Starfall
+Trap ||Nix
+Gen ||Kohai [雨]
+Mutex Obsidian|0x64
+Obito ||Shinobi [魂]
+Bin Beacon|0x9090
+✿ Inosuke|Uchiha OVA
+Awk|Operator 0x3F
+Thorfinn //|Itadori [狐]
+Hard|Phantom 0x07
+Jellal|Sano
+Nyx|Operator
+Sebastian|Akihabara ☾
+Hook ·|Node
+Meliodas //|Itadori [光]
+Gate Keygen|0xC0DE
+Ban|Ryuguji ☾
+Awk ::|DevNull
+Rika 蒼|Agatsuma
+Frost|Systemd 0x13
+Madoka ||Osaka [雨]
+Thread.dev|Encoder
+✿ Natsu|Vinsmoke JP
+Root|Disasm 0x0F
+Hisoka 虚|Yami
+Static ::|Fuzzer
+Yuno //|Trafalgar [雨]
+Signal|Trace 0x0F
+Orochimaru 凪|Okabe
+Stack.x64|Cluster
+☾ Toji|Valkyrie 02
+Side|Allocator 0xA1
+Greed //|Senju [闇]
+Hard Trace|0x41
+Alucard|Geass
+Ghost Silicon|0xEF
+Dabi 月|Shibuya
+Krypt|Hypervisor
+Tetsuo ·|Uchiha [夜]
+Fork|Wire 0x01
+Tenma|Shinazugawa ★
+Mirror Initrd|0x8080
+Sesshomaru ||Nocturne [神]
+Loop|Pulse 0x80
+Edward 黒|Kokoro
+Firm|Sandbox 0x9090
+Loid|Elric ✿
+Mirror.v2|Grid
+Tengen ·|Yume [侍]
+Crimson Bytecode|0x0A
+Tsunade ·|Okabe [光]
+Salt ||Breaker
+Mina ||Shinazugawa [蒼]
+Specter|Ghost
+★ Igris|Elric 07
+Mutex|Hasher 0xCAFE
+Erwin 忍|Makise
+Syscall|Abyss 0xCC
+Nero 零|Nakahara
+Micro Netrunner|0xBEEF
+Aizen 魂|Kaze
+Ping|Disasm
+Levi 忍|Makise
+Prism.eof|Encoder
+Chrollo ||Kyoto [月]
+Frame|Handler
+✿ Saito|Zoldyck XL
+Onion|Gentoo
+⛩ Igris|Kyoto OVA
+Fault|Trace
+Yuta|Uzumaki ✦
+Shadow.bin|Proxy
+⚡ Yukine|Uzumaki 07
+Pulse.dev|Panic
+Gojo|Elric
+Fork.ssh|Node
+Takasugi 影|Donquixote
+Byte|Daemon 0x13
+✿ Dazai|Senpai JP
+Under|Console 0xC0
+Okita|Zero ✦
+Specter Compiler|0x42
+Frieren|Oikawa
+Cold|Matrix
+Araragi|Trafalgar
+Sigma|Trace 0x777
+Esdeath 夜|Shibuya
+Daemonx|Bootloader 0x8080
+✿ Yuta|Spiegel 99
+Trace ::|Linker
+Zoro|Kaze
+Thread Allocator|0xFEED
+Netero 魂|Hanagaki
+Trap.eof|Localhost
+Anya|Kuroo ⚡
+Vault.pgp|Root
+Gojo|Ryuguji
+Nmap|Pointer
+✿ Takasugi|Kyoto EX
+Heap Linker|0x64
+Okarun 月|Forger
+ZeroDay.sec|Chrome
+Ulquiorra 凪|Shinigami
+Crimson|Trace 0xCC
+Near|Chan
+Kernel|Netrunner
+✿ Roy|Shinazugawa 404
+Packet|Zero 0x55
+Sukuna 蒼|Valkyrie
+Lock ·|Cipher
+Asuka ·|Oni [桜]
+Over|Carbon
+Kuwabara|Zenin
+Block Bash|0xBAAD
+Quanxi|Reaper
+Kernel Netfilter|0xBAAD
+Ainz|Donquixote
+Patch Arch|0xC0DE
+Mami 雷|Gojo
+Sub ||Seeker
+Kuro|Ame ⚡
+Grid|Firewall
+Edward|Fushiguro
+Token ·|Linux
+Yukine|Iwakura ✦
+Hash ||Wire
+Mine ·|Yagami [氷]
+Back //|Backdoor
+Kaneda 光|Chan
+Firm|Watcher 0xFFFF
+Gabimaru 星|Tsuki
+Thread|Nexus
+Jellal //|Tsuki [夢]
+Dead Syscall|0x0D0A
+Rengoku|Tsuki ⛩
+Rogue|Vortex 0xC0DE
+Kamina ||Setsuna [蒼]
+Grep|Payload 0x8080
+Juuzou|Kocho ✿
+Vex Specter|0xCD80
+✦ Sukuna|Matsuno 99
+Shard Auditor|0xFEED
+☾ Touka|Zenin JP
+Port|Console 0x07
+Kagura|Kocho
+Hash.sec|Localhost
+⛩ Shikamaru|Oikawa OVA
+Alpha|Wire
+Izaya ||Senpai [影]
+Cobalt //|Wireguard
+Himmel|Solstice
+Beacon|Specter 0x01
+Gabimaru 夢|Hashibira
+Frame|Runner
+Mina|Zoldyck ★
+Delta|Seeker 0xFF
+Trafalgar|Ronin ⛩
+Chrome|Drift
+Albedo 忍|Hanagaki
+Side|Firewall 0xFFFF
+Kanao|Itadori ★
+Binary Root|0x41
+Hyakkimaru|Hashibira ★
+Chrome Horizon|0x07
+Turbo 侍|Hatake
+Ghostly|Horizon
+Juuzou 魂|Hatake
+Zero ||Trace
+Touka|Hollow
+Hard //|Interrupt
+Tatsuya //|Nara [凪]
+Thread ·|Subnet
+Undertaker|Umi
+Arc.eof|Allocator
+Meliodas|Matsuno
+Nmap Bash|0x7F
+Hyakkimaru 魂|Umi
+Wraith|Ring0
+Emilia 風|Abyss
+Cobalt.pgp|Ring0
+Toji 雨|Uzumaki
+Daemonx|Arch
+⛩ Kishibe|Ryuguji 404
+Cold.pgp|Scheduler
+Kuro|Yume
+Netcat.bin|Disasm
+Rukia ·|Oikawa [紅]
+Crimson ||Linker
+Garou|Setsuna
+Grid Linker|0x3F
+Dabi ||Akihabara [零]
+Fork.eof|Allocator
+✦ Rebecca|Donquixote XL
+Hook.eof|Sandbox
+Sebastian|Uzumaki ⛩
+Deep|Bash 0x0F
+Aoi ·|Kyoto [龍]
+Dev|Node 0xFFFF
+Saito|Elric
+Raw|Sniffer
+Yuta //|Shinazugawa [雪]
+Glitch|Parser 0xFFFF
+Inuyasha ||Umi [風]
+Grep|Syscall
+✦ Subaru|Hatake 24
+Live Panic|0x8080
+Armin|Kage
+Dark //|Netfilter
+⚡ Nezuko|Abyss 02
+Cache ·|Probe
+Ryo ·|Hanagaki [侍]
+Chroot ||Vortex
+Aki|Nocturne
+Micro Grid|0x64
+Gojo 鬼|Makise
+Netcat|Neovim
+Ayanokoji ||Zero [光]
+Net Sandbox|0x64
+Merlin 氷|Tomioka
+Beacon|Parser
+Eto|Ackerman ✿
+Probe Auditor|0xFF
+Quanxi|Hashibira ✿
+Back.pgp|Glitch
+Hijikata|Makise
+Static|Disasm 0x64
+Kurapika //|Kuroo [雷]
+Frost|Wraith 0x0A
+Asta 闇|Kage
+Cobalt Fuzzer|0xFEED
+Homura|Sapporo ⚡
+Core ·|Encoder
+Kite ||Shinazugawa [紅]
+Mesh|Spoofer 0x00
+Kanao|Kamado ✦
+Micro|Vortex 0xA1
+Guts 風|Tengu
+Onyx|TTY0 0x55
+Haru ||Forger [虚]
+Ping|Matrix 0xBEEF
+★ Yoru|Chan EX
+Boot|Daemon 0x1337
+Vash 霧|Kokoro
+Live|Payload 0x0A
+☾ Sora|Yami JP
+Binary //|Obsidian
+Yukine|Uzumaki ☾
+Boot //|Cipher
+Shoto 夜|Otaku
+Trap|Vector
+Tengen|Spiegel
+Route ·|Console
+Eto|Starfall
+Rogue|Cluster 0x1337
+Merlin 侍|Shinjuku
+Specter|Spoofer 0xABCD
+Yuki 星|Hollow
+Omega.tor|Gentoo
+Sayaka 雷|Setsuna
+Sub|Mainframe 0x41
+Noelle|Solstice
+Patch|Allocator 0xEF
+Megumi ||Yami [鬼]
+Nano.eof|Compiler
+Tsukasa ·|Portgas [夢]
+Kernel|Bootloader
+Shisui //|Rengoku [氷]
+Bin|Scanner
+Zeref ||Reaper [影]
+Netcat|Machine 0xBAAD
+✦ Itachi|Ronin JP
+Shard ||Beacon
+Araragi ·|Kuro [魂]
+Krypt.dev|Nix
+Yato|Elric ✦
+Token|Bytecode
+Eren //|Iwakura [侍]
+Nyx.tty0|Cipher
+Kenpachi|Kyomu ⛩
+Cyber.x64|Relay
+Yami|Mugen
+Ping|Hasher
+✿ Jinshi|Tokyo 777
+Thread|Initrd 0xD3
+Okabe|Shinigami ✿
+Patch Segment|0x1F
+Shoto|Shibuya
+Krypt.sys|Packet
+Mako ·|Akaashi [蒼]
+Vector ::|Systemd
+Akame|Matsuno ✿
+Drift Sector|0x64
+Sagiri //|Wired [星]
+Frame|Wire 0xBEEF
+✿ Grell|Solstice EX
+Ping|Overflow 0xC0
+⚡ Araragi|Forger XL
+Crypt //|Node
+Neferpitou 氷|Hanagaki
+Silent|Bytecode
+Sasuke 星|Valkyrie
+Loop.v2|Spoofer
+Tsunade|Phantom
+Hard.v2|Socket
+Okita //|Solstice [侍]
+Over ||Linux
+Rei 雪|Uchiha
+Trust|Firmware 0x13
+Gabimaru 狐|Yagami
+Dead Cluster|0x00
+Starrk ||Kocho [星]
+Bin|Loopback 0x07
+Shikamaru|Twilight
+Key|Vim
+Yuta 焔|Bokuto
+Opcode.sec|Nix
+Greed //|Oikawa [夢]
+Over POSIX|0xD3
+Nezuko|Kitsune ✦
+Root.ssh|Vortex
+Baki|Matsuno
+Stack|Hasher
+✦ Tanjiro|Abyss JP
+Hash One|0xB4
+⚡ Bishamon|Abyss 02
+Vault|Obsidian
+Ciel|Nocturne ★
+Hash ·|Vim
+Starrk|Kage
+Crypt|Overflow
+Ohma ||Osaka [星]
+Null.x64|Linker
+Mine 猫|Chan
+Beacon|Bootloader
+Momo //|Kokoro [夜]
+Shell|Cipher 0x8080
+Subaru|Akihabara
+Fork ||Register
+Homura|NeoTokyo
+Zero.tor|Obsidian
+Shikamaru 光|Kaze
+Hex ||Hypervisor
+Shisui|Kitsune ⛩
+Mesh Register|0x0D0A
+☾ Shinobu|Twilight EX
+Cobalt Console|0xEF
+Haru|Spiegel
+Mesh OpenBSD|0xCC
+★ Near|Umi 24
+Kernel.sys|Nexus
+Sagiri //|Shinazugawa [焔]
+Daemon //|Bash
+✦ Tatsumi|Okkotsu 07
+Shell|Packet 0xCAFE
+Dororo 猫|Oikawa
+Sigma.pgp|Initrd
+⛩ Yami|Tokyo 02
+Delta.dev|Bytecode
+Hijikata 神|Yuki
+Cyber Pulse|0x9090
+Yoriichi|Kohai
+Crypt|Overflow 0x42
+Kisuke|Uzumaki
+Sudo.ring0|Subnet
+✿ Jellal|Sano OVA
+Ping|Rootfs
+Yami|Rengoku ☾
+Cert|Vector 0x0D0A
+Atsushi|Briefs
+Port|Initrd 0x0F
+Rebecca|Sora ✿
+Dark|Protocol
+Makishima ·|Itadori [魂]
+Beacon|Shadow
+Alice ||Tengu [風]
+Back ::|Payload
+Makishima|Fushiguro
+Trap.v2|Register
+Chrollo ||Kage [侍]
+Bin Segment|0x2A
+⛩ Celty|Domain OVA
+Nano //|Gentoo
+Kogami|Ame
+Panic Spoofer|0xFFFF
+Tatsumi //|Solstice [桜]
+Frame Vector|0x90
+Dante 剣|Kyoto
+Crimson|Compiler 0xA1
+Killua|Senju
+Specter|Firmware 0x80
+Tenma 鬼|Zenin
+Signal Arch|0x777
+Rimuru|Satou
+Live|OpenBSD
+⚡ Orochimaru|Kamado 777
+Gate //|Hypervisor
+✦ Alphonse|Donquixote EX
+Shard ·|Zsh
+Momo ||Ronin [猫]
+Alpha|Proxy
+Hisoka ·|Wired [龍]
+Dev Segment|0x01
+Saito|Shinjuku
+Echo|Cracker 0x3F
+Kamui 霧|Mugen
+Grep|Circuit 0x9090
+Kaneda|Zenin
+Relay|Hasher 0x80
+Katsura|Yuki ★
+Firm|Bash 0x64
+Gintoki //|Kageyama [龍]
+Void|Ring0 0xC0DE
+Gogol|Sora ☾
+Pulse.ring0|Vector
+✿ Yuji|Nocturne 24
+Hook.eof|Plan9
+Himmel 虚|Yuki
+Static Trace|0xC0DE
+Netero ·|Shiro [鬼]
+Netcat|Loopback 0x42
+Igris ||Baji [焔]
+Void Fuzzer|0xCD80
+Tenma|Otaku ★
+Silent|Watcher
+⛩ Albedo|Donquixote XL
+Hash ·|Abyss
+Subaru //|Uzumaki [凪]
+Omega.ssh|Grid
+Grimmjow //|Kaze [雨]
+Syscall|Nix 0x01
+Fern //|Starfall [雨]
+Back|Nix
+Yoruichi|Ryuguji ⛩
+Buffer Cluster|0xC0
+Hoshina|Matsuno ✿
+Boot|Loopback
+Ryo 霧|Sora
+Wraith //|Tunnel
+Anya ·|Starfall [凪]
+Octal|Watcher
+Kaneda 鬼|Yuki
+Null ·|Subnet
+✦ Shanks|Shibuya 24
+Back Grid|0x2A
+Maki ||Fushiguro [星]
+Vortex Proxy|0x0A
+Kaneki|Shiro
+Octal.v2|Terminal
+Hyakkimaru //|Twilight [夜]
+Buffer|Machine 0x2A
+Frieren|Kokoro
+Under|Probe
+Obito|Elric ✦
+Nano //|Auditor
+Kyoko|Iwakura ✦
+Jump.sec|Void
+Roy ·|Tokyo [霧]
+Grep|Hasher 0xFF
+Satsuki|Kitsune
+Onion ::|Tmux
+Aoi ·|Tomioka [忍]
+Awk|Parser
+Nia|Zero
+Salt Interrupt|0xC0DE
+Grell ||Chan [神]
+Kernel ||Terminal
+Meliodas 夢|Rengoku
+Ping|OpenBSD
+Okita|Kuroo
+Alpha|Breaker 0xE7
+Vergil 蒼|Domain
+Loop|Bytecode
+Mina 夢|Sensei
+Proxy.pgp|Void
+Miyuki|Ryuguji
+Opcode|Arch 0x64
+Hiei 霧|Lawliet
+Salt Phantom|0xA1
+Kobeni|Satou ★
+Panic|Netrunner
+Kiyotaka|Hanagaki
+Dark|Parser
+☾ Spike|Makise 777
+Micro|Kernel 0xEF
+Batou|Sensei
+Awk ||Kernel
+Fyodor|Eclipse ⚡
+Bin ·|Beacon
+Yusuke 夜|Fushiguro
+Socket.v2|Compiler
+Nezuko 雷|Kageyama
+Tor.dev|Nix
+Lucy|Hyuga
+Relay.pgp|Glitch
+Minato ||Baji [紅]
+Loop Console|0xB4
+Madoka 雨|Kori
+Ping Zsh|0x07
+Ainz 紅|Kage
+Gate ·|Sandbox
+Yoriichi|Chan ☾
+Omega.pgp|Panic
+Kaito|Tokito ✦
+Raw Chrome|0xDEAD
+Escanor|Itadori
+Krypt|Vim
+Madara //|Starfall [鬼]
+Route ·|Neovim
+Asuna|Bokuto
+Panic|Onyx
+Levi|Kageyama ☾
+Buffer|Overflow
+Violet|Kun
+Cyber Console|0x07
+Lain|Umi
+Ghostly|Fuzzer
+Mina|Kun ✿
+Beacon.v2|Console
+Guts|Yagami ✿
+Null.sec|Compiler
+Natsu|Yagami ⚡
+Onyx.sys|Subnet
+David //|Otaku [狐]
+Sys Subnet|0x0A
+Gojo|Zoldyck ⛩
+Bin Glitch|0x9090
+Megumi 虚|Hinata
+Cyber|Circuit
+Madara 氷|Sora
+Node Compiler|0xABCD
+Yujiro|Tengu ✿
+Shard.tty0|Vortex
+Greed|Shinazugawa
+Neon Interrupt|0x1337
+Ryuk //|Setsuna [月]
+Fork|Keygen
+✿ Ren|Midnight OVA
+Bin|Spoofer
+Musashi|Setsuna ☾
+Fork ::|Abyss
+Takasugi|Kaze
+Prism ||OpenBSD
+✿ Shizuo|Dazai 24
+Pulse Panic|0x01
+Ainz|Yagami
+Cert ||Pulse
+⚡ Sanji|Uzumaki JP
+Daemon.bin|Onyx
+Alphonse|Rengoku ✦
+Payload ::|Specter
+⛩ Rei|Yume 777
+Rogue.ssh|Backdoor
+Kaneda 蒼|Senju
+Dark //|Null
+Miyuki ·|Bankai [黒]
+Raw //|Auditor
+Turbo|Mugen ☾
+Crypt.bin|Payload
+Katsura|Kuro
+Mirror Segment|0xD3
+Kaguya ||Chan [神]
+Over ||Cluster
+☾ Stark|Baji OVA
+Token //|Vortex
+Scar 光|Yami
+Chrome|Abyss
+Illumi|Hanagaki
+Micro Trace|0x0A
+Denji|Nocturne
+Frame POSIX|0xCD80
+Zenitsu|Tokito ☾
+Key|Initrd
+Hijikata|Tomioka ★
+Vortex|Compiler 0x1F
+✦ Kamina|Lamperouge 99
+Static|Trace 0x777
+Hijikata ||Solstice [剣]
+Lib.v2|Overflow
+⛩ Spike|Midnight 777
+Pulse One|0x80
+Jellal|Iwakura ⛩
+Boot|Bytecode 0x13
+Akaza|Kamado ✿
+Grep.sys|Cobalt
+Homura //|Nakahara [凪]
+Dark.pgp|Systemd
+Yuki|Yuki ☾
+Vortex //|Matrix
+⚡ Haru|Kageyama 07
+Hook.bin|Cluster
+⛩ Hange|Vinsmoke JP
+Omega //|POSIX
+⚡ Asta|Shinazugawa 07
+Ghost|Vortex 0x01
+Asta|Kusanagi
+Vex|Ring0
+Yhwach|Itadori ⛩
+Echo ·|Drift
+Anos|Dazai ✦
+Key ||Null
+Obito|Nocturne ⚡
+Glitch Crackme|0xFFFF
+Feitan|Kenma
+Netcat Shadow|0xBEEF
+Nia|Kyomu ⛩
+Side|Node
+Frieren|Tokito ☾
+Route ::|Wireguard
+Shinji 桜|Trafalgar
+Pulse.tor|Panic
+Motoko|Spiegel
+Key|One
+Nanami 侍|Rengoku
+Key OpenBSD|0x42
+Kogami|Raiden
+Shard|Register 0x42
+Himmel //|Nara [光]
+Dead //|Void
+Sagiri|Kocho ✿
+Syscall|Packet
+Ren //|Baji [侍]
+Cobalt|Fuzzer
+Minato ·|Ronin [忍]
+Neon ::|Phantom
+✿ Hisoka|Nocturne 02
+Key Hasher|0xE7
+Greed 剣|Hyuga
+Core|Grid 0x777
+⚡ Denji|Domain 02
+Heap|Auditor
+Kikoru|Uchiha ✦
+Binary|Interrupt
+⛩ Feitan|Yagami 07
+Payload.sec|Sandbox
+Nia ||Solstice [焔]
+Daemon ·|Subnet
+Kakashi|Kuroo
+Phantom ::|Circuit
+Tenma|Baji
+Daemon //|Glitch
+Kyoko|Spiegel ✿
+Onyx.v2|Carbon
+Grell 凪|Tokito
+Node ||Initrd
+Kyoko 闇|Nakahara
+Arc Daemon|0x9090
+Anos|Trafalgar ★
+Back|Payload
+Giyu|Tokito ⛩
+Dead|Allocator
+Kokushibo ||Sano [蒼]
+Static|Mainframe 0x2A
+Choso|Midnight
+Neon|Pulse 0xA1
+Jiraiya|Ame
+Pulse ||Horizon
+Batou ·|Osaka [魂]
+Wraith Cracker|0x41
+Reigen //|Akaashi [風]
+Phantom Compiler|0x01
+Zenitsu|Senju ✦
+Side|Pointer 0xA1
+Momo|Zenin ★
+Lib|Overflow
+Haru|Elric
+Neon //|Vim
+Kurapika|Chan ☾
+Side|Horizon
+Rukia|Yuki
+Net ||Bash
+Kobeni ||Shibuya [剣]
+Trust|Wire
+⛩ Ayanokoji|Roronoa EX
+Shell Vector|0xDEAD
+Genos|Okabe ⛩
+Stealth ::|Circuit
+Okita|Ackerman ★
+Drift|Cipher
+✿ Kaneki|Akihabara 02
+Chroot|Specter 0x42
+Genos|Zoldyck
+Crimson.eof|Glitch
+✦ Araragi|Yagami OVA
+Firm|Linux 0xBAAD
+Madoka 神|San
+Glitch.x64|Netfilter
+Trafalgar|Kamado
+Ghost|Nexus
+Obito|Yuki
+Port ::|Debugger
+✿ Makishima|Otaku JP
+Glitch Obsidian|0xCD80
+Ulquiorra|Kyomu
+Pipe|Bootloader 0x55
+Kenshin ·|Roronoa [零]
+Prism Shellcode|0x404
+Ciel 月|Hanagaki
+Ghostly|Carbon
+Askeladd|Eclipse ☾
+Mutex Proxy|0x07
+Kanao|Phantom
+Octal|Overflow
+Quanxi ||Vinsmoke [神]
+Lib //|Interrupt
+Grell|Kori
+Shell Firmware|0xCC
+Yuji 風|Hinata
+Relay ||Bytecode
+Tenma //|Kamado [狐]
+Dev|Syscall
+Saitama|Spiegel
+Sudo.sec|Scheduler
+⚡ Tenma|Elric 24
+Shell Disasm|0xFF
+Okarun 霧|Hashibira
+Thread|Probe
+Sebastian 蒼|Phantom
+Hex|Encoder
+★ Mako|Kyomu 777
+Vault|Socket 0x404
+✦ Akutagawa|Kun JP
+Void|Specter 0x7F
+Batou|Shinazugawa ✦
+Socket Netfilter|0x1337
+Toji 鬼|Kokoro
+Arc|Register 0x42
+Illumi|Hollow ⚡
+Zero ·|Glitch
+Maomao 夜|Midnight
+Byte Spoofer|0xBEEF
+Sagiri ·|Shinigami [紅]
+Stack.ring0|Root
+✿ Musashi|Roronoa 07
+Rogue Exploit|0x07
+✿ Ranpo|Twilight JP
+Byte //|Tmux
+Kojiro 夜|Ame
+Bin ::|Cracker
+Nagato|Akihabara
+Mirror.sys|Backdoor
+Sanji|Domain ☾
+Cyber //|Pointer
+Arima ·|Kenma [魂]
+Jump //|Arch
+Kamina|Shinjuku
+Dead|DevNull
+Quanxi|Kuroo
+Heap Machine|0x1337
+Tengen|Kageyama ✦
+Cipher ::|Disasm
+Stark ·|Kaze [龍]
+Trust|Ghost 0x2A
+Tengen|Matsuno
+Hex.sys|Localhost
+Ryo ||Hanagaki [鬼]
+Daemon Ring0|0xA1
+Mash 雪|Uzumaki
+Entropy Glitch|0x64
+✿ Neferpitou|Kyoto JP
+Shadow|Payload
+Senku 星|Raiden
+Rogue|Daemon 0x0A
+Sanji|Kun
+Trap.v2|Gentoo
+Dante 凪|Tomioka
+Quantum Breaker|0x00
+★ Sagiri|Kyoto 07
+Nyx|Seeker 0xC0DE
+Todoroki|Osaka ★
+Cyber.tty0|Firewall
+Shigeo ||Tomioka [雨]
+Edge One|0x64
+Garou|Fushiguro ☾
+Cyber.dev|Seeker
+Tenma 紅|Itadori
+Beacon.eof|Debugger
+Chrollo|Senpai
+Route ·|One
+Satsuki ·|Kyoto [夜]
+Stack|Scanner
+Winry|Hyuga
+Ping Rootfs|0xF0
+✦ Madoka|Ryuguji 99
+ZeroDay.v2|Disasm
+Izaya|Kaze
+Boot Chrome|0x0A
+Shinobu|Zero
+Mirror|Panic 0x7F
+Tatsumi ·|Yuki [剣]
+Relay|Overflow
+Alucard ·|Tamashii [光]
+Port|Specter
+Kuwabara 蒼|Zenin
+Deep.x64|Register
+⛩ Nezuko|Okkotsu 777
+Lock|Sector 0x9090
+⛩ Shisui|Zero XL
+Over.bin|Systemd
+Meruem //|Uzumaki [風]
+Root.tor|Panic
+★ Quanxi|Nakahara EX
+Quantum|DevNull 0xE7
+Yuta|Kitsune ⛩
+Packet ::|Abyss
+✦ Thorfinn|Ackerman 404
+Vex.pgp|Gateway
+★ Jiraiya|Satou OVA
+Null|Silicon
+Meruem|Geass
+Cyber Subnet|0xE7
+Sebastian 凪|Chan
+Cold.v2|Initrd
+Vergil|Agatsuma
+Fault.eof|Node
+Merlin|Satou
+Obsidian Sector|0x8080
+Mikasa|Makise
+Nyx.sys|Daemon
+Tsunade|Zenin ☾
+Core|Payload
+Haru 風|Hollow
+Pulse|Onyx
+Trafalgar 鬼|Forger
+Nmap|Handler 0x7F
+Hyakkimaru|Zero
+Dead.pgp|Neovim
+Winry|Akihabara ⚡
+Phantom|Gentoo
+Power|Abyss
+Void ||Hypervisor
+Thorfinn ||Solstice [焔]
+Frame.sys|Ring0
+Greed 蒼|Kori
+Frame|DevNull 0xCC
+⚡ Mine|Forger 07
+Netcat //|Cluster
+Izaya 雪|Tomioka
+Octal Node|0x1337
+Kiyotaka 忍|Starfall
+Chrome ·|Mainframe
+✿ Bishamon|Midnight 02
+Alpha //|Overflow
+Inosuke 雨|Bokuto
+Trust.pgp|Firewall
+★ Shoto|Kenma XL
+Arc ·|Encoder
+Spike 風|Kohai
+Kernel.bin|Systemd
+Dante 神|Kori
+Vex|Vim
+Atsushi|Yagami ⛩
+Net Spoofer|0xCC
+Netero //|Shiro [黒]
+Syntax|Arch 0xE7
+Near|Agatsuma
+Fork|Null 0xC0DE
+✦ Ohma|Moonlight XL
+Frost Zero|0xEF
+Anos 桜|Oni
+Cyber|Onyx
+Rukia ||Zero [虚]
+Ping //|Zero
+Chahae|Kurosaki
+Loop.eof|Cracker
+Yoruichi 忍|Tengu
+Awk|Carbon 0xB4
+Shoto 神|Neko
+Root|Breaker 0x7F
+Esdeath|Setsuna ✦
+Grid ·|Cobalt
+Muichiro|Shiro ☾
+Prism.eof|Handler
+Garou 夢|Sora
+Trace.ssh|Glitch
+Kanao 忍|Kenma
+Awk|Panic 0x0A
+Zenitsu|Vinsmoke
+Buffer.ring0|Segment
+Thorfinn|Neko
+Payload|Terminal 0x0D0A
+Hitsugaya 鬼|Shinjuku
+Crypt.ssh|Chrome
+Gabimaru|Tomioka ✦
+Beacon ||Netrunner
+Kurisu ||Akihabara [龍]
+Hook|Vim
+Eris|Uzumaki ⛩
+Wraith|Horizon 0xCD80
+Makima|Hyuga ★
+Dead|Subnet
+Sora 霧|Okabe
+Thread|Matrix 0xABCD
+Mami 夢|Satou
+Port Silicon|0x00
+Ciel 侍|Chan
+Prism|Silicon 0x07
+Akane|Oni ✦
+Tor|Arch 0xFEED
+Esdeath //|Portgas [紅]
+Awk Seeker|0x64
+Hijikata|Hanagaki ✿
+Syntax|Systemd
+★ Takasugi|Shiro XL
+Omega.bin|Watcher
+Stark 忍|Kun
+Bin|Gateway
+Eren|Lawliet ✿
+Cert Nexus|0xC0DE
+Ainz 蒼|Valkyrie
+Sys.dev|Null
+Trafalgar|Kuro
+Dark|Hypervisor
+Tanjiro|Kusanagi
+Fault ||Initrd
+Neferpitou ||Neko [龍]
+Hard|Syscall 0x9090
+Aki|Domain ✿
+Gate|Nexus 0x404
+Celty|Vinsmoke
+Frost //|Zero
+Batou|Ryuguji
+Socket ::|Crackme
+Greed|Akihabara
+Loop|Socket
+Anya 光|Abyss
+Lib TTY0|0xC0
+Todoroki|Geass ⛩
+Shell DevNull|0xD3
+Sebastian|Ame
+Byte|Pointer
+⛩ Hijikata|Baji EX
+Shadow //|Terminal
+Todoroki|Kocho
+Route ·|Crackme
+Obito //|Shinobi [光]
+Probe.pgp|Parser
+Yoru|Yume ✦
+Silent ::|Gateway
+Musashi 魂|Neko
+Onyx.ssh|Gentoo
+Haru ·|Trafalgar [夜]
+Back.v2|Relay
+Kaneda //|Ame [鬼]
+Bin Panic|0x8080
+Orochimaru 零|Wired
+Cache|Drift
+Trafalgar|Vinsmoke ☾
+Silent|Machine 0xA1
+Eugeo //|Okkotsu [桜]
+Mesh|Runner
+Sora //|Kurosaki [夢]
+Omega|Shadow 0x0A
+Anos|Sensei
+Syntax ::|Daemon
+Ichigo //|Kyomu [風]
+Mutex Socket|0x01
+Madoka 魂|Fushiguro
+Over.tty0|Runner
+⚡ Chuuya|Hatake 24
+Phantom|Packet 0xCAFE
+Hisoka|Senpai
+Octal|Nexus
+Power|Zero ⛩
+Drift ·|Hasher
+Arima|Yeager ⛩
+Omega.x64|Runner
+Sukuna 忍|Abyss
+Gate //|Cracker
+Zerotwo //|Bankai [龍]
+Frame.x64|Specter
+✦ Nia|Yuki EX
+Probe|Systemd 0xE7
+Lelouch 星|Sama
+Beacon Sniffer|0xF0
+Violet ||Kitsune [雪]
+Byte|Specter
+★ Mello|Yami OVA
+Under //|Tunnel
+Reno 氷|Akaashi
+Alpha.pgp|Machine
+⚡ Shinobu|Umi 777
+Drift ·|Bootloader
+Ohma 忍|Bankai
+Jump ·|Socket
+✦ Merlin|Tengu OVA
+Ping ·|Null
+Tanjiro|Raiden ★
+Micro Initrd|0xCD80
+Zeref ·|Shinobi [龍]
+Vex Vortex|0xD3
+Kogami|Hanagaki ✦
+Hard Root|0x0D0A
+Escanor|Osaka
+Cold.tty0|Beacon
+⛩ Saitama|Vinsmoke 777
+Frame ·|Pulse
+✿ Noelle|Okkotsu 24
+Chroot Syscall|0x90
+Kuro ·|Setsuna [龍]
+Dead Panic|0xCD80
+✿ Akutagawa|Hashibira EX
+Socket|Hasher
+Tsunade 雪|Kageyama
+Silent Disasm|0xCC
+Jinshi|Agatsuma
+Dev ||Panic
+Yhwach ·|Yagami [虚]
+Entropy|Glitch
+Noelle ||Zero [零]
+Heap ·|Kernel
+Kogami 猫|Donquixote
+Crimson //|Watcher
+Gintoki|Umi ✦
+Salt.v2|Register
+Tatsumi 鬼|Bokuto
+Jump|Mainframe
+Saitama|Midnight ✦
+Packet.ring0|Firmware
+Igris|Tengu
+Stack|Rootfs
+Kokushibo 雪|Kurosaki
+Cert.tor|Seeker
+✿ Akame|Tsuki JP
+Dev.bin|Systemd
+Toji //|Yagami [影]
+Syscall Hasher|0xA1
+✿ Izaya|Senpai XL
+Mesh ::|TTY0
+Ban 焔|Vinsmoke
+Over|Overflow
+☾ Tsukasa|Shinigami 02
+Side|Netrunner
+⛩ Dororo|Kamado 404
+Salt|Nix
+⛩ Dabi|Satou 24
+Block|Silicon
+Kyoko|Raiden ⚡
+Dev Gentoo|0x1337
+Illumi|Raiden
+Chroot ·|Arch
+Asta 星|Kuroo
+Back.eof|Machine
+Haru|Moonlight ⛩
+Signal|Parser
+Alphonse //|Spiegel [影]
+Null|Register 0x80
+★ Mina|Kurosaki 99
+Probe Cobalt|0x90
+Turbo|Twilight ⚡
+Chroot.eof|Shadow
+Madara 龍|Ryuguji
+Null|Root
+⚡ Chuuya|Nocturne 07
+Sys|Nix
+Inuyasha ||Uchiha [凪]
+Grid //|Segment
+Loid|Kori
+Fork|Vortex 0x0F
+Arima 焔|Senju
+Patch|Linker 0x0A
+Yusuke|Oikawa
+Kernel|Horizon 0x00
+Feitan 風|Okkotsu
+Buffer ||Scanner
+Gaara|Yami
+Opcode|Firmware
+Igris|Raiden
+Silent Zero|0xA1
+Ryo|Kokoro ✿
+Chroot.pgp|Zero
+⚡ Killua|Hyuga 07
+Pipe.ssh|Spoofer
+☾ Greed|Fushiguro JP
+Shard //|Horizon
+⚡ Saitama|Tsuki 777
+Zero Interrupt|0x2A
+Nezuko|Hyuga
+Salt.eof|Systemd
+Tsunade //|Starfall [黒]
+Quantum|Disasm
+Dororo 桜|Kurosaki
+Phantom|Firewall
+Undertaker|Ryuguji
+Probe ||Horizon
+Tsukasa //|Otaku [龍]
+Net.eof|Socket
+Kenshin ||Kusanagi [星]
+Wraith|Localhost
+☾ Turbo|Zero 02
+Mutex.tty0|Cobalt
+Johan //|Itadori [紅]
+Ash|Operator
+Tatsumi|Zero
+Edge.sys|Shellcode
+Gaara //|Setsuna [星]
+Void|DevNull
+Kakashi //|Baji [桜]
+Token Linux|0x0D0A
+☾ Killua|Sano XL
+Hard|Payload
+Yuta ·|Hashibira [雷]
+Mesh|Tmux
+✿ Gintoki|Kage 07
+Beacon|Loopback
+Vergil ||Kokoro [忍]
+Null|Firewall
+Kikoru|Eclipse ✦
+Pulse.x64|OpenBSD
+Izaya|Shinobi
+Patch|Zero 0x42
+Stark 神|Agatsuma
+Onion Keygen|0x0D0A
+Violet|Kohai ✦
+Chroot Socket|0x55
+Inosuke|Itadori ✿
+Daemon ·|Bootloader
+Giyu|Kageyama
+Echo|Netrunner
+Kaneki //|Briefs [霧]
+Awk|Compiler 0xFEED
+Rukia|Ryuguji ⚡
+Sudo|Nix 0x0F
+Byakuya|Kuro ✦
+Edge.ssh|Spoofer
+✦ Johan|Mugen JP
+Payload|Pointer
+Araragi ||Hanagaki [剣]
+Prism|Shell 0x0F
+Alucard 紅|Briefs
+Root|Node
+Eugeo|Baji
+Null|Zero
+Sagiri 風|Elric
+Bin|Trace 0xCD80
+Saitama //|Elric [黒]
+Entropy ||Netrunner
+Kaneki|Spiegel
+Block|TTY0
+Loid 星|Midnight
+Buffer|Neovim
+☾ Mine|Portgas 02
+Cipher|Machine
+Geto|Gojo ⛩
+Deep Backdoor|0xDEAD
+Yuji 月|Ame
+Under|Exploit
+Ryuko|Uzumaki ★
+Entropy|Netrunner 0xC0DE
+Kafka //|Okkotsu [蒼]
+Hook|Linux
+Osamu|Kenma
+Static.pgp|Scheduler
+Eto //|Reaper [風]
+Obsidian Backdoor|0xA1
+Sukuna|Kokoro ✿
+Panic|Neovim 0xBEEF
+Ainz|Shinobi ✿
+Cert|Rootfs
+★ Obito|Solstice XL
+Vex|Debugger
+Maomao 氷|Kohai
+Static ::|Spoofer
+✦ Sanji|Forger 07
+Chrome|Pulse 0x13
+Sayaka ·|Tengu [夢]
+Kernel|Kernel
+Saitama|Domain
+Jump.ring0|Neovim
+Mine|Rengoku ⛩
+Buffer|Carbon 0x9090
+Kokushibo 剣|Roronoa
+Heap|Breaker 0xCAFE
+Tengen|Roronoa ⚡
+Lock.bin|Drift
+Sanji ||Starfall [闇]
+Fault|Grid 0x8080
+Inosuke|Otaku ⚡
+Binary ·|Systemd
+Kikoru|Yami ⚡
+Prism ·|Firmware
+⚡ Chahae|Kyomu 99
+Block Zsh|0xCAFE
+★ Saito|Gojo EX
+Opcode.eof|Auditor
+Hijikata //|Nara [凪]
+Void|Bash
+Anya 鬼|Domain
+Patch|Carbon
+Nezuko ||Nara [光]
+Ash ·|Spoofer
+Rebecca|Hinata ✿
+Beacon|Gentoo
+Minato|Spiegel ✿
+Mirror|Machine
+Tanya|Shibuya
+Omega|Relay
+Hitsugaya|Uzumaki ⚡
+Daemon Circuit|0x0F
+Maomao 霧|Trafalgar
+Edge //|Operator
+Hiei|Geass ✿
+Omega Vortex|0xE7
+Mami|Twilight ⛩
+Entropy.sec|OpenBSD
+Ulquiorra 光|Hinata
+Stealth ·|Scheduler
+Kagura|Mugen ⚡
+Cache|Seeker
+✦ Greed|Geass EX
+Cobalt ::|Sandbox
+Haru ||Ackerman [風]
+Packet|Interrupt
+Makima|Starfall ☾
+Drift ::|Bytecode
+Batou 焔|Reaper
+Drift.tty0|Terminal
+Dante ·|Makise [黒]
+Arc.eof|Specter
+Trafalgar 闇|Kuroo
+Awk Loopback|0x2A
+Illumi 月|Lawliet
+Vector|Encoder 0xC0DE
+Tatsumi ||Trafalgar [光]
+Cyber|Proxy 0xB4
+Makima|Zoldyck
+Pipe.dev|Bytecode
+✦ Zoro|Hatake 02
+Fault.v2|Segment
+Zenitsu 神|Shinazugawa
+Cold Node|0x7F
+Mina|Wired ★
+Packet|Netfilter
+Homura //|Kokoro [剣]
+Raw|Zsh
+Kokushibo|Shinigami ⛩
+Cobalt.tty0|TTY0
+Makishima ||Kun [氷]
+Key|Relay
+Itachi|Kusanagi ⛩
+Phantom|Trace 0x90
+Kenpachi ||Senpai [猫]
+Chroot|Register
+Tetsuo 風|Dazai
+Core.v2|Compiler
+✿ Mereoleona|Yuki 404
+Daemonx|Neovim 0xFF
+Kobeni 風|Kamado
+Zero.sys|Crackme
+Yoruichi|Satou
+Daemon.bin|Systemd
+Dororo|Kocho
+Sudo Watcher|0x64
+Kafka|Kyoto
+Under Chrome|0xC0DE
+Quanxi|Yeager
+Neon|Overflow
+Akaza|Yami ☾
+Nano|Carbon
+★ Ban|Abyss EX
+Silent|Spoofer 0xB4
+Sungjin|Satou ☾
+Static ·|Panic
+☾ Erza|Moonlight JP
+Wraith ||Root
+Garou|Sora
+Route Carbon|0x7F
+Levi ·|Hyuga [龍]
+ZeroDay|Mainframe 0x55
+Reno|Ronin ★
+Trap ·|Cobalt
+Aizen 雪|Kuro
+Lock ::|Carbon
+Makima|Uchiha
+Over|Wireguard 0xCD80
+✦ Yoru|Spiegel XL
+Awk|Breaker
+Nezuko 月|Hinata
+Daemonx|Chrome 0xE7
+Kenpachi|Hashibira
+Nmap ::|Root
+Byakuya //|Umi [剣]
+Key ·|Backdoor
+Aizen|Uzumaki
+Cold.tor|OpenBSD
+Killua|Kuroo ✿
+Key Crackme|0xE7
+★ Kurapika|Solstice 777
+Gate Bash|0xE7
+Kokushibo|Kitsune ⛩
+Chroot.eof|Cipher
+✿ Maomao|Hinata JP
+Static|Operator
+Igris|Donquixote ⛩
+Boot|Compiler 0xDEAD
+✿ Bishamon|Raiden XL
+Cold ·|Spoofer
+Tengen //|Kokoro [侍]
+Byte //|Compiler
+Emilia ||Kenma [桜]
+Drift.sys|Breaker
+✦ Alucard|Kori 02
+Shard ||POSIX
+Sayaka //|Oni [神]
+Vector Firmware|0x07
+Vash ·|Kage [星]
+Mirror.sec|Daemon
+⛩ Gojo|Moonlight 07
+Micro|Console
+Mako|Spiegel ⛩
+Nmap.dev|Wireguard
+Todoroki|Makise
+Loop Rootfs|0x80
+Simon //|Oikawa [風]
+Awk Sandbox|0x9090
+Asta|Okkotsu ⚡
+Frost|Shell
+Maki|Kaze ⚡
+Dev Wire|0x80
+Kikoru 氷|Portgas
+Under.ssh|Carbon
+Akira //|Reaper [霧]
+Key.v2|Payload
+Yukine|Kenma ✦
+Static|Silicon
+⛩ Lelouch|Ryuguji JP
+Nyx|Carbon 0xEF
+Esdeath|Tengu ⛩
+Sigma Firewall|0xD3
+⚡ Muichiro|Satou OVA
+Stack|Mainframe
+Dazai|Kyomu ⛩
+Wraith|Hypervisor
+Kiyotaka|Lamperouge
+Echo|OpenBSD
+Juuzou|Umi ⚡
+Wraith ·|Cluster
+Meruem ||Shiro [蒼]
+Cold //|Operator
+Power|Gojo
+Port Hypervisor|0x41
+Lelouch 忍|Fushiguro
+Heap.pgp|Onyx
+Zenitsu|Oni ✦
+Awk.sec|Zero
+Kite|Bankai
+Sigma|Vim
+Tanya|Shinazugawa ★
+Entropy ||Pulse
+Araragi 鬼|Iwakura
+Hard.eof|Crackme
+Loid|Reaper
+Live.ssh|Handler
+Yujiro 零|Yami
+Mirror.tor|Pulse
+Musashi|Eclipse ✿
+Omega|Allocator
+Uta //|Wired [桜]
+Sub.tty0|Linker
+Kagome ·|Umi [神]
+Under //|Daemon
+Rimuru|Kusanagi ✿
+Cipher|Beacon 0x8080
+⛩ Edward|Lawliet 07
+Binary Chrome|0x13
+Muichiro ·|Briefs [龍]
+Proxy.tty0|Nix
+Maomao 夜|Abyss
+Hash|Cracker 0x7F
+Fyodor|Dazai ✦
+Panic //|Keygen
+✿ Izaya|Tokito EX
+Proxy|Carbon 0x404
+⚡ Rika|Gojo 99
+Crypt ::|Relay
+Eren|Domain
+Alpha|POSIX 0xD3
+Kurisu|Okabe
+Side|Cipher
+Kurama|Midnight
+Sub|Proxy 0xBEEF
+☾ Ban|Midnight 99
+Sigma|Vim 0x0F
+Juuzou ·|Domain [虚]
+Heap.tor|Obsidian
+Choso 夜|Kocho
+Root ·|Trace
+✿ Frieren|Solstice XL
+Hook Silicon|0xD3
+Todoroki 風|Uzumaki
+Hook|Plan9 0x80
+☾ Yuji|Kori XL
+Bin Hypervisor|0x42
+Kafka|Hollow ✦
+Entropy ||Pointer
+Chahae|Abyss ✦
+Packet.pgp|Zero
+Albedo //|Bokuto [魂]
+Quantum|Rootfs
+★ Yuji|Akaashi 777
+Live|Debugger
+✿ Hange|Yume JP
+Pipe|Linker
+Momo ||Yami [夜]
+Drift Null|0x42
+Edward //|Trafalgar [夢]
+Live|Initrd 0xBEEF
+Rebecca ·|Yami [忍]
+Stack|Wire 0x80
+Loid|Senju
+Panic.bin|Matrix
+Kiyotaka //|Sapporo [雷]
+Prism //|Localhost
+⛩ Ranpo|Baji 99
+Proxy|Cipher
+Anya 星|Shinazugawa
+Null Runner|0xEF
+★ Dante|Osaka 07
+Syntax.dev|TTY0
+✿ Hisoka|Neko XL
+Echo Firmware|0x13
+Araragi|Shinigami ⚡
+Syntax ||Keygen
+Ulquiorra ||Neko [猫]
+Void Fuzzer|0x13
+⛩ Mikasa|Senju 99
+Void|Segment 0xABCD
+Hijikata 影|Tokito
+Packet Kernel|0xCC
+Shinji 侍|Yuki
+Echo.ring0|Zsh
+Igris|Shibuya
+Fault|Onyx
+Takasugi|Moonlight ⚡
+Edge.ssh|Parser
+Turbo ·|Dazai [雷]
+Cipher|Console 0x9090
+Kaguya 忍|Gojo
+Quantum ·|Parser
+Edward|Shinazugawa
+Binary ::|Wire
+Mami 神|Tengu
+Hook.v2|Vector
+Chrollo ||Hoshi [猫]
+Opcode Hasher|0x42
+Kirito|Hinata
+Obsidian|Runner
+Armin|Briefs ⚡
+Fault|Segment
+⚡ Kaneda|Kenma OVA
+Jump.v2|Null
+★ Maomao|Nocturne 02
+Hash.ring0|Scanner
+Trafalgar|Chan
+Static Root|0x1F
+Mikasa|Sensei ✦
+Alpha|Wraith 0xFEED
+⚡ Kite|Twilight XL
+Opcode Spoofer|0x01
+Trafalgar|Yagami
+Onyx ::|Socket
+Baki|Kurosaki
+Prism.sys|Trace
+★ Sora|Oikawa 02
+Grid|Abyss
+Tatsuya 紅|Ryuguji
+Delta ·|Shellcode
+Starrk|Kokoro ☾
+Jump.sys|Spoofer
+Katsura ·|Tomioka [氷]
+Vex|Kernel 0x64
+Kagome //|Lamperouge [光]
+Beacon|Gentoo 0x777
+Shinji|Hanagaki ✦
+Loop|Register
+Kurama ·|San [魂]
+Firm ::|Shell
+✿ Kurisu|Satou OVA
+Prism //|Backdoor
+Lain|Iwakura ✿
+Packet.x64|Runner
+Turbo|Kohai
+Salt.sys|TTY0
+Dazai 忍|Rengoku
+Live|Silicon 0x0F
+Vergil 虚|Bokuto
+Gate|Netrunner 0xFEED
+Tsunade|Bokuto ✿
+Cold|Beacon
+Miyuki|Nakahara
+ZeroDay.dev|Nix
+Arima 龍|Mugen
+Pipe|Netrunner
+★ Fern|Yuki 24
+Root.sys|Firewall
+Kurama|Wired ⚡
+Patch ||Syscall
+Saito|Domain
+Ghostly.x64|Spoofer
+Reno|Agatsuma ⚡
+Cold|Gentoo 0xF0
+Illumi 黒|Oikawa
+Sub //|Mainframe
+✦ Kenshin|Elric 02
+Cyber.bin|Cluster
+⚡ Aki|Kusanagi 99
+Dark|Protocol 0x41
+Trafalgar 魂|Zoldyck
+Dark Wire|0x41
+Jinwoo ·|Nocturne [虚]
+Dark|Null
+Yusuke|Bokuto
+Raw Vim|0x01
+Inuyasha 氷|Mugen
+Vex Firmware|0xC0DE
+Musashi|Yagami ☾
+Core //|Firmware
+Erwin|Chan ⚡
+Hex|Zero 0x90
+Askeladd 夜|Kageyama
+Octal Socket|0x00
+Ainz ||Kageyama [星]
+Shadow ·|DevNull
+⛩ Mello|Hyuga EX
+Nmap.v2|Syscall
+Escanor|Kokoro
+Live|Seeker
+Levi 桜|Hollow
+Netcat Rootfs|0x07
+Rebecca|Vinsmoke
+Crypt Obsidian|0x0A
+Akane 虚|Nara
+Null ·|Ring0
+Yuno|Oikawa
+ZeroDay|Linux
+✿ Roy|Shinazugawa EX
+Vortex.x64|Onyx
+Nezuko ·|Phantom [凪]
+Frost Console|0x404
+Tetsuo //|Oikawa [霧]
+Wraith.pgp|Plan9
+Megumi|Hatake
+ZeroDay Segment|0x404
+Aizen //|Kokoro [鬼]
+Nmap|Debugger
+Ichigo|Sano ★
+Specter Tmux|0xCAFE
+Kojiro|Baji ✦
+Shard Rootfs|0xBAAD
+Ryuk|Geass ☾
+Dead|Grid
+Satsuki|Hoshi ⚡
+Onyx|Scheduler 0x2A
+Jinshi|Uchiha ✿
+Ghost|Circuit
+Muichiro 忍|Solstice
+Chrome ||Root
+Rengoku|Makise ✦
+Vex|Onyx 0xBAAD
+Simon|Kage ★
+Daemon|Crackme
+✿ Anya|Yume 777
+Port|TTY0
+Gintoki ||Kuro [霧]
+Daemonx Gateway|0xCC
+Kishibe|Ame ★
+Gate //|Rootfs
+✦ Trafalgar|Shinigami 07
+Signal Debugger|0x13
+Nero 侍|Shibuya
+Pipe DevNull|0x3F
+Shunsui|Kyomu ★
+Salt Glitch|0x42
+Kisuke|Twilight ⚡
+Daemonx //|Runner
+✿ Aki|Yuki 404
+Under ·|Ring0
+Orochimaru|Akihabara ☾
+Mesh.tty0|Ring0
+Meruem ||Akihabara [神]
+Over.dev|Gateway
+Igris|Fushiguro
+Void Bash|0x8080
+Rengoku|Okkotsu
+Drift|Seeker
+Erwin|Senju ✦
+Quantum|Handler
+Kenpachi|Okabe
+Drift Wraith|0xA1
+Rimuru|Uchiha
+Ping|Systemd 0xFEED
+☾ Rei|Sensei 24
+Lock.bin|Sandbox
+Mami 凪|Gojo
+Pipe|Terminal 0x00
+Yami|Kitsune
+Onion|Obsidian
+Anos ·|Baji [黒]
+Pulse|Netfilter
+Toji|Sensei ⚡
+Packet //|Grid
+Hyakkimaru 狐|Bokuto
+Lock|Specter
+Aki|Hinata
+Nonce Scanner|0xFF
+Sagiri 影|Sensei
+Bin Beacon|0xCAFE
+Lain|Sora ✦
+Vault //|Obsidian
+Eto 夜|Tengu
+Sub.x64|Specter
+★ Ging|Itadori 404
+Phantom Sandbox|0x3F
+Roy|Yeager ★
+Fork.ssh|Runner
+Mina 影|Yami
+Zero ::|Root
+Atsushi|Kusanagi ⛩
+Crimson ::|Wraith
+⛩ Rika|Hanagaki 777
+Arc ·|Zero
+Kagura ||Briefs [黒]
+Daemonx.eof|Glitch
+Musashi|Geass
+Signal ·|Vector
+Anos 侍|Geass
+Core|Tunnel 0x9090
+✿ Genos|Sora 07
+Stack ::|Bytecode
+Miyuki ||Sora [風]
+Firm ·|Phantom
+Osamu|Solstice
+Static ·|Void
+Minato|Twilight ✦
+Heap|Matrix
+Makishima 鬼|Senpai
+Krypt Proxy|0xFEED
+Noelle|Sapporo ⛩
+Loop ::|Syscall
+Haru|Oni ⚡
+Edge //|Shadow
+✦ Todoroki|Yuki XL
+Shell Wraith|0xC0
+✿ Kisuke|Bankai 404
+Quantum|Parser
+Armin ||Tengu [霧]
+Token Watcher|0xBAAD
+Mikasa|Lawliet ✿
+Frame ::|Protocol
+Shigeo 虚|Kageyama
+Lib Syscall|0xFFFF
+Saitama|Wired ⚡
+Sub|Terminal 0xC0DE
+Muichiro|Akaashi
+Cert|Subnet
+✦ Kurapika|Shiro 404
+Echo|Exploit
+Stark 氷|Dazai
+Binary|Bootloader 0xF0
+Izaya|Domain ✿
+Cyber //|Vector
+Denji|Zenin ⛩
+Hard Void|0x0D0A
+★ Lain|Yuki 02
+Awk|Socket 0xE7
+Starrk ·|Bokuto [氷]
+Cobalt Seeker|0x8080
+Yato|Shinobi ⚡
+Ghostly Seeker|0x55
+Gray|Okkotsu
+Zero ·|One
+Kyoko|Shinjuku
+Ping|Auditor
+✦ Thorfinn|Twilight XL
+Daemon ::|Tmux
+Kurisu|Sama
+Shell.sec|Cluster
+Meruem 風|Kusanagi
+Frame ||Backdoor
+Igris ·|Tengu [光]
+Shadow Neovim|0x0D0A
+Power ||Trafalgar [桜]
+Side ·|Nix
+Saitama|Sano
+Krypt.v2|Panic
+Lucy|Nara
+Trust|Vortex
+Nagato 星|Sapporo
+Cache ::|Bash
+Sagiri //|Senju [蒼]
+Obsidian.eof|Operator
+Tsukasa 剣|Tengu
+Entropy //|Socket
+Ayanokoji|Oni ✦
+Grep Abyss|0xB4
+Byakuya //|Shinobi [影]
+Krypt|Console
+Alucard ||Rengoku [紅]
+Echo|Backdoor 0xCD80
+Chrollo|Vinsmoke
+Byte|Encoder 0x42
+Ulquiorra|Makise ⛩
+Entropy ::|Nix
+Zoro|Tamashii
+Crimson Breaker|0xCAFE
+Aizen|Ryuguji
+Byte ::|TTY0
+★ Takasugi|Tomioka 24
+Silent ·|Netfilter
+Frieren|Midnight ⚡
+Chroot|Silicon 0x8080
+Tengen ·|Moonlight [魂]
+Syscall ·|Bootloader
+Izaya|Shiro ☾
+Nonce OpenBSD|0xFFFF
+Geto|Kocho ✦
+Back //|Socket
+Shinobu 零|Sensei
+Over.sys|Overflow
+Mine 鬼|Kyoto
+Route ::|Shadow
+⛩ Sukuna|Midnight EX
+Echo|Tmux 0x90
+Starrk 夢|Satou
+Daemon.bin|Subnet
+Spike ·|Gojo [龍]
+Hook ||Panic
+Netero //|Portgas [桜]
+Over|Ghost
+Akira|Roronoa ★
+Deep.bin|Carbon
+Nezuko 霧|Kitsune
+Byte ·|Daemon
+Nezuko 侍|Roronoa
+Opcode Spoofer|0x90
+Osamu|Valkyrie ☾
+Fault|Disasm 0xF0
+Greed ||Okabe [龍]
+Zero ||Ghost
+Giyu ·|Kyomu [光]
+Sub Runner|0x13
+✦ Shoto|Neko JP
+Sys.sys|Parser
+Tetsuo|Gojo
+Pulse|Console 0xDEAD
+Neferpitou|Kuroo
+Neon.x64|Phantom
+⛩ Rukia|Spiegel 02
+Vex|Void 0xFFFF
+Igris 雪|Starfall
+Cert Ghost|0xCAFE
+Shunsui|Kohai
+Deep.ssh|Cracker
+Noelle //|Hanagaki [夢]
+Packet ::|Node
+Akame ||Bankai [龍]
+Salt ::|Machine
+Vergil ||Midnight [虚]
+Node ::|Sniffer
+☾ Garou|Sensei JP
+Binary|Vortex 0x8080
+Emilia 星|Midnight
+Panic.v2|Silicon
+✦ Madoka|Eclipse 777
+Loop.tty0|Cluster
+Grell|Midnight
+Core.eof|Subnet
+Escanor|Shinazugawa ✿
+Alpha|Bash
+Killua|Lamperouge ⚡
+Side|Subnet 0x00
+Kagura ·|Ame [凪]
+Block ·|Cobalt
+Sinon 雨|Raiden
+Alpha ·|Carbon
+★ Luffy|Matsuno 404
+Netcat ·|Shadow
+⚡ Obito|Hollow JP
+Netcat ::|Parser
+Akira ||Ronin [星]
+Hash ||Cracker
+Ban|Zoldyck
+Lib Cluster|0xB4
+⚡ Tenma|Okabe 99
+Entropy|OpenBSD
+Eto 月|Shinigami
+Hex ||Rootfs
+Armin ·|Spiegel [霧]
+Crypt|Fuzzer
+Yuji|Nakahara ⚡
+Boot ::|Crackme
+Akame 紅|Agatsuma
+Octal|Neovim 0xCD80
+Aki 桜|Lawliet
+Neon ||Compiler
+Shigeo 星|NeoTokyo
+Frost Crackme|0x01
+Stark ·|Baji [雨]
+Nano Cluster|0x0F
+Miyuki|Tokyo
+Phantom|Compiler 0x0A
+✦ Homura|Shinjuku 99
+Trust Grid|0xA1
+Tatsuya ·|Kitsune [龍]
+Static|Neovim 0x13
+Sasuke ||Matsuno [狐]
+Net.tty0|Sandbox
+Todoroki 神|Kaze
+Nmap.bin|Nexus
+Satsuki //|Kohai [猫]
+Binary Sandbox|0x3F
+Denji //|Ronin [雷]
+Edge ::|Pulse
+Uta|Geass
+Live Tmux|0xE7
+Natsu|Twilight ★
+Socket|Obsidian 0xBEEF
+Gabimaru ·|Shinobi [星]
+Root|Vortex 0x777
+Aoi|Twilight ⚡
+Cipher|Console
+Geto ||Uchiha [黒]
+Raw|Interrupt 0xFFFF
+Muichiro|Tamashii ✿
+Cert ·|Syscall
+Reigen 剣|Neko
+Deep ·|Circuit
+Musashi|Starfall
+Frame ::|Daemon
+Todoroki 桜|Yuki
+Micro //|Subnet
+Akane 龍|Sano
+Arc.sys|Sniffer
+✦ Killua|Nocturne 99
+Silent|Encoder 0xF0
+Zerotwo 剣|Tomioka
+Panic Sector|0xFEED
+Homura ||Ame [桜]
+Shadow Packet|0xA1
+⚡ Ryo|Valkyrie 24
+Crypt|Carbon 0x00
+Simon ·|Shinobi [神]
+Daemon Socket|0x9090
+Atsushi|Yeager
+Probe.bin|Netfilter
+Mine //|Okkotsu [氷]
+Prism ::|Machine
+Eto ·|Shinigami [零]
+Patch|Cracker
+⛩ Akaza|Ackerman EX
+Mirror Console|0x01
+Eto ·|Hoshi [影]
+Stealth Watcher|0x777
+☾ Akaza|Valkyrie XL
+Cyber|Hasher
+Orochimaru|Agatsuma
+Rogue|Allocator
+Yusuke|Sama
+Dark Wireguard|0xABCD
+Kanao ||Kitsune [月]
+Onyx.bin|Trace
+Spike|Yuki ✦
+Pulse|Debugger 0x7F
+Ryuk|Kokoro
+Cobalt Shadow|0x64
+Trafalgar|Kageyama
+Binary //|Overflow
+Kenpachi 凪|Twilight
+Firm|Initrd 0xB4
+Levi|Itadori
+Cert|TTY0 0xC0DE
+Kenshin|Geass
+Packet|Subnet
+Kurama ||Umi [光]
+Fork|Payload 0xFF
+Tatsumi //|San [雨]
+Mirror ||Keygen
+✿ Mako|Baji EX
+Alpha.bin|Protocol
+Luffy|Setsuna
+Arc|Panic 0xFEED
+Sungjin|Ronin ⛩
+Buffer Handler|0x777
+Ging|Akaashi
+Void ·|Localhost
+Aki //|Kyoto [黒]
+Sigma Chrome|0xBAAD
+Mello|Kurosaki ⚡
+Vortex.tty0|Vim
+⛩ Shoto|Geass 404
+Heap.ring0|Matrix
+Todoroki ·|Kuro [神]
+Proxy Trace|0x41
+Tanjiro ||Yeager [夜]
+Thread.x64|Ring0
+Mereoleona 剣|San
+Ghost ::|Fuzzer
+Asuna 魂|Kyomu
+Lib|Relay 0xFF
+Musashi ·|Rengoku [月]
+Tor Bootloader|0xFF
+Sasuke|Donquixote
+Delta Chrome|0x777
+Saitama|Uzumaki ☾
+Crimson|Specter
+Dante|Kokoro
+Static Backdoor|0x90
+Yoruichi ·|Kage [零]
+Trap|Firmware
+Kafka 蒼|Wired
+Hash ||Probe
+Spike 忍|Yume
+Cyber ||Zero
+Undertaker ||Setsuna [影]
+Grep //|Shadow
+⚡ Sayaka|Portgas JP
+Bin ::|Vector
+⛩ Saito|Domain 777
+Cyber ||Abyss
+Ciel 剣|Hyuga
+Dev|Interrupt 0x0A
+Izaya|Uzumaki ✦
+Octal.tor|Mainframe
+Jellal //|Neko [龍]
+Key|Linux 0x80
+Sebastian 零|Ryuguji
+Obsidian|Initrd 0xB4
+Kishibe|Bankai
+Token|Packet
+Jiraiya ||Portgas [光]
+Socket|Netrunner
+Kirito ·|Kitsune [夢]
+Alpha|Relay
+Kaguya|Bankai ✦
+Token Circuit|0x2A
+⚡ Lucy|Hoshi JP
+Vortex.sys|Packet
+Sinon|Elric
+Sys|Vector 0x0D0A
+✿ Kuro|Lawliet XL
+Lock Socket|0xFF
+Yhwach //|Otaku [氷]
+Pipe.dev|Compiler
+Kishibe //|Kitsune [凪]
+Trust Auditor|0xC0DE
+Uta //|Akihabara [黒]
+Dark ::|Node
+Yami //|Makise [鬼]
+Deep.tty0|POSIX
+⚡ Shanks|Hyuga XL
+Trace Hasher|0xFFFF
+Yujiro|Trafalgar
+Hex|Kernel
+✦ Takasugi|Eclipse OVA
+Ghostly|Null
+Loid 氷|Itadori
+Loop|Loopback 0x55
+Choso|Yagami ⚡
+Shell ::|Firewall
+★ Sukuna|Sora 99
+Specter.x64|Sector
+Hisoka|Shiro ⛩
+Ghostly|Cobalt
+Musashi|Hoshi
+Byte Void|0x90
+Reno //|Hyuga [紅]
+Root.sys|Onyx
+Kirito 侍|Sama
+Root.ssh|Firewall
+Arima|Abyss
+Back|Rootfs
+Tsunade 闇|Portgas
+Syntax Watcher|0x00
+Madara|Setsuna
+Ghost Pointer|0x9090
+Osamu|NeoTokyo
+Thread|Breaker 0x8080
+Saitama|Briefs
+Vault|Linux
+Inosuke|Kori
+Echo Scheduler|0xBAAD
+Inosuke|Osaka
+Byte ·|Matrix
+Juuzou|Shinobi
+Route.eof|One
+Kenshin ·|Tamashii [桜]
+Patch|Systemd 0x64
+Lucy|Nocturne ✿
+Hash|Terminal 0x0D0A
+Byakuya 星|Okabe
+Loop //|Bytecode
+Baki|Sama
+Jump|Keygen 0xC0DE
+Aki 雷|Nocturne
+Hook ·|Ring0
+⚡ Ryuk|Kamado 777
+Firm.pgp|Ghost
+Inosuke|Sora
+Chrome|Allocator 0x55
+Byakuya|Solstice
+Crimson ::|Carbon
+Kagome|Umi
+Glitch|Linux 0x8080
+Noelle|Neko
+Crypt|Shadow 0x1337
+Toji 雨|Gojo
+Pipe //|OpenBSD
+Nanami|Twilight ✿
+Omega|OpenBSD
+Yhwach 闇|Ronin
+Pipe|Abyss 0xFF
+Meliodas ||Domain [蒼]
+Crypt|Panic 0x0F
+Armin|Neko
+Quantum.sec|Backdoor
+✦ Geto|Raiden 404
+Rogue|Operator
+Mereoleona 紅|Abyss
+Crimson|Ghost
+Shisui //|Shiro [月]
+Arc|Scanner
+Eris|Kyomu ✿
+Proxy|Parser 0xFFFF
+Shisui|Kamado
+Jump|Void 0xC0
+Kobeni ||Kuro [雷]
+Edge Carbon|0x7F
+Roy ||Yagami [夢]
+Lib Nix|0xFF
+Kenpachi //|Iwakura [侍]
+Tor|Tunnel 0x1F
+Touka //|Zoldyck [鬼]
+Sys|POSIX
+✦ Saito|Senpai 07
+Hook ::|Loopback
+Senku|Hanagaki ⛩
+Onion|Relay
+Megumi ||Sensei [猫]
+Socket|Zero 0x90
+Kirito ||Kokoro [星]
+Mesh|Relay 0xC0DE
+✦ Shunsui|Agatsuma 24
+Salt|Neovim 0xFFFF
+Near ·|Hollow [紅]
+Panic|Phantom 0xC0DE
+✿ Kogami|Solstice 99
+Chroot Drift|0xBAAD
+⛩ Jinshi|Chan XL
+Vex ||TTY0
+Kokushibo|Kocho
+Shell|Horizon
+Mami ||Neko [影]
+Pipe Proxy|0xBEEF
+Reigen|Akaashi ⚡
+Lib|Sector
+Thorfinn|Akaashi ☾
+Beacon|Netrunner 0x7F
+Makima ||Osaka [星]
+Static //|Matrix
+Feitan|Donquixote
+Delta|Wireguard 0x64
+☾ Kamui|Geass JP
+Vortex.ring0|Grid
+Sukuna|Zero
+Root|Vector
+✿ Shoto|Spiegel OVA
+Prism.x64|Firewall
+Anos|Solstice
+Socket ·|Onyx
+Yuta|Yami
+Obsidian|Tunnel
+Celty ·|Matsuno [影]
+Live.x64|Socket
+✿ Eris|Akaashi OVA
+Lib.tor|Machine
+Akane ·|Nakahara [忍]
+Crimson.sys|Payload
+★ Bishamon|Rengoku 07
+Edge Pulse|0x42
+Chuuya|Sapporo
+Awk ::|Onyx
+★ Ohma|Kun OVA
+Root ::|Kernel
+Ainz|Okabe ⛩
+Port ||Panic
+Senku|Nara
+Cold|Nexus
+⚡ Tanya|Shinjuku 777
+Nano|Exploit
+✿ Power|Tokito 404
+Cyber.dev|Cracker
+Atsushi //|Kusanagi [闇]
+Trust|DevNull
+Kokushibo|Kusanagi
+Trace|Shell 0xFEED
+Izaya|Hashibira
+Cert|Segment 0x404
+Zerotwo 神|Akihabara
+Alpha ·|Rootfs
+Mine 忍|Baji
+Zero|Auditor
+Makima|Oni ⚡
+Crimson Daemon|0xFFFF
+Megumi|Abyss ⛩
+Buffer //|Localhost
+Bishamon 猫|Hollow
+Krypt Trace|0xCC
+Zeref //|Kusanagi [龍]
+Void|Parser 0x0F
+Mash|Ryuguji ✿
+Zero Kernel|0xCAFE
+✿ Inosuke|Chan XL
+Delta.x64|Protocol
+Meruem ||Hanagaki [風]
+Mirror Daemon|0xCD80
+Muichiro 影|Kyoto
+Back|Vim
+Obito|Rengoku ★
+Dev ||Gentoo
+Madoka ||Geass [霧]
+Cobalt.ssh|Rootfs
+Geto|Setsuna
+Nano|Linker
+Near 夢|Hollow
+Deep.sys|Shellcode
+Kokushibo|Itadori
+Bin.v2|Pointer
+Haru|Neko
+Sudo|Cracker
+⛩ Kurama|San EX
+Heap Specter|0xCD80
+Uta 霧|Sama
+Sub Neovim|0xFFFF
+☾ Kogami|Spiegel OVA
+Echo|Vim 0x0A
+Ichigo|Itadori ⚡
+Prism|Nix 0xBEEF
+Kojiro ·|Fushiguro [風]
+Cyber Void|0xEF
+Yoriichi|Ryuguji
+Panic Parser|0xABCD
+Hiei 氷|Ackerman
+Ping|Onyx
+⛩ Rimuru|Kun XL
+Hex.dev|Matrix
+Baki ||Shinazugawa [月]
+Byte.ring0|Matrix
+Kaneda|Kage
+Bin|Ghost
+Illumi ||Umi [氷]
+Cipher|Shell
+⛩ Kiyotaka|Lamperouge 777
+Binary.tty0|Protocol
+Mine|Hanagaki
+Jump Scheduler|0x0D0A
+⛩ Akira|Okabe EX
+Hook|Mainframe 0x404
+★ Ohma|Kage 777
+Edge|POSIX 0xE7
+Juuzou|Valkyrie ⛩
+Chroot|Shadow
+Mina ·|Tsuki [焔]
+Frost ·|Wraith
+⛩ Zeref|Gojo XL
+Delta.sec|Proxy
+Roy|Domain ⚡
+Raw|One 0x13
+Jellal 桜|Matsuno
+Shard.tty0|Nexus
+Escanor|Spiegel
+Sudo ·|Localhost
+Mami //|San [神]
+Zero Sandbox|0xDEAD
+Kagura|Solstice
+Byte.tty0|Trace
+Anos|Sora
+Silent|Allocator 0x13
+⛩ Kogami|Nakahara EX
+Byte ·|Register
+Jiraiya|Geass
+Under Vortex|0x90
+⛩ Igris|Kyomu 99
+Shard|Chrome
+Mash 光|Dazai
+Root Onyx|0xA1
+✿ Yukine|Dazai 24
+Sub //|Firmware
+Sebastian 月|Fushiguro
+Salt|Watcher
+Tenma ·|Kyomu [風]
+Omega.eof|Scanner
+☾ Meruem|Uchiha EX
+Rogue.eof|Vortex
+✿ Orochimaru|Uchiha 24
+Frame|Sniffer
+Hisoka 剣|Lamperouge
+Nmap|POSIX 0xDEAD
+Akame //|Briefs [黒]
+Fault|Encoder 0x8080
+Kikoru //|Gojo [風]
+Krypt ·|Watcher
+Ichigo 凪|Domain
+Null Encoder|0xE7
+Osamu|San
+Echo|Shell
+Eris 星|Gojo
+Raw.sys|Circuit
+Kaneda|Kaze ✦
+Token|Firmware
+Kisuke|Reaper ⛩
+Omega|Wire
+Meruem ||Kuroo [光]
+Node|Vim 0xFFFF
+Rika|Shiro
+Wraith ||Hasher
+Tsukasa|Donquixote
+Tor.ring0|Gateway
+Gaara 夜|Tamashii
+Beacon ::|TTY0
+Hijikata|Senpai
+Specter ::|Vortex
+✿ Merlin|Tengu 07
+Krypt Daemon|0x64
+Power|Bokuto ☾
+Syntax|Wraith 0xC0DE
+✦ Kirito|Satou 24
+Byte //|Wire
+Tanjiro|Itadori ⚡
+Vortex Auditor|0x42
+Saito 雨|Tengu
+Grid|Ghost
+Winry ||Shiro [風]
+Firm.sec|Vector
+Gon|Kage ⛩
+ZeroDay.sec|Netrunner
+Erwin|Sora ☾
+Trace.ssh|Obsidian
+Sora 零|Wired
+Ping|Relay 0x55
+Alphonse ·|Oni [焔]
+Boot|Keygen 0x3F
+⛩ Tatsumi|Zenin 07
+Hex|Chrome 0x01
+☾ Edward|Okabe OVA
+Cyber Shell|0xF0
+Winry ·|Oikawa [猫]
+Node|Encoder 0xE7
+Aki 蒼|Hinata
+Byte|Ghost 0x8080
+Nagato|Midnight ✿
+Back ||Shell
+Mami 零|Kaze
+Panic.pgp|Hasher
+☾ Kiyotaka|Hashibira 02
+Salt ||Systemd
+⛩ Frieren|Reaper EX
+Route ::|Runner
+⚡ Geto|Hyuga JP
+Signal.v2|POSIX
+⛩ Ciel|Sama 777
+Echo Handler|0x1F
+Meruem|Senpai
+Net.eof|Relay
+Yuta ||Shiro [黒]
+Beacon|Firewall
+Simon|Nakahara
+Packet ||Spoofer
+✦ Touka|Sora EX
+Onyx|Handler 0x00
+✿ Quanxi|Kyoto 02
+Onyx.bin|Allocator
+Netero 紅|Matsuno
+Proxy|Encoder
+Bishamon|Lawliet
+Tor Runner|0xABCD
+⚡ Makima|Tengu EX
+Cert Interrupt|0x0A
+Vergil|Otaku
+Buffer.dev|Watcher
+Jinwoo|Matsuno ☾
+Zero Firewall|0x2A
+Yujiro|Hyuga
+Trap Sector|0x8080
+Nezuko 猫|Akaashi
+Omega|Runner
+Sebastian 月|Raiden
+Null.dev|Vector
+Jiraiya|Agatsuma
+Socket TTY0|0x55
+Tsunade|Yami
+Gate ::|Silicon
+Killua|Chan ⛩
+Buffer|Shellcode
+☾ Mash|Kohai 24
+Lib|Panic 0x13
+⛩ Hiei|Okabe JP
+Edge ·|Interrupt
+✿ Anos|Kocho 777
+Grep|POSIX 0xCC
+Motoko 猫|Shibuya
+Packet //|Node
+Vergil 光|Bokuto
+Dev|Proxy
+Gojo|Senpai ✦
+Hook ||Linux
+Osamu //|Eclipse [影]
+Node ·|POSIX
+Shinobu 神|Zoldyck
+Boot|Socket 0x64
+Takasugi 光|Zero
+ZeroDay|Localhost
+⛩ Near|Ackerman 777
+Arc|Cipher 0x07
+Merlin|Moonlight
+Specter Overflow|0xC0DE
+✦ Rika|Shinobi OVA
+Jump Auditor|0x404
+Tanya|Zero ★
+Hard ·|Fuzzer
+Obito ·|Reaper [剣]
+Payload|Backdoor
+Okarun 雪|Nakahara
+Silent.tor|Neovim
+Yusuke ·|Kageyama [蒼]
+Frame|Overflow
+Kamui|Forger ☾
+Quantum.ring0|Wraith
+☾ Kojiro|Kaze 24
+Chroot|Spoofer
+Kaneki //|Kuroo [鬼]
+Route|Mainframe 0xA1
+Edward //|Sora [剣]
+Socket.bin|Mainframe
+✦ Sayaka|Portgas JP
+Drift|Encoder 0x0A
+Zoro|Yume
+Pulse|Protocol 0xE7
+⛩ Sinon|Kocho 02
+Ping|Ring0 0x0D0A
+Netero //|Kohai [星]
+Deep.ring0|Watcher
+Guts|Hatake ✿
+Cold.v2|Circuit
+⛩ Kenpachi|Valkyrie JP
+Prism.x64|Matrix
+Mello|Osaka
+Binary|Circuit 0xFFFF
+Jinwoo //|Sora [魂]
+Dark|Phantom 0x3F
+Sora|Twilight ☾
+Sys Breaker|0x3F
+Tanya //|Kage [雷]
+Dev //|Segment
+Loid|Oikawa ⛩
+Sigma|Nexus
+Dazai|Dazai
+Obsidian|Void 0xBEEF
+Tanjiro|Uchiha ✿
+Nyx.ssh|Nix
+⚡ Araragi|Tokyo 07
+Under ·|Daemon
+Lucy|Yeager ★
+Sys.v2|Hypervisor
+Dante 剣|Uchiha
+Nonce Tunnel|0xC0DE
+Sukuna|Senju
+Patch|Gateway 0xDEAD
+Esdeath //|Trafalgar [虚]
+Tor|Disasm 0xFFFF
+Spike|Oni
+Neon.ssh|Matrix
+Dazai 忍|Twilight
+Shadow ·|OpenBSD
+Guts|Raiden ⛩
+Loop POSIX|0xF0
+Itachi|Kenma ⚡
+Grep.ring0|Spoofer
+⛩ Asta|Zero XL
+Prism|Firewall 0x1337
+Jinshi|Bokuto
+Shell|Payload 0xEF
+Mina 風|Kyomu
+Edge ·|Obsidian
+Shinobu|Roronoa
+Firm|Interrupt 0xFEED
+Turbo|Elric ★
+Static.tor|DevNull
+Shizuo ·|Kun [夢]
+Echo.pgp|Hypervisor
+⛩ Lelouch|Hoshi 777
+Crypt|Glitch
+Netero|Portgas
+Cobalt.bin|Interrupt
+★ Kanao|Hinata 07
+Tor|Specter
+Mina|Neko ⚡
+Root Bootloader|0x42
+Neferpitou|Ackerman
+Micro|Hypervisor
+⚡ Kuro|Dazai EX
+Edge|Backdoor
+Mikasa|Hollow
+Tor Root|0xCD80
+Guts|Yume ✿
+Fault //|Backdoor
+Maki ||Yeager [霧]
+Live.dev|Proxy
+Sesshomaru ·|Lawliet [雪]
+Netcat ::|Spoofer
+Reno ||Ryuguji [猫]
+Dark|Drift 0x1337
+✿ Orochimaru|Yeager JP
+Panic ·|Hypervisor
+Eren|Domain ✿
+Vex ·|Ring0
+Sebastian //|Kokoro [夜]
+Zero.tor|Register
+Jellal //|Tomioka [忍]
+Kernel ::|Grid
+Akutagawa|Kuroo ✿
+Crypt|Specter
+Asuna|Ronin
+Cipher|Parser 0x1337
+☾ Yato|Kyomu 07
+Fault|Crackme 0x1F
+Armin|Akihabara ★
+Lib Keygen|0xABCD
+Lelouch|Zoldyck
+Vortex Encoder|0x90
+Sinon|Trafalgar ★
+Block.tor|Gateway
+Zenitsu 夜|Yagami
+Drift.tor|Tmux
+Sayaka //|Shinigami [凪]
+Chroot.sec|Allocator
+Dazai 侍|Trafalgar
+Netcat|Netrunner
+☾ Scar|Lawliet 99
+Tor|Shadow
+Meliodas 狐|Hanagaki
+Side ·|DevNull
+☾ Dante|Akaashi 777
+Stealth|Linux
+Ulquiorra ·|Nara [零]
+Net Localhost|0x01
+Feitan ||Kuroo [零]
+Cert.pgp|Auditor
+Albedo|Sensei
+Obsidian|Seeker 0x64
+Juuzou|Agatsuma
+Sub //|Silicon
+Hoshina|Reaper
+Nano Specter|0x1F
+Asta ·|Sapporo [影]
+Proxy|Silicon 0xF0
+Dabi ||Kurosaki [零]
+Alpha|Drift
+Kurapika|Satou ⛩
+Pipe ·|Backdoor
+Osamu|Yeager ✿
+Cipher.ring0|Proxy
+Momo 猫|Wired
+Route ::|Machine
+✿ Jellal|Kaze EX
+Cold //|Netrunner
+⚡ Ryuk|Ryuguji OVA
+Sys|Ring0 0xEF
+Yuki|Yeager ⛩
+Entropy.pgp|Sector
+Meliodas 狐|Twilight
+Frost|Proxy
+Kurapika|Eclipse
+Wraith|Cipher 0xFF
+Shigeo|Shinobi ⛩
+Netcat Compiler|0x1F
+Kamui 氷|Hashibira
+Block Interrupt|0xFF
+☾ Gon|Okabe 02
+Prism.ring0|One
+Kyoko 神|Osaka
+Side|Tunnel
+Sasuke ·|Kitsune [焔]
+Jump ::|Zsh
+Frieren ||Tomioka [忍]
+Firm|Rootfs
+Kyoko //|Moonlight [桜]
+Panic|Scanner
+Tengen ||Hashibira [星]
+Block|Shadow 0x7F
+Akaza 魂|Agatsuma
+Shard Void|0x777
+Inuyasha|Yuki
+Nonce ·|Interrupt
+Igris ·|Kageyama [雨]
+Rogue.tor|Shadow
+Gogol|Wired
+Sudo ·|Crackme
+Kaguya 蒼|Abyss
+Live.sec|Disasm
+Kuro|Forger ☾
+Core|Void 0xCD80
+Kagura 氷|Setsuna
+Beacon.pgp|Probe
+Ulquiorra|Donquixote
+Echo ||Allocator
+Winry 剣|Vinsmoke
+Payload|Node
+Katsura ||Satou [夢]
+Panic.eof|Shadow
+Subaru|Shinazugawa
+Probe.dev|Plan9
+★ Winry|Solstice XL
+Probe ::|Tunnel
+Mikasa|Shiro ☾
+Core.tor|Zero
+Anos|Kaze ☾
+Cache|Root
+Dazai|Hoshi
+Stack|Wire 0x1337
+Mina ||Akaashi [夜]
+Daemonx Scheduler|0x13
+Sayaka 神|Twilight
+Chrome|POSIX 0xABCD
+Illumi|Ame
+Null|Crackme 0x9090
+✿ Izaya|Ackerman 99
+Omega|Protocol
+Haru //|Makise [剣]
+Key|Pulse 0xA1
+✦ Alice|Kocho JP
+Glitch Firmware|0x7F
+Emilia|Oikawa
+Jump|Silicon 0x41
+Sukuna ||Rengoku [雪]
+Shadow|Disasm
+Okarun 狐|Nakahara
+Sys.v2|OpenBSD
+Kisuke|Kaze ☾
+Grep.sys|One
+Kuro 龍|Fushiguro
+Vortex ·|Sandbox
+Edward 光|Hashibira
+Cipher|Keygen
+Baki|Kyoto
+Node ::|Chrome
+Miyuki|Baji ⚡
+Side Runner|0x90
+Yujiro|Uzumaki
+Live Drift|0xCC
+Grimmjow 氷|Kohai
+Hard|Handler 0x0A
+Ayanokoji //|Raiden [夜]
+Vortex Keygen|0xBEEF
+Akaza|Kyomu ⚡
+Firm //|Sandbox
+Luffy|Tokito
+Cyber //|Overflow
+✿ Sayaka|Akaashi 404
+Over.bin|Watcher
+Saito //|Ryuguji [霧]
+Null|Terminal
+Emilia 氷|Kamado
+Shell ::|Socket
+Spike|Makise
+Panic|Ring0 0xD3
+Ulquiorra 虚|Yami
+Onion|Specter 0xCD80
+⛩ Zenitsu|Umi 02
+Silent.sec|Disasm
+Eugeo|Kageyama ✦
+Block|DevNull
+Osamu ||Zero [焔]
+Krypt.v2|Cracker
+Mello //|Forger [桜]
+Deep Matrix|0xC0DE
+Jinshi 霧|Gojo
+Frame Backdoor|0xCAFE
+Turbo|Domain
+Prism|Parser
+Erza|Makise
+Socket|Horizon
+☾ Lucy|Shinigami 02
+Heap ||Specter
+Miyuki ||Shiro [焔]
+Cache Hasher|0xFEED
+✦ Gintoki|Ryuguji 777
+Syntax|Mainframe 0xF0
+Shiro 剣|Akaashi
+Side.tor|Zsh
+Tenma|Sano ★
+Hard|Carbon 0x8080
+Geto|Yagami
+Ghostly|Probe
+Sasuke 雷|Kohai
+Patch|Wire
+Kiyotaka|Sora
+Shell.ssh|Shellcode
+Aki 雷|Kuro
+Zero.ssh|Gentoo
+Neferpitou|Dazai
+Vector|Localhost 0x41
+Levi|Kokoro ☾
+Dead|Shell 0x0F
+Senku|Kaze
+Null Bootloader|0x55
+Power 月|Domain
+Daemon Seeker|0x7F
+Guts 光|Osaka
+Over|Bootloader 0xCC
+Zeref|Shiro
+Cobalt|Machine 0xFFFF
+Shiro 焔|Sama
+Over|Bootloader
+Juuzou 忍|Sama
+Daemonx|Handler 0x404
+Atsushi 龍|Kocho
+Chrome|Plan9
+Chuuya ·|Zero [桜]
+Back.ssh|TTY0
+Kaneki|Roronoa ✦
+Fault.ssh|Protocol
+Haru|Lawliet ✿
+Patch ||Ghost
+Sungjin|Kenma
+Probe|Ghost 0x01
+Obito 忍|Akaashi
+Frost|Panic 0x0F
+☾ Kurisu|Zenin 02
+Micro Shellcode|0x42
+Tsunade 雨|Baji
+Firm ||Wraith
+Senku|Otaku
+Ghost ||Terminal
+Akame|Shinobi
+Token|Overflow
+Hiei //|Kyomu [神]
+Shell //|Void
+Aoi 黒|Vinsmoke
+Krypt|Subnet 0x41
+Sagiri|Itadori
+Fault //|Encoder
+Gabimaru 凪|Rengoku
+Packet ·|Keygen
+Dazai //|Satou [忍]
+Ghost.sec|Runner
+Mikasa 闇|Tengu
+Under|Initrd
+☾ Nero|Shinazugawa EX
+Core //|Packet
+Undertaker 蒼|Umi
+Awk Wire|0xBEEF
+Musashi|Nara
+Specter.dev|Console
+Kafka|Eclipse
+Drift|Abyss
+Kenpachi|Shinobi
+Byte|Shell
+Shisui ·|Hinata [神]
+Tor Syscall|0x64
+Quanxi 夜|Kageyama
+Vex|Carbon
+✦ Chrollo|Kamado 99
+Ghostly|Zero 0x41
+⛩ Sinon|Ame 07
+Shadow.ssh|Nix
+Yusuke|Shiro ✦
+Sub|Handler
+Mash ||Phantom [魂]
+Crypt ·|Tunnel
+⛩ Loid|Satou 02
+Omega ||Interrupt
+Shizuo 剣|Zoldyck
+Arc ||Shell
+Zenitsu 桜|Akaashi
+Edge Parser|0xBEEF
+⛩ Ren|Hanagaki XL
+Raw ||Sniffer
+Nanami|Baji
+Delta Grid|0xE7
+Okabe|Kenma
+Payload|Shell
+Alucard|Kohai ⚡
+Shadow|Subnet
+Asta|NeoTokyo ⛩
+Heap Crackme|0x9090
+☾ Feitan|Akaashi 07
+Relay|Node 0xF0
+Sesshomaru|Sano ⛩
+Vex.bin|Scanner
+Gray 魂|Kuroo
+Onion Fuzzer|0x42
+Neferpitou|Kuro ☾
+Daemon.eof|Ring0
+★ Akira|Kyoto 07
+Neon Hypervisor|0x07
+✦ Meliodas|Fushiguro 777
+Mesh Root|0xB4
+Ryuk 影|Kyomu
+Token|Crackme
+Ryo 神|Senpai
+Raw //|Cluster
+Mami //|Osaka [雨]
+Binary ·|Backdoor
+⚡ Rukia|Raiden 24
+Frame Fuzzer|0x7F
+Tanya|Sora
+Proxy|Abyss
+Batou ||Nakahara [剣]
+Onyx Systemd|0x7F
+Shigeo ·|Roronoa [蒼]
+Specter|Crackme 0x7F
+Subaru 雨|Midnight
+Cold|Cipher 0xFF
+Sinon|Tomioka
+Glitch Sector|0xC0DE
+Asuna|Otaku ⚡
+Ghostly|Vim 0xCC
+Osamu|Hanagaki
+Fault|Probe 0x41
+Kamui ||Ronin [雷]
+Onyx Terminal|0xCAFE
+⚡ Choso|Okabe 07
+Quantum ||Linker
+Frieren|Tomioka
+Trace Carbon|0x00
+⚡ Kojiro|Sama 99
+Silent.x64|Trace
+⚡ Greed|Zero 24
+Sigma Disasm|0xFEED
+☾ Eris|Valkyrie 24
+Nmap|Glitch
+Hiei|Kun
+Onyx|Machine
+Tetsuo|San
+ZeroDay.eof|Plan9
+Miyuki|Osaka ✦
+Deep.v2|Linker
+Geto|Starfall ⛩
+Vortex Cracker|0x777
+Neferpitou|Kocho
+Edge.v2|Root
+☾ Aki|Shinigami 02
+Trap Socket|0x00
+Subaru|Geass ✦
+Grep|Shell
+⚡ Asta|Tomioka JP
+Quantum|Protocol
+Nezuko|Uchiha
+Trust.sec|Sniffer
+Aizen 雷|Akihabara
+Patch|Cracker 0x1337
+Maomao 猫|Ronin
+Cobalt Packet|0x8080
+✿ Kakashi|Tengu 24
+Sudo.sys|Ring0
+★ Eren|Twilight 24
+Mesh Void|0xEF
+Eris 鬼|Tengu
+Root.x64|Carbon
+Kuwabara|Uchiha
+Cert|Syscall 0xA1
+Nezuko|Mugen ⛩
+Daemonx|Shadow 0xE7
+⛩ Grimmjow|Sora 02
+Static Firmware|0xDEAD
+Sungjin ·|Oikawa [雨]
+Dev Gentoo|0x07
+Kishibe|Shiro ☾
+Prism.x64|Zero
+Garou ·|Hollow [零]
+Octal //|Obsidian
+✦ Momo|Briefs 24
+Lib ||Hypervisor
+⛩ Yuta|Abyss 02
+Root|Systemd 0x3F
+Kagome ||Akaashi [猫]
+Mesh|Onyx
+Violet 鬼|Kocho
+Vector ·|Encoder
+Tengen 星|Kokoro
+Side Grid|0x3F
+Orochimaru|Bokuto
+Shadow ||Bytecode
+Gogol|Fushiguro
+Panic.pgp|Trace
+Bishamon 月|Kamado
+Socket.sys|Specter
+Kite 桜|Wired
+Nmap|Silicon
+Netero 雪|Hinata
+Nmap.tty0|Mainframe
+Ryo|Mugen
+Sys Sector|0xF0
+Toji ||Akaashi [凪]
+Stack|Obsidian 0xBEEF
+Shinji|Kun ⛩
+Block //|Kernel
+Ulquiorra 零|Hoshi
+Token.x64|Vortex
+Ranpo ·|Hanagaki [焔]
+Neon.dev|Wraith
+Todoroki|Sensei ☾
+Cyber|Netfilter
+Atsushi|Akaashi
+Ash //|Localhost
+Mereoleona|Bankai
+Delta|Void 0x777
+Alice 雷|San
+Salt|Zsh
+★ Ranpo|Phantom 777
+Shadow ::|Seeker
+Kaguya|Okkotsu ✿
+Hex|Arch 0x07
+Yoruichi|Senju
+Relay.tty0|Probe
+Turbo 蒼|Donquixote
+Neon Vim|0xDEAD
+⛩ Zeref|Kyomu OVA
+Silent|Parser
+Rukia ||Tengu [夢]
+Node|Disasm
+☾ Minato|Kohai XL
+Thread|Hypervisor 0xEF
+Baki|Kocho ⚡
+Sigma.eof|Vortex
+Shikamaru|Shinjuku ⛩
+Sub|DevNull
+Alice|Nocturne ✿
+Jump ||Ghost
+Gintoki 猫|Kyoto
+Null Void|0xB4
+Itachi 光|Ame
+Gate|Grid 0x7F
+Kojiro 神|Portgas
+Opcode Node|0x55
+Kaneki 紅|Matsuno
+Proxy Handler|0x13
+Yhwach|Kageyama
+Frame.tor|Crackme
+Itachi|Vinsmoke ★
+Kernel|Disasm 0x42
+Kamina|Bokuto
+Hook Pulse|0x13
+Natsu 紅|Satou
+Ghostly|Circuit 0x777
+Akame 龍|Kohai
+Shell ::|Tmux
+Arima ·|Tomioka [月]
+Onyx ·|Pulse
+Sesshomaru|Kocho
+Grid|Packet
+✿ Ciel|Mugen 777
+Nonce|DevNull 0x07
+Ranpo|Chan ✦
+Pipe|Cracker
+Kite|Sensei ★
+Cold.x64|Ring0
+✦ Fyodor|Hoshi EX
+Nyx|Socket 0x0D0A
+Chrollo|Neko ⛩
+Deep.ring0|Wire
+★ Scar|Nocturne JP
+Dev ·|Auditor
+Yujiro|Spiegel ✦
+Socket|Root
+Baki|Oikawa
+Dev|Sector
+Hange|Moonlight ⛩
+Dead|Neovim
+Mello|Setsuna
+Wraith ·|Matrix
+Aki|Iwakura ⚡
+Nano Breaker|0x3F
+David|Hatake
+Kernel|Relay 0x00
+☾ Tengen|Eclipse 07
+Fault|Pointer
+Johan|Shibuya ✦
+Fault|Arch 0xE7
+⚡ Scar|Matsuno JP
+Delta.v2|Auditor
+Kojiro 桜|Sensei
+Key.x64|Subnet
+★ Takasugi|Sensei 777
+Signal.sys|Runner
+Thorfinn|Shinobi
+Frame.ring0|Segment
+⚡ Celty|Hoshi 99
+Netcat|Payload
+⛩ Vash|Trafalgar 07
+Hard|Interrupt
+Shigeo 焔|Sapporo
+Tor|Parser 0x9090
+Kakashi 闇|Kori
+Root|Wire 0xCD80
+★ Netero|Hanagaki 777
+Cache|Debugger
+Geto|Kocho
+Specter Chrome|0x55
+Rengoku //|Kaze [氷]
+Cyber.ring0|Specter
+Meliodas //|Vinsmoke [猫]
+Zero //|Auditor
+Ichigo|Uzumaki
+Ghostly.pgp|Onyx
+Batou ||Kocho [焔]
+Drift.ring0|Watcher
+Lucy 凪|Oni
+Nonce ::|Hypervisor
+Shinji|Phantom ⚡
+Onion|Parser
+Todoroki ||Yuki [桜]
+Node Nexus|0x0D0A
+Kishibe 凪|Vinsmoke
+Stack ::|Chrome
+★ Erwin|Eclipse 777
+Daemonx.sys|Overflow
+Baki 蒼|Trafalgar
+Stealth ||Matrix
+Yusuke 霧|Moonlight
+Void.sys|Handler
+★ Yhwach|Abyss 24
+Void|Grid
+Hitsugaya|Kyoto ✿
+Bin ·|Trace
+⛩ Grell|Kage XL
+Heap ·|Runner
+Yuno|Yagami ✦
+Packet ·|Abyss
+Kiyotaka 神|Oikawa
+Cobalt|Seeker 0xC0DE
+Kite|Setsuna
+Wraith ||Debugger
+⚡ Eugeo|Ame 404
+Crimson.v2|Shell
+Chahae //|Dazai [剣]
+Socket|Shell 0xFF
+Touka|Briefs
+Gate|Cluster
+Luffy|Shiro
+Proxy.sec|Gentoo
+Akutagawa|Hashibira ★
+Vex Breaker|0x0F
+Luffy|Spiegel ☾
+Back|Runner
+Meruem 神|Uchiha
+Shard|Pulse
+Hoshina ||Donquixote [魂]
+Octal|Glitch 0xFFFF
+Shikamaru|Roronoa ✦
+Heap Register|0xC0DE
+Celty ·|Kitsune [雪]
+Static.eof|Plan9
+Araragi|Shinazugawa
+Vector Compiler|0x8080
+Homura 霧|Tamashii
+Core|OpenBSD
+Okabe ||Kokoro [蒼]
+Ash Systemd|0x404
+✦ Kenpachi|Zero XL
+Echo|Payload
+☾ Yami|Kyoto 02
+Pulse|Sniffer 0x00
+Kuwabara|Matsuno
+Neon|Beacon
+☾ Kakashi|Roronoa XL
+Shard.v2|Shell
+Katsura 星|Sama
+Byte ·|Node
+⚡ Chrollo|Moonlight 07
+Deep Drift|0x9090
+Shanks|Hatake ⚡
+Loop Specter|0x3F
+Hijikata ||Yume [夜]
+Deep ||Sector
+Fyodor|Starfall
+Fault|Terminal 0x41
+Kenpachi|Uzumaki
+Deep|Silicon
+Kuro|Senpai
+Beacon ·|Grid
+Kobeni 闇|Kageyama
+Dark.x64|Ghost
+✿ Dabi|Senju 02
+Crimson ::|Pointer
+Anya|Starfall
+Under Tunnel|0xDEAD
+Sesshomaru|Kohai
+Frame ::|Proxy
+★ Satsuki|Kohai 02
+Port Sector|0x1337
+Himmel 焔|Uchiha
+Krypt ||Cluster
+Thorfinn|Kaze
+Vault|Vortex
+Escanor|Tamashii
+Krypt //|Zero
+Nia //|Roronoa [霧]
+Fault //|Keygen
+Yami|Donquixote
+Frame|Crackme
+Madara 月|Spiegel
+Frost|OpenBSD
+★ Tsukasa|Abyss OVA
+Beacon|Root 0x01
+☾ Askeladd|Lawliet 02
+Wraith TTY0|0x42
+Kaneki|Trafalgar
+Dead.pgp|Bash
+✿ Hiei|Kamado 02
+Stealth|Runner 0x07
+★ Subaru|Shinjuku OVA
+Probe ||Subnet
+Kaito ·|Twilight [龍]
+Delta|Runner
+Violet|Hinata
+Stack|Register
+Jinshi ·|Solstice [夜]
+Stealth //|Rootfs
+Bishamon|Trafalgar ✿
+Phantom|Rootfs 0x0A
+★ Jellal|Hyuga JP
+Fork ||Tunnel
+Jinshi ||Matsuno [光]
+Alpha|Wraith 0x41
+Undertaker|Agatsuma
+Cache ||Sniffer
+Aizen 雪|Kusanagi
+Pipe.bin|Exploit
+Jiraiya ||Otaku [魂]
+Stealth.sec|Pulse
+Gabimaru|Kokoro ⚡
+Node.sys|Handler
+✿ Erwin|Fushiguro 99
+Entropy.dev|Shellcode
+Escanor 雨|Rengoku
+Vector ||Vortex
+Akira|Oni
+Nmap|Initrd 0xEF
+Kuwabara|San ★
+Port|Terminal 0xE7
+Shisui|Shinjuku ☾
+Micro Wireguard|0xCAFE
+★ Miyuki|Kuroo 404
+Entropy.tty0|Backdoor
+Akaza //|Domain [影]
+Hex Cracker|0xDEAD
+Rei ·|Kohai [零]
+Relay ::|Drift
+⚡ Shanks|Eclipse 02
+Loop ::|Kernel
+Jiraiya //|Geass [龍]
+Route ::|Probe
+Subaru ·|Setsuna [黒]
+Ping|Handler 0xEF
+Lelouch|Starfall
+Void //|Panic
+Baki 焔|Matsuno
+Phantom.v2|Fuzzer
+★ Kiyotaka|Kuroo XL
+Opcode|Auditor
+Gaara 光|Sapporo
+Ghost.eof|Compiler
+Yami 影|Roronoa
+Chroot Exploit|0xABCD
+✦ Inuyasha|Kurosaki 02
+Probe.v2|Interrupt
+Nagato 霧|Makise
+Hex|Scanner
+Chrollo|Briefs
+Relay|Proxy
+Sora|Osaka ⛩
+Payload Spoofer|0x7F
+Kikoru ·|Trafalgar [蒼]
+Awk.ssh|Netrunner
+Grell ||Tsuki [蒼]
+Firm|DevNull
+✿ Kaneki|Matsuno 99
+Patch.ssh|Root
+Esdeath|Tomioka ⛩
+Hash ::|Specter
+⛩ Tetsuo|Phantom 99
+Proxy|Localhost
+Violet|Eclipse ✿
+Over|Phantom 0xDEAD
+Hoshina|Okkotsu ★
+Trust|Payload 0xBAAD
+Edward|Yeager ★
+Deep Hypervisor|0x80
+Yor //|Hinata [影]
+Vector|Sector 0xCC
+Batou ·|Kocho [光]
+Root //|Probe
+Aizen 桜|Akihabara
+Mutex|Gateway 0xEF
+Asta //|Yagami [夢]
+Salt Encoder|0x41
+Yato ·|Twilight [月]
+Trap|Mainframe 0x0A
+★ Makima|Abyss 24
+Trust Loopback|0xEF
+Yoriichi|Osaka
+Nmap Subnet|0x404
+Inuyasha 風|Zero
+Proxy Console|0xCD80
+⛩ Momo|Briefs XL
+Trust|Subnet 0x64
+Kirito|Shiro ★
+Cipher ·|Machine
+Ulquiorra 桜|Hoshi
+Vector|Panic
+Tsukasa|Ronin ⛩
+Grid Segment|0xCAFE
+Kaneki //|Sano [雪]
+Hook|One
+Kojiro|Donquixote ✿
+Jump ||Obsidian
+Spike 蒼|Shinigami
+Trace|Root 0xCD80
+Escanor|Dazai ⚡
+Trap Phantom|0xABCD
+Near|Shiro ☾
+Chrome|Register 0xCC
+⚡ Levi|Shinjuku XL
+Port|Operator
+★ Mikasa|Donquixote 07
+Probe|Console 0xB4
+⛩ Mina|Kun XL
+Lib Beacon|0x7F
+Yoko|Sama
+Trap Relay|0x7F
+Orochimaru ||Neko [闇]
+Lib ::|Nexus
+Sayaka 雷|Shinobi
+Tor TTY0|0xB4
+★ Momo|Vinsmoke 777
+Cyber|Zero
+Inuyasha|Tengu
+Ping.ring0|Scheduler
+Merlin|Roronoa
+Binary.x64|Carbon
+Luffy 雨|Mugen
+Loop Trace|0xF0
+Mine|Kamado ⛩
+Beacon|Netfilter
+Mello|Hyuga
+Tor|Localhost 0xB4
+Mina|Kenma
+Crypt|Debugger 0xD3
+★ Tanya|Oikawa 02
+ZeroDay|Linux 0xDEAD
+Choso|Uchiha ⚡
+Glitch Kernel|0x07
+Giyu|Spiegel ✿
+Mutex ::|Seeker
+Bishamon //|Uzumaki [紅]
+Cache|Node
+✿ Vash|Rengoku 99
+Dev Ring0|0xF0
+Jinshi 星|Solstice
+Cold|Silicon
+Ulquiorra //|Hatake [剣]
+Socket|Shadow
+☾ Dororo|Phantom 07
+Buffer //|Shell
+Kikoru|Sensei ☾
+Crimson Scheduler|0x90
+★ Sagiri|Kohai 404
+Vex Parser|0x55
+Kafka ·|Yami [氷]
+Entropy.ssh|Vortex
+Gaara|Zenin ☾
+Trust Beacon|0x07
+☾ Johan|Midnight XL
+Phantom ::|Abyss
+Katsura 凪|Trafalgar
+Net|Hasher 0xF0
+⛩ Yujiro|Itadori 777
+Frost.ring0|Vortex
+Yuji ·|Sapporo [桜]
+Alpha Keygen|0x777
+Motoko|Sano ✦
+Neon ::|Scanner
+Haru ·|Abyss [氷]
+Nano|Wire
+Yoko|Donquixote
+Vortex.bin|One
+Musashi //|Kusanagi [凪]
+Silent ||Watcher
+Aki //|Sapporo [雨]
+Heap|Allocator 0x3F
+Akame|Osaka ⚡
+Panic Firewall|0x13
+☾ Sayaka|Sapporo XL
+Heap|Trace
+Madoka ·|Vinsmoke [星]
+Vector|Void
+Luffy|Twilight
+Opcode|Horizon 0xB4
+Kamui ·|Hinata [龍]
+Pipe ::|Abyss
+✿ Sinon|Hashibira EX
+Daemonx.tor|Panic
+⚡ Mami|Abyss 02
+Alpha Spoofer|0xF0
+Juuzou 桜|Tokito
+Socket Horizon|0xFEED
+Rimuru|Senju
+Ghost ·|Gateway
+☾ Shigeo|Abyss 404
+Hook Socket|0x9090
+Chrollo|Donquixote
+Side ::|Debugger
+Chrollo 月|Iwakura
+Panic|Debugger 0x07
+Akutagawa ||Shinazugawa [龍]
+Mirror|One 0x404
+✿ Dabi|Ryuguji 24
+Socket|Kernel 0x7F
+Nia ||Eclipse [焔]
+Hash Overflow|0x42
+Tatsumi ||San [虚]
+Net|Nix 0xABCD
+Sungjin|Gojo
+Trust|Linux
+✦ Minato|Hyuga JP
+Prism ||Probe
+Chuuya 霧|Kitsune
+Echo Tunnel|0x41
+Merlin|Kocho
+Bin Fuzzer|0xA1
+Vash|Kage ★
+Net ||Linker
+Jellal|Ryuguji ☾
+Net ::|Watcher
+Subaru|Kori
+Delta|Packet 0x07
+Arima|Okabe ✿
+Probe Grid|0x1F
+Yuno 忍|Tomioka
+Pulse ||Operator
+Homura ·|Zoldyck [黒]
+Cyber|Horizon 0x1337
+Ciel|Ame ✿
+Nonce Pulse|0xABCD
+Undertaker ||Kyomu [虚]
+Trust|Backdoor
+Miyuki 忍|Matsuno
+Prism Daemon|0xBAAD
+☾ Akira|Hoshi OVA
+Node|Handler 0xD3
+☾ Rebecca|Iwakura 02
+Fault|Keygen 0x7F
+Ban|Sapporo
+Hash ·|POSIX
+Tsukasa|Hollow ☾
+Core Ring0|0x9090
+Itachi|Agatsuma ✦
+Firm|Allocator 0x00
+Izaya ||Baji [雷]
+Lock Scheduler|0x80
+✿ Asta|Nocturne EX
+Vault|Panic 0x00
+Tatsuya|Akihabara ✿
+Static ||Linux
+Rika 星|Kori
+Chroot Hypervisor|0x404
+Tanya|Kuro ★
+Prism.ring0|Scheduler
+Lelouch 霧|Starfall
+Drift //|Gentoo
+Denji|Chan
+Stack Encoder|0x13
+Nezuko|Tokito ⛩
+Firm|Daemon
+Himmel //|Raiden [龍]
+Port|One 0xF0
+Kurapika ·|Tsuki [黒]
+Vortex ||Shellcode
+Okabe|Kun ✦
+ZeroDay Cobalt|0x07
+Rukia|Hinata
+Omega ||Payload
+Yujiro 魂|Neko
+Omega.x64|Wireguard
+Motoko 虚|Fushiguro
+Sys.eof|Hypervisor
+⛩ Okarun|Kori 404
+Hash Bash|0xFEED
+Shinji|Sama
+ZeroDay //|Cobalt
+Chrollo 光|Zero
+Beacon Runner|0xC0DE
+Saito|Oni
+Octal|Operator 0x07
+Thorfinn|Zoldyck
+Dark ||Phantom
+Ging 雪|Okabe
+Specter|Linker
+Nanami 忍|Akihabara
+Dead|Scheduler 0xCAFE
+Homura|Lawliet
+Nyx ·|Wraith
+★ Eto|Okkotsu 02
+Key Sandbox|0xFEED
+Tanjiro|Hanagaki ✿
+Stealth.x64|Firewall
+Izaya ·|Satou [零]
+Nyx|Disasm 0xFFFF
+Kikoru|Bankai ✿
+Daemonx|Vim 0x0D0A
+★ Kenshin|Phantom 99
+Null ·|Backdoor
+★ Celty|Ronin 02
+Vector.sys|Netrunner
+Kisuke|Hyuga
+Mutex.eof|Gateway
+Gojo 焔|Kusanagi
+Stealth ·|Neovim
+Ging|Kun
+Gate|Terminal
+Alice ·|Vinsmoke [魂]
+Entropy //|Parser
+✦ Edward|Okabe 02
+Byte|Ghost 0x01
+Yukine|Sama
+Ghost|Backdoor 0xC0
+Kyoko 焔|Starfall
+Net.tor|Null
+Killua 雷|Kokoro
+Buffer Sniffer|0x55
+Nagato|Sama
+Payload Plan9|0xCC
+Asuka //|Shinigami [光]
+Hash ·|Allocator
+Feitan|Shinobi ✿
+Dev|Netfilter 0xC0DE
+Yukine ||Eclipse [零]
+Dark|Debugger
+⚡ Toji|Tengu JP
+Probe POSIX|0x9090
+Takasugi|Gojo
+Grid.sec|Void
+Tatsuya 夜|Shinigami
+Signal Keygen|0xD3
+Haru 氷|Kyomu
+Token.pgp|Linker
+Kenshin|Ame
+Tor.ssh|Carbon
+Alice|Hanagaki
+Alpha Vector|0xFF
+Zenitsu ||Tamashii [氷]
+Krypt ::|Localhost
+Alucard|Chan ★
+Gate.sys|Loopback
+Meliodas 霧|Shinigami
+Sigma|Ring0 0xA1
+Albedo ·|Shinobi [影]
+Packet|Sniffer 0xBAAD
+★ Kagura|Nakahara 404
+Raw DevNull|0xC0
+⚡ Kisuke|Zoldyck XL
+Entropy Protocol|0xF0
+Batou 夜|Shinjuku
+Grep|Plan9
+Sebastian //|Yagami [猫]
+Shard|POSIX 0xFF
+Loid|Spiegel
+Cobalt|Crackme
+Ryo|Tokito ☾
+Hash.tor|Node
+Eren //|Sensei [凪]
+Raw ||Trace
+Mako 光|Akaashi
+Void ::|Daemon
+Rukia 星|Shinjuku
+Dev.bin|Linux
+✦ Okarun|Tokito 07
+Lib|Segment
+Megumi 風|Twilight
+Salt //|Obsidian
+Kuro|Sano ⛩
+Pulse.dev|Bash
+Okarun 龍|Trafalgar
+Omega Grid|0x0F
+Yoruichi 虚|Shinigami
+Bin|Subnet 0x41
+Geto //|Mugen [闇]
+Bin|Horizon
+Shikamaru 神|Kusanagi
+Trust Allocator|0x0A
+Fyodor 狐|Valkyrie
+Salt ||Cipher
+✦ Choso|Hatake 24
+Daemonx ||Shadow
+✿ Undertaker|Kage JP
+Onion|Vim 0x8080
+Sungjin|Geass ⚡
+Static|Gentoo
+Tatsuya|Oikawa
+Sub|Interrupt 0xCD80
+Chahae|Ronin ★
+Hex.x64|Bash
+⛩ Grimmjow|Kun 02
+Echo|Beacon
+Dazai 龍|Starfall
+Dead //|Vector
+✦ Takasugi|Forger 07
+Void|Exploit
+Turbo|Makise
+Ping|Parser 0x3F
+Kyoko|Kuro ☾
+Packet //|Scanner
+Sukuna 黒|Midnight
+Packet Hasher|0x1337
+⛩ Rebecca|Tokito EX
+Sys|Glitch 0x0D0A
+Giyu 夜|Yume
+Probe.v2|Encoder
+Yato 光|Geass
+Omega Obsidian|0xABCD
+Tengen|Hyuga ✦
+Entropy ·|Subnet
+Akame 龍|Uchiha
+Crypt|Plan9
+Feitan|Bankai ✦
+Fork Linux|0x7F
+Chrollo 魂|Sora
+Gate.sec|Firmware
+☾ Mereoleona|Sora JP
+Edge.eof|Payload
+Okita 光|Akihabara
+Mesh|Syscall
+Zeref|Eclipse
+Block Abyss|0x777
+Kirito 焔|Umi
+Wraith.tty0|Loopback
+Chrollo 鬼|Kuro
+Packet ·|Linux
+Sebastian ·|Twilight [紅]
+Void|Exploit 0x0A
+Genos|Shiro
+Wraith|Node
+Yuta|Tomioka
+Signal Linker|0x01
+⛩ Nia|Shibuya 24
+Jump.tty0|Linux
+Okarun 虚|Kitsune
+Relay|Hypervisor 0x55
+Mami //|Hyuga [虚]
+Under.bin|Compiler
+Alphonse|Elric
+Alpha ·|Tmux
+Sasuke|Ame
+Frame Proxy|0x9090
+Mine|Abyss ✿
+Trap Grid|0x64
+Natsu|Kageyama ⛩
+Byte ::|Wire
+Madoka|Briefs
+Pulse|Hasher 0xFFFF
+Touka|Nocturne ✿
+Binary|Silicon 0xCAFE
+Mereoleona 剣|Eclipse
+Token.ring0|Bytecode
+✦ Power|Yami 777
+Cert Daemon|0x1337
+⛩ Tengen|Roronoa 99
+Neon ·|Gateway
+Albedo|Okabe
+Patch|Overflow
+Sesshomaru //|Lawliet [剣]
+Nano ||Register
+Obito|Kohai
+Nonce ·|Firmware
+☾ Eto|Chan 24
+Onion //|Socket
+Lain|Kuro ✦
+Heap ||Arch
+Mako ||Tokyo [星]
+Sys Backdoor|0x0A
+Rimuru 虚|Shinobi
+Over ||Vector
+⛩ Power|Bokuto OVA
+Trap //|Cracker
+Ayanokoji 星|Yuki
+Trace Matrix|0xCC
+Hiei|Osaka ✿
+Daemonx ::|Vim
+Yoko|Domain
+Payload.tor|Overflow
+Vergil 霧|Zero
+Raw.v2|Vortex
+Mereoleona 侍|Kori
+Pulse ::|Packet
+Kaito //|Sora [焔]
+Echo ||Overflow
+Kagura|Nara
+Wraith|Handler 0x41
+Maki|Ame ⛩
+Byte.eof|Handler
+✿ Kamina|Kageyama XL
+Zero|Hasher
+Celty 氷|Hyuga
+Vector|Daemon
+Loid|Twilight
+Chroot.sec|Drift
+⚡ Fyodor|Osaka 404
+Ping|Scanner 0xDEAD
+Vash|Oni
+Net|Relay 0x777
+Kuwabara|Kaze ⚡
+Onyx Keygen|0xB4
+Giyu|Otaku ✿
+Specter.eof|Beacon
+Genos 夜|Spiegel
+Cobalt|Rootfs
+Armin|Oni
+Cert|Carbon
+Dante ·|Tomioka [龍]
+Quantum|Zero 0x3F
+Shikamaru|Briefs
+Quantum.v2|Keygen
+Merlin|Kitsune ☾
+Jump|Wire 0x42
+Shikamaru 雨|Tokito
+Fork Fuzzer|0xBAAD
+Kafka 凪|Donquixote
+Relay.v2|Panic
+Ulquiorra //|Bokuto [凪]
+Vault.pgp|Panic
+Minato|Phantom ☾
+Cert ·|Probe
+Stark|Neko ✿
+Stealth //|Onyx
+Lucy //|Dazai [風]
+Chroot Netfilter|0xBAAD
+Killua|Hinata ☾
+Crimson|Chrome 0xC0
+Vash|Shinigami ✦
+Key.x64|Beacon
+Sagiri 闇|San
+Beacon ·|Linux
+Rengoku|Iwakura ⚡
+Edge|Rootfs
+Hiei ||Starfall [侍]
+Cache|Machine 0x777
+Roy|Eclipse ⚡
+Mutex|Backdoor 0xC0
+Ciel ·|Hollow [氷]
+Fault|Vortex
+Undertaker ||Nakahara [桜]
+Block ·|Proxy
+Araragi ||Twilight [雪]
+Back.ssh|Arch
+Akane|Shinjuku ⛩
+Under|Seeker
+David //|Zero [月]
+Dead Register|0x80
+Saitama|Sama ⚡
+Packet|Encoder 0xD3
+Hitsugaya 夜|Kenma
+Lib ||Phantom
+Hiei|Kamado ☾
+Jump ||Console
+Akame 夢|Zoldyck
+Stealth.ring0|Console
+Jellal ·|Shinigami [光]
+Raw ·|Protocol
+Kirito|Shibuya
+Frame|Spoofer
+Chuuya|Oni ✿
+Loop|Hypervisor
+✿ Edward|Kenma 404
+Socket|Subnet
+Nia ||Tokyo [夢]
+Phantom|Gateway 0x2A
+★ Saitama|Hashibira 02
+Nano.ring0|Operator
+Dante ||Bokuto [風]
+Krypt|Silicon
+Kiyotaka 忍|San
+Token.v2|Phantom
+Asta|Senju
+Lock|Wraith
+Sagiri 氷|Rengoku
+Daemon.pgp|Seeker
+Grimmjow|Makise
+Ghost Bootloader|0x1337
+Reigen|Ame ☾
+Patch Probe|0xABCD
+Guts 凪|Tomioka
+Daemonx|Overflow
+Kamina|Kyomu
+Side|Cobalt
+Haru|Sano ✿
+Obsidian.ssh|Zsh
+Hiei 虚|Ronin
+Binary.sec|Runner
+Rukia 夜|Kamado
+Cache.tor|Encoder
+Kite ||Yuki [鬼]
+Net ||Hypervisor
+David 光|Yume
+Silent ::|Null
+Garou 剣|NeoTokyo
+Probe|Hasher
+★ Dante|Hollow EX
+Jump.ring0|Syscall
+✦ Genos|Nakahara 404
+Key|Probe
+David 焔|Yeager
+Dead ||Gentoo
+Hisoka|Midnight
+Omega|Sector 0xABCD
+Chahae ||Zoldyck [雪]
+Shell Void|0x90
+Chahae|San ✿
+Phantom Overflow|0x404
+Anya ||Umi [凪]
+Kernel|Mainframe 0x7F
+⚡ Saitama|Kageyama 777
+Edge Plan9|0x01
+Ryuko 風|Otaku
+Syscall|Fuzzer
+Akane 猫|Neko
+Cold Socket|0xBAAD
+✦ Erwin|Matsuno 02
+Gate Breaker|0x00
+Esdeath //|Ryuguji [黒]
+Panic Systemd|0xBEEF
+Ayanokoji 影|Vinsmoke
+Frost|Hasher 0xA1
+Grell 霧|Yagami
+Trace.sys|Wireguard
+Shunsui 雨|Makise
+Rogue ::|Tunnel
+Vash ·|Hollow [忍]
+Chroot Vortex|0x01
+⛩ Musashi|Yami EX
+Token|Matrix
+⚡ Rimuru|Kuro 99
+Kernel|Chrome 0x01
+✦ Senku|Ryuguji 777
+Grid ::|Scheduler
+Akira 蒼|Shinobi
+Krypt.dev|Vector
+Hoshina|Chan
+Neon //|Kernel
+Undertaker 夢|Yagami
+Shadow ::|Glitch
+Vergil ||Roronoa [鬼]
+Mutex //|Cipher
+Ohma 月|Briefs
+Null.ring0|Sandbox
+Sinon 焔|Nocturne
+Chroot ||Tunnel
+Lelouch ·|Tokito [光]
+Nmap Shadow|0xBAAD
+David 龍|NeoTokyo
+Sigma ::|Loopback
+Tsunade|Forger
+Frost.v2|Protocol
+Inuyasha //|Umi [星]
+Ghost.sec|Zsh
+Okita|Akaashi ✦
+Over //|Scanner
+Alucard 霧|Okkotsu
+Onyx Compiler|0x90
+☾ Noelle|Matsuno EX
+Ghostly ·|Keygen
+★ Zenitsu|Spiegel EX
+Ghost Plan9|0xF0
+Grimmjow|Donquixote ⚡
+Packet //|Hasher
+Nagato //|Midnight [月]
+Root|Tmux 0x41
+Kikoru|Okabe
+Silent.sec|Linker
+Genos 猫|Zoldyck
+Sub Interrupt|0x777
+Shoto ||Lamperouge [龍]
+Daemon|Disasm
+Muichiro|Shinobi ⛩
+Kernel|Backdoor
+Vash 影|Elric
+Signal|Mainframe
+Spike ·|Nocturne [夢]
+Vault Fuzzer|0xCAFE
+Natsu|Kocho
+Deep|Ghost 0x404
+Quanxi|Roronoa ☾
+Specter.ssh|Seeker
+Makishima ||Fushiguro [龍]
+Drift TTY0|0x80
+Mine ||Dazai [焔]
+Net Netrunner|0x0A
+Feitan|Sensei
+Lock ·|Machine
+Gaara //|Neko [魂]
+Back ||Cipher
+Okarun 霧|Sensei
+Chrome Hasher|0xE7
+Hijikata //|Yume [神]
+Arc Abyss|0x404
+★ Shigeo|Kitsune EX
+Obsidian|Payload 0x13
+Kafka 狐|Reaper
+Bin Abyss|0x1337
+Illumi|Shinjuku
+Frame.sys|Linker
+Kurama ·|Abyss [光]
+Micro ·|Zero
+Katsura ·|Tokyo [鬼]
+Pulse|Rootfs
+Yuno|Kurosaki ✿
+Pulse|Crackme
+Genos|Oni
+Bin|Wireguard 0x80
+⚡ David|Sano 404
+Shell|Firewall
+Kenshin 紅|Hyuga
+Thread ::|Cipher
+Toji|NeoTokyo
+Shell ::|Runner
+Mami ·|Roronoa [忍]
+Nonce|Cobalt
+Jinshi ||Kohai [凪]
+Nano|Socket 0x8080
+Gaara 忍|Nara
+Nonce.bin|Linux
+Erza //|Shinobi [紅]
+Ghost ::|Protocol
+Shoto //|Tengu [紅]
+Shadow Cipher|0xD3
+Natsu ||Satou [零]
+Over|Nexus 0xA1
+✦ Grimmjow|Kaze 24
+Sys One|0x01
+☾ Yhwach|Twilight EX
+Octal|Horizon
+Garou 忍|Itadori
+Echo|Compiler 0xC0
+Kogami|Yeager
+Void|Netrunner 0xFF
+Anos ·|Hyuga [蒼]
+Drift.eof|Protocol
+Aki|Yagami
+Fault.v2|Gateway
+Jinshi 光|Okabe
+Shell //|Payload
+Shanks|Setsuna
+Onyx|Netfilter
+☾ Kuwabara|Senju 02
+Signal|Abyss
+★ Emilia|Shinjuku 02
+Byte|Handler 0x00
+Tengen ·|Yuki [神]
+Kernel|Phantom
+Yuta 剣|Yuki
+Onyx|Overflow 0x13
+Igris|Sapporo ⚡
+Hex|Ring0 0x404
+Asuka|Moonlight ⚡
+Patch|Scheduler
+Kaito|Fushiguro
+Obsidian.sec|Null
+Chrollo|Lamperouge
+Core.dev|Onyx
+Meliodas|Sapporo
+Frost|Cipher 0xFF
+Alice 神|Kun
+Null|Mainframe 0xBEEF
+★ Yujiro|Tsuki EX
+Syntax ::|Zero
+Kishibe 風|Kuro
+Signal //|Encoder
+Chahae 雨|Bankai
+Phantom ·|Kernel
+Lucy|Shinjuku ⚡
+Daemon ·|Shadow
+Gojo 龍|Dazai
+Micro.x64|Bootloader
+Tenma 紅|Abyss
+Trace.eof|Sniffer
+☾ Rika|Kageyama 02
+Port.dev|Shellcode
+✿ Arima|Akihabara 99
+Cyber|Tunnel 0xD3
+★ Armin|Kage JP
+Void Cipher|0xDEAD
+Dabi ||Shibuya [雪]
+Cobalt.tor|Cobalt
+Hiei|Ackerman
+Opcode|Shadow 0x3F
+Turbo ·|Kamado [紅]
+Octal.pgp|One
+Illumi ·|Fushiguro [蒼]
+Stack.tor|Shadow
+Shizuo|Gojo ✦
+Firm|Trace 0x55
+Inuyasha 蒼|Umi
+Cache|Trace 0x7F
+Anya 雷|Kuroo
+Stealth Fuzzer|0xCAFE
+Reno|Shiro
+Silent Shell|0x41
+Gogol 影|Roronoa
+Frame.dev|Nix
+Asuka|Moonlight
+Entropy|DevNull 0xBEEF
+Kuro|Bankai
+Awk.ring0|Linux
+Kobeni|Kitsune
+Fault|Void
+Eris ||Lawliet [月]
+Chroot Auditor|0x00
+Atsushi ·|Kokoro [狐]
+Back Hasher|0x2A
+Zoro ||Akihabara [焔]
+Trap ||Mainframe
+Momo|Shiro ⛩
+Hook.bin|Arch
+Chrollo|Kohai ⛩
+Boot|Shellcode
+Inuyasha|Kitsune ✦
+Buffer Onyx|0xFF
+Trafalgar 零|Phantom
+Netcat|Carbon
+Fyodor|NeoTokyo
+Prism ||Wraith
+Akaza|Nara
+Omega Runner|0x8080
+★ Asuna|Bankai 02
+Void|Netfilter
+Yoruichi 風|Matsuno
+Frost ·|Rootfs
+Takasugi 紅|Shinazugawa
+Beacon|Wraith
+Maki 氷|Sapporo
+Mutex //|Runner
+☾ Tenma|Solstice 24
+Ghostly One|0xFF
+Shiro|Tokito ✿
+Static|Overflow 0x0F
+Araragi 雷|Kusanagi
+Chroot|Ghost 0x9090
+⚡ Nezuko|Oikawa EX
+Bin Onyx|0x42
+✦ Asuka|Sensei XL
+Firm|Panic
+Edward ||Akaashi [雷]
+Mirror Watcher|0xFF
+Asta|Oni
+Dark Keygen|0x0F
+✦ Ren|Agatsuma 07
+Frost|Register 0x07
+Kagura 闇|Kyomu
+Alpha Root|0x1F
+Homura //|Starfall [光]
+Vector ·|Watcher
+✿ Mine|Kohai XL
+Ghostly.sys|Daemon
+Kirito ·|Spiegel [夜]
+Dark|Encoder
+⛩ Kakashi|Spiegel JP
+Key ::|Operator
+Sebastian ·|Abyss [神]
+Deep|Debugger 0xABCD
+Mello ||Hatake [雷]
+Delta //|Drift
+Feitan ·|Fushiguro [風]
+Gate Console|0xF0
+Kogami ||Sama [夜]
+Krypt|Tunnel
+Ryo 雪|Yuki
+Drift|Grid 0x3F
+Muichiro|Tokito ★
+Hash One|0xDEAD
+Stark|Gojo
+Mutex|Auditor
+Maki|San ★
+Stack|Loopback
+⛩ Shinji|Ryuguji EX
+Daemonx.tor|Bytecode
+Batou 光|Sama
+Ping|Panic
+Yukine 氷|Tengu
+Grep Cluster|0xC0
+Frieren 神|Vinsmoke
+Nonce Localhost|0xBAAD
+Tetsuo|Portgas ☾
+Mirror|Scanner 0x01
+Erwin|Hatake ⚡
+Delta.dev|Breaker
+Erwin|Matsuno ★
+Panic ·|One
+Igris|Kenma
+Mutex|Relay
+Okarun|Matsuno
+Stack.bin|One
+Ohma 雷|Zero
+Vector.pgp|Bytecode
+Kikoru 桜|Otaku
+Micro|Spoofer
+Jinwoo|Okabe ⛩
+Vex ·|Exploit
+Igris //|Kaze [闇]
+Grid|Segment 0x07
+Tengen //|Roronoa [月]
+Zero ||DevNull
+Erza ||Zero [闇]
+Panic|Silicon
+Asta //|Tokito [夢]
+Cache.sec|TTY0
+Makima 凪|Oikawa
+Sys|Parser
+Turbo|Nocturne ⛩
+Dark.tty0|Trace
+Yuji|Uchiha
+Zero|Gateway 0x00
+Edward ||Fushiguro [剣]
+Edge.pgp|Linker
+✿ Albedo|Yeager 404
+Route|Packet 0x01
+Kisuke ·|Hinata [忍]
+Delta //|Keygen
+✦ Jinshi|Tokyo OVA
+Relay|Rootfs 0x80
+Miyuki|Kuro
+Daemon.bin|Keygen
+Roy|Iwakura ✦
+Firm|Specter 0x8080
+Eto|Moonlight ✿
+Ghostly|Zsh 0x0D0A
+⛩ Asuna|Zenin 99
+Sub|Overflow
+Byakuya 黒|Shiro
+Node.v2|Linker
+Maki ·|Hollow [月]
+Echo|Tunnel 0xCC
+Akira|Iwakura
+Drift Bytecode|0x404
+⛩ Noelle|Hollow EX
+Token //|Matrix
+Roy ·|Valkyrie [紅]
+Edge Initrd|0xC0DE
+★ Saitama|Kyomu EX
+Jump|Trace
+⚡ Sora|Shinobi 24
+Sys|Scanner
+Ciel //|Kocho [零]
+Syscall Hasher|0x404
+Kenpachi ||Ackerman [零]
+Cipher|Seeker 0xCD80
+Kaguya|Sapporo ⛩
+Nonce.ssh|Carbon
+Ranpo //|Shibuya [風]
+Onyx //|Mainframe
+★ Shanks|Kurosaki 99
+Kernel|Firmware 0x404
+Shinji|Roronoa ☾
+Mutex|Payload
+Grell ||Roronoa [鬼]
+Patch|TTY0
+Kenpachi|Sora
+Stack|Console 0x00
+Grell 神|Shibuya
+Cipher|Wraith
+Sungjin 黒|Itadori
+Nonce //|Shadow
+Sungjin|Shinigami ★
+Patch Pulse|0x42
+Nagato|Okabe
+Ping|Firmware
+Lain|Shinjuku ⚡
+Probe|Cobalt 0x13
+Gabimaru ||Hinata [龍]
+Route ::|Watcher
+Katsura|Lawliet ✦
+Lib.v2|Backdoor
+Ryo ||Bokuto [狐]
+Syscall //|Kernel
+Kogami 影|Abyss
+Nyx|Beacon 0x404
+Jinshi 雨|Dazai
+Stealth|Shell
+Yoru 魂|Uzumaki
+Socket Console|0xDEAD
+Sukuna 影|Mugen
+Cobalt|DevNull
+Ging //|Iwakura [黒]
+Block.dev|Operator
+Sungjin 霧|Kocho
+Packet.ssh|Tunnel
+Akira|Lamperouge ☾
+Chroot ::|Silicon
+Jiraiya 焔|Spiegel
+Pulse ||Netrunner
+Shinobu|Uzumaki ☾
+Side.x64|POSIX
+Akira|Okkotsu ✿
+Crypt|Initrd 0x55
+Ryuko 零|Shinazugawa
+Vector.pgp|Specter
+⚡ Alphonse|Moonlight EX
+Syntax.dev|Spoofer
+Shinji|Oni ✦
+Syscall|POSIX
+Ging ·|Shinigami [神]
+Mutex Encoder|0x0A
+Thorfinn|Sano ★
+Dev Proxy|0x01
+☾ Guts|Trafalgar 404
+Under.tor|TTY0
+Gon ||Iwakura [虚]
+Micro|Debugger
+Tsukasa|Gojo
+Alpha //|Daemon
+Gabimaru 星|Lawliet
+Tor|Linker 0x3F
+Kokushibo 凪|Setsuna
+Cipher ·|Grid
+✦ Mako|Oikawa OVA
+Prism Zsh|0xCAFE
+Kamina|Osaka
+Dark|Onyx
+✿ Reigen|Kageyama XL
+Lock|Sniffer 0xFF
+Mine|Twilight ⛩
+Buffer|Seeker
+★ Osamu|Ame 777
+Cache.v2|Bash
+Dante ||Sama [虚]
+Drift.ring0|Localhost
+⚡ Shigeo|Kori OVA
+Echo.v2|Bash
+Illumi ||Kurosaki [雪]
+Nyx ::|Circuit
+Rimuru|Kage
+Dark.dev|Exploit
+✦ Vergil|Yami JP
+Chroot.ssh|Void
+Gaara //|Tokyo [雪]
+Obsidian.dev|Tunnel
+Mikasa|Valkyrie
+Stealth|Systemd 0x777
+Tatsuya 黒|Yami
+Daemon ·|Wireguard
+Gen|Shinigami
+Route|Fuzzer
+Ren|Tsuki
+Null Payload|0xABCD
+Rei 紅|Kitsune
+Phantom ·|Linux
+Kenshin|Shinazugawa
+Syscall|Handler
+Bishamon|Otaku
+Patch //|Wireguard
+Lain|Valkyrie
+Raw ·|Glitch
+Shunsui|Nara ⛩
+Cobalt ·|Hasher
+Lelouch|Akihabara
+Tor|Rootfs
+Uta ||Makise [龍]
+Specter.ssh|Neovim
+Ayanokoji 魂|Okkotsu
+Salt ||Handler
+Sungjin 忍|Kitsune
+Krypt|Obsidian 0x0D0A
+✿ Kenpachi|Raiden 24
+Grid|Linker 0xC0
+☾ Shizuo|Wired JP
+Neon|Plan9 0xCAFE
+Inuyasha|Kuro
+Sys|Onyx 0xD3
+⛩ Kamina|Kori XL
+Syscall.sys|Phantom
+Megumi 侍|Domain
+Ghostly.tor|Auditor
+Shoto|Moonlight ⛩
+Glitch Wireguard|0x55
+Zerotwo //|Hanagaki [光]
+Gate.eof|Wraith
+Sesshomaru|Neko ✿
+Mirror ::|Phantom
+Quanxi|Kurosaki ☾
+Route.tty0|Mainframe
+Sukuna|Donquixote ⚡
+Void Tmux|0x9090
+✿ Musashi|Sora XL
+Alpha|Payload
+Yoruichi ||Portgas [夢]
+Root ::|Nix
+Kaito|Chan ⚡
+Netcat.tor|Cipher
+Ciel|Shinigami ⛩
+Krypt.bin|Circuit
+✦ Fyodor|Fushiguro OVA
+Void.tor|Firmware
+Obito|Kurosaki
+Dead.tty0|Node
+Sukuna|Starfall
+Root|Bootloader
+Kaito|Shinigami
+Grid Firmware|0xEF
+☾ Kogami|Kun OVA
+Firm|Socket 0xEF
+Shinobu 雷|Yume
+Sys.sys|Node
+Ohma|Hashibira ✿
+Cipher|Netrunner 0xFFFF
+Sanji|Gojo ⛩
+Entropy|Auditor 0x64
+✦ Akane|Wired 07
+Quantum|TTY0 0xA1
+Gogol|Sano
+Cold ::|Linux
+Yusuke ||Twilight [風]
+Loop Register|0x1F
+☾ Yuno|Geass OVA
+Boot Mainframe|0xA1
+Aki ||Kokoro [魂]
+Rogue Matrix|0xFEED
+✦ Gojo|Kamado OVA
+Echo ::|Silicon
+Asuna|Makise
+Dark.ring0|Grid
+Alucard|Umi
+Proxy|Systemd
+✿ Near|Hinata 404
+Tor ::|Probe
+Yoriichi ·|Lawliet [影]
+ZeroDay Bash|0xFF
+Kaguya|Bokuto ⛩
+Thread Sandbox|0x1F
+Kamina ·|Reaper [雷]
+Cache //|Linux
+Tsukasa|Bankai
+Void|Subnet
+Natsu //|Itadori [虚]
+Mirror|Specter
+Trafalgar|Hatake ✦
+Alpha Probe|0xB4
+✿ Yuki|Forger 02
+Sub|Tmux
+Igris ·|Hashibira [夢]
+Jump|Vector 0xFF
+Asta|Zenin ⚡
+Vault Shadow|0xC0
+Erwin ||Kamado [夢]
+Mutex.tor|Nexus
+Kobeni ·|Sora [凪]
+Awk|Breaker 0xCD80
+Mash|Kuroo
+Static ||One
+Alphonse 忍|Geass
+Frame|Specter 0x0A
+Asta|Uchiha ☾
+Node ·|Void
+Jiraiya 魂|Hoshi
+Fault Arch|0x0A
+☾ Yami|Kyoto 07
+Route Chrome|0x80
+✦ Hijikata|San EX
+Chrome.sys|Sniffer
+Jellal ||Vinsmoke [凪]
+Patch Nexus|0x07
+Yusuke ||Bankai [雪]
+Sub.x64|Terminal
+Kokushibo 氷|Portgas
+Fault|Loopback
+Ulquiorra|Shinazugawa
+Frame|Overflow 0xABCD
+Ichigo 魂|Satou
+Entropy|Trace 0x0A
+Meliodas|Domain ✦
+Dev.bin|Silicon
+Rukia|Tsuki ⛩
+Route|Plan9
+Maomao ·|Kage [雪]
+Daemon|Bootloader 0x8080
+Gintoki|Yuki ⛩
+Gate.bin|Netrunner
+Yoruichi ·|Iwakura [焔]
+Awk|Encoder 0xCD80
+Obito|Twilight
+Relay //|Handler
+Yuta 光|Yagami
+ZeroDay|Sniffer 0x7F
+Senku|Iwakura ★
+Fault //|Nexus
+Asta 夜|Otaku
+Mesh.pgp|Phantom
+Eugeo 影|Hollow
+Firm Nix|0x90
+Kyoko ||Reaper [星]
+Fork ·|Cipher
+Natsu 虚|Akaashi
+Shadow ||Tmux
+Ban //|Fushiguro [夢]
+Vault|Ring0
+Kurisu|Tsuki ⚡
+Static|Fuzzer 0xD3
+★ Minato|Otaku 02
+Prism Gentoo|0xA1
+Grell 鬼|Gojo
+Loop Glitch|0xE7
+Grimmjow|Okkotsu ★
+Trace ::|Relay
+Inuyasha //|Lawliet [黒]
+Netcat.dev|Sandbox
+✿ Zoro|Hatake JP
+Vector|Firmware
+Juuzou ·|Yeager [忍]
+Deep|OpenBSD 0x8080
+Reno 猫|Shiro
+Stealth Runner|0x13
+☾ Yujiro|Setsuna 777
+Under|Null
+Alice|Raiden ★
+Mesh|Specter 0x80
+Akane 夜|Kyoto
+Cyber|Handler 0x2A
+⚡ Uta|Mugen 777
+Side Silicon|0x01
+☾ Hijikata|Makise OVA
+Loop|Cluster 0x07
+Aoi|Mugen ★
+Octal|Console 0xABCD
+Rimuru|Kun ✿
+Grep|Runner
+Tengen 凪|Kohai
+Trace Machine|0x64
+Gojo 月|Okabe
+Under Wire|0x64
+Kurisu //|Kusanagi [霧]
+Frame|Payload
+Hange|Tengu ★
+Payload|Seeker 0x7F
+Madara|Kohai ⚡
+Heap|Matrix 0xCAFE
+Hyakkimaru|Lamperouge ★
+Void ·|Machine
+Asuna|Kokoro
+Back ·|Pointer
+Sebastian|Kyoto
+Tor.pgp|Panic
+Yhwach|Ronin
+Octal|Handler 0x42
+Itachi|Setsuna
+Specter|Panic
+Gabimaru|Hatake ✿
+Omega ||Sector
+Shikamaru|Kyomu ✦
+Octal.sys|Seeker
+Loid 零|Akihabara
+Stealth ::|Loopback
+⚡ Kamina|Sensei XL
+Nyx ||Linker
+⛩ Greed|Tengu JP
+Trust Drift|0xFF
+Izaya|Hatake
+Opcode|Ghost
+Chrollo|Shinigami ✦
+Cache|Kernel
+Aki|Hanagaki
+Fault Pointer|0x0F
+Atsushi|Kori ★
+Trace.ssh|Segment
+Shunsui|Dazai ✿
+Under.pgp|Node
+Vash|Umi
+Over ::|Grid
+⛩ Hitsugaya|Wired 777
+Grid.x64|Grid
+Akame ||Forger [夜]
+Daemonx.v2|Spoofer
+Noelle ·|Moonlight [氷]
+Route Cluster|0x8080
+Meruem|Abyss
+Tor.x64|Linker
+Subaru|Uchiha ★
+Gate|Wraith 0xCD80
+Hyakkimaru ||Sensei [龍]
+Chrome //|Bash
+Tatsuya ||Hatake [凪]
+Nano Spoofer|0xBEEF
+Loid 焔|Yagami
+Netcat Subnet|0xE7
+⚡ Natsu|Zoldyck 99
+Rogue|Proxy
+Gabimaru|Hoshi
+Over Zero|0xDEAD
+Hoshina 侍|Bokuto
+Entropy ·|Exploit
+Sanji|Hinata
+Mutex|Systemd
+✦ Kaneda|Ame JP
+Daemonx //|Onyx
+Ban ·|Sora [鬼]
+ZeroDay.ssh|Matrix
+⚡ Esdeath|Zenin 404
+Drift.pgp|Cipher
+Izaya 鬼|Zenin
+Trap //|Payload
+Chahae ||Kaze [霧]
+Onyx ·|Drift
+⚡ Momo|Shinjuku 07
+Awk Localhost|0x7F
+Inuyasha 風|Oikawa
+Echo ||Vortex
+Dororo ·|Kocho [零]
+Bin //|Exploit
+✿ Kojiro|Tokito OVA
+Netcat|TTY0 0xF0
+Tatsumi|Ackerman
+Cobalt|Socket
+⛩ Ging|Kuro EX
+Specter ||Auditor
+Tengen 雷|Kusanagi
+Cyber|Seeker 0xD3
+Netero|Zero ⚡
+Nonce ::|Node
+⚡ Choso|Reaper 99
+ZeroDay ||Wireguard
+⛩ Shiro|Kohai EX
+Signal|Linker 0xCAFE
+★ Sinon|Okabe 99
+Vex|Kernel 0xCC
+Power //|Oikawa [忍]
+Void.v2|Sector
+Shikamaru|Kaze
+Omega|Runner 0xB4
+⚡ Zeref|Shinobi 07
+Rogue //|Sandbox
+Rengoku //|Kocho [紅]
+Over Mainframe|0x80
+Winry|Chan
+ZeroDay Vim|0x64
+✿ Tenma|Kohai XL
+Sudo|Ghost
+✦ Homura|Shinjuku 07
+Live|Overflow
+Maki|Tengu
+Cache.ring0|Keygen
+Roy|Hoshi ✿
+Sys.sys|Tmux
+⛩ Anya|Tokito 07
+Glitch|Bootloader 0x07
+Nero|Kageyama ☾
+Token|Ghost
+Tanjiro 雨|Moonlight
+Wraith.ssh|Void
+Yuno //|Fushiguro [氷]
+Chroot|POSIX 0x9090
+⚡ Undertaker|Elric 99
+Daemon.v2|Overflow
+✿ Greed|Akihabara 02
+Payload|Fuzzer
+Gon 零|Satou
+Live Ring0|0x64
+Obito|San ★
+Hook //|Ghost
+Mako|Tamashii
+Frame|Sniffer 0x2A
+✿ Mami|Kageyama 777
+Pipe|Vector
+Shinobu|Solstice
+Opcode Vim|0xCD80
+Yoko ·|Bokuto [狐]
+Prism.tor|Hasher
+⚡ Nero|Kageyama EX
+Deep ::|Arch
+Ryuk|Yagami
+Sys Linux|0xCAFE
+Garou 鬼|Twilight
+Trap ·|Packet
+Vash|Akihabara
+Grep|Silicon
+☾ Bishamon|Yeager EX
+Cobalt //|Horizon
+★ Johan|Kuroo 99
+Bin.eof|Rootfs
+Lelouch 鬼|Kocho
+ZeroDay|Relay
+Mami|Mugen
+Frost Cracker|0x0D0A
+✿ Undertaker|Portgas 777
+Vex ||Sector
+Kanao|Ronin ⚡
+Probe Obsidian|0x777
+Kiyotaka|Solstice ★
+Packet|Allocator
+Gen 蒼|Yagami
+Mirror.sys|Breaker
+Kojiro|Kenma
+Entropy Fuzzer|0xCD80
+Dante|Midnight ✿
+Pulse|Initrd 0xFEED
+✦ Dabi|Fushiguro 24
+Specter //|Terminal
+Levi ·|Sano [神]
+Nmap //|Onyx
+☾ Meliodas|Okkotsu 02
+Hard|Systemd
+Meliodas|Zenin ✦
+Syscall Kernel|0xC0
+⚡ Hiei|Kuro 07
+Octal|Terminal 0x64
+☾ Armin|Domain 99
+Under|Zsh 0x42
+⛩ Chrollo|Sensei 404
+Ghost ·|Interrupt
+Lelouch 影|Tomioka
+Dead.x64|Carbon
+Igris|Neko
+Back|Circuit 0x0D0A
+Tsunade|Itadori
+Over|Sniffer 0x1F
+Frieren|Hinata
+Crimson //|Netfilter
+☾ Rika|Sano 404
+Daemon ::|Root
+Maomao 虚|Shinazugawa
+Crypt Scanner|0x8080
+Shiro|Nakahara
+Core.ring0|Onyx
+Esdeath|Raiden
+Proxy.x64|Bytecode
+⚡ Kikoru|Shinazugawa 404
+Token|Bootloader
+Esdeath|Bokuto ✦
+Quantum //|Drift
+✦ Kogami|Uchiha 07
+Dark|Void 0xC0
+Tsukasa 雪|Trafalgar
+Hard|Pulse 0x80
+Sayaka|San
+Heap.x64|Mainframe
+Minato ||Valkyrie [光]
+Frame|Drift
+★ Sanji|San XL
+Kernel.ssh|Fuzzer
+⛩ Yuno|Kusanagi XL
+Gate ·|One
+Greed ||Kamado [忍]
+Heap.tor|Vector
+Mine|Senpai
+Trust ::|Bash
+Yor 紅|Hoshi
+Vector.ring0|Bash
+Kafka 鬼|NeoTokyo
+Echo Cobalt|0x1F
+Nezuko|Akaashi
+Token Allocator|0xC0
+Haru|Kuroo ★
+Vault.eof|Watcher
+Minato|Makise ⚡
+Delta ||Specter
+Kojiro|Valkyrie ✦
+Krypt ||Rootfs
+Frieren|Akihabara ⚡
+Glitch Matrix|0x7F
+Violet //|Tengu [月]
+Binary //|Syscall
+Sebastian|Kocho ☾
+Edge|Subnet 0x1F
+David //|Kuroo [剣]
+Trust Abyss|0xE7
+Chahae|Neko ⚡
+Sudo|Pulse
+Roy|Lamperouge ★
+Cipher ·|Compiler
+Sungjin|Kitsune ★
+Onyx ·|Seeker
+Miyuki 紅|Moonlight
+Fork Backdoor|0xC0DE
+Kaneda|Ryuguji
+Route.sec|Exploit
+Kamina|Kage ⚡
+Gate Initrd|0xCD80
+Netero ·|Domain [雨]
+Krypt|Segment 0xBAAD
+Zeref 剣|Reaper
+Buffer.v2|Vim
+Arima|Tsuki ⛩
+Awk //|Socket
+★ Greed|Sora XL
+Rogue|Sandbox 0xBEEF
+Eto|Midnight
+Prism|Nexus
+Guts|Lamperouge ⛩
+Key|Linker
+Rei|Otaku ✦
+Trace.pgp|Ring0
+Ryuko|Eclipse
+Port|Protocol
+Shizuo|Kokoro
+Vex Overflow|0x0D0A
+Alice|Iwakura
+Shadow //|Overflow
+Shigeo|Lawliet ⛩
+Ghost Protocol|0x8080
+Trafalgar|Shinigami
+Netcat DevNull|0xCAFE
+Kokushibo 星|Hoshi
+Net.sec|Nexus
+Ging 闇|Oni
+Deep.sys|Specter
+✦ Madoka|Kage JP
+Fork.ssh|Ring0
+Megumi|Midnight
+Buffer.ring0|Linux
+Thorfinn 虚|Rengoku
+Onion ·|Null
+Noelle ·|Okabe [狐]
+Panic Seeker|0xF0
+Dazai|Hatake ✿
+Block|Netfilter
+Bishamon|Shinazugawa
+Onion.sys|Packet
+Ohma|Geass
+Octal|Protocol 0x9090
+Kokushibo 龍|Portgas
+Back.sec|Carbon
+Nezuko 焔|Gojo
+Syntax //|Specter
+Askeladd|Dazai
+Specter ::|Zero
+⚡ Aoi|Umi XL
+Panic Payload|0xCC
+Kikoru 虚|Kusanagi
+Dead Breaker|0xFFFF
+★ Dante|Shinjuku 99
+Void Pointer|0x00
+Kaneda 影|Senju
+Core.sec|Segment
+Inuyasha 影|Kitsune
+Null //|Initrd
+Kikoru 風|Iwakura
+Sigma ||Cracker
+Akutagawa 凪|Kun
+Signal|Shadow 0x41
+⚡ Ging|Tamashii EX
+Dead ::|Grid
+Kenshin ·|Lawliet [月]
+Hex Linux|0xDEAD
+Winry|Shiro
+Lock|Trace
+Netero ||Kocho [魂]
+Onion|Netfilter
+Yato ||Umi [猫]
+Deep.v2|Probe
+☾ Momo|Shinazugawa JP
+Grid ||Ring0
+✿ Sesshomaru|Zenin 99
+Daemon Encoder|0x42
+Kamina 龍|Umi
+Trace|Glitch
+⛩ Emilia|Kohai XL
+Hash|TTY0 0xF0
+⚡ Tsunade|Tsuki 404
+Prism|Vim 0xDEAD
+★ Nia|Valkyrie 07
+Ping.bin|Watcher
+Power 光|Oikawa
+Proxy ·|Operator
+Ichigo|Valkyrie
+Loop|Runner
+Arima ·|San [神]
+Patch ||Vim
+Rei|Sapporo
+Glitch.bin|Glitch
+Obito|San ⚡
+Nmap Segment|0x13
+Power|Yume ⛩
+Prism|Obsidian
+Lain|Shibuya
+Ping.bin|Handler
+Killua|Hashibira
+Key Linker|0x1F
+✿ Yukine|Hatake JP
+Entropy ·|Register
+✿ Touka|Yuki 404
+Deep ::|Compiler
+Simon 魂|Shinobi
+Crimson ·|Trace
+Grimmjow|Ronin ☾
+Null|Interrupt 0xA1
+Eris|Uzumaki ⚡
+Neon.dev|Segment
+⚡ Senku|Hinata 99
+Dev.ring0|Grid
+Okarun //|Shinjuku [雪]
+Delta //|Nexus
+Alphonse 桜|Reaper
+Crypt|Netfilter 0xFEED
+Sanji|Uzumaki ☾
+Silent //|Segment
+Homura 桜|Donquixote
+Ash Machine|0x55
+⚡ Mello|Wired XL
+Chrome|Bytecode
+Maomao|Neko ✦
+Crypt|Compiler
+Shigeo|Otaku ⛩
+Octal ::|Onyx
+✿ Tsunade|Tokyo OVA
+Frame ||Breaker
+Saito|Baji ★
+Tor|Kernel 0xF0
+★ Yuki|Yami 404
+Probe Specter|0xC0DE
+Zerotwo|Ame ⚡
+Onyx.tor|Cipher
+Alice 魂|Oni
+Shard Hypervisor|0x404
+Gabimaru 風|Uchiha
+Awk|Plan9 0xABCD
+★ Killua|Bankai 02
+Vortex|Wraith 0xD3
+⛩ Minato|Ame EX
+Drift Socket|0x90
+Rei //|Okabe [桜]
+Port.tor|Seeker
+✦ Garou|Domain EX
+Syscall Localhost|0x9090
+Netero ||Lawliet [月]
+Stack.tor|Trace
+✿ Uta|Midnight XL
+Over|Packet
+Miyuki|Shinazugawa
+Proxy Node|0x42
+Gray 忍|Gojo
+Key Spoofer|0xC0
+Yoko 月|Akihabara
+Silent|Cluster 0x777
+Mikasa|Okkotsu ☾
+Port Hasher|0xBEEF
+Hitsugaya|Twilight ☾
+Frame Auditor|0x2A
+Akutagawa|Matsuno ☾
+Loop ::|Localhost
+Shiro|Valkyrie ✿
+Nonce ||Sector
+⛩ Shanks|Shibuya 24
+Panic|Ghost 0xABCD
+Choso ||Umi [零]
+Frame //|Backdoor
+Luffy|Okkotsu
+Zero //|Gateway
+Yukine|Uzumaki
+Vortex|Interrupt
+★ Hitsugaya|Baji 99
+Void Wireguard|0x01
+★ Rimuru|Kurosaki 24
+Grep|Vortex 0xABCD
+Kisuke|Itadori ✦
+Ping.tor|Scheduler
+Kagome 侍|Solstice
+Panic POSIX|0x07
+Kyoko|Senpai ⛩
+Trace.x64|Horizon
+☾ Muichiro|Kurosaki XL
+Daemon|Scheduler
+Kite|Zenin
+Proxy.tty0|Cobalt
+⛩ Chrollo|Yeager XL
+Jump.sec|Obsidian
+Zoro|Okabe ☾
+Specter|Horizon
+Rei|Sama
+Wraith.dev|Plan9
+Satsuki|Yume ⛩
+Awk ·|Socket
+Senku //|Yami [焔]
+Hard //|Netfilter
+★ Stark|Oikawa 24
+Deep|Subnet
+Illumi|Kaze
+Pipe ||Sniffer
+Yoko ||Kokoro [闇]
+Bin.ring0|Tmux
+Himmel|Hoshi ⚡
+Raw ·|Zsh
+Mami 魂|Domain
+Trap //|Segment
+Saito|Phantom
+Crypt Rootfs|0x777
+Erza|Sano
+Firm.pgp|Wire
+Armin ·|Uchiha [霧]
+Under ::|Scanner
+⛩ Todoroki|Gojo 02
+Dark ·|Neovim
+Kishibe 夢|Matsuno
+Cert|Gateway 0x07
+Johan 神|Akihabara
+Echo.ssh|Shell
+⛩ Himmel|Kokoro 777
+Cipher ||Protocol
+Kogami|Shinjuku
+Live|Bash
+Choso|Starfall ★
+Shadow|Disasm 0xF0
+Vash 零|Nocturne
+Onion Root|0x55
+Maomao 氷|Reaper
+Grid|Backdoor
+Igris ||Briefs [月]
+Pulse Ring0|0xABCD
+Johan ||Yeager [神]
+Stack Packet|0x1F
+✦ Momo|Iwakura 404
+Vault.ssh|Exploit
+Violet|Briefs
+Thread|Netrunner 0x64
+Choso|Neko
+Kernel.tor|Linux
+Kuro ·|Lawliet [光]
+Phantom|Void
+Gon|Sano
+Syscall|Gentoo
+Nagato 侍|Kage
+Gate Fuzzer|0xFEED
+Kanao|Umi ✦
+Hard Netrunner|0xA1
+Eren|Shibuya ✦
+ZeroDay ||Tmux
+Rika ·|Oikawa [猫]
+Netcat|Disasm 0x80
+Ban 蒼|Tokyo
+Panic|Cobalt
+Noelle 黒|Hanagaki
+Rogue|Bootloader
+Fern|Moonlight
+Payload|Sandbox
+Alucard|Kenma
+Neon|Panic
+Zenitsu 桜|Osaka
+Live|Null
+✦ Luffy|Sora 404
+Fault|Tunnel
+Choso 凪|Nara
+Bin //|Plan9
+Shiro ||Sama [夜]
+Mesh|Vortex 0x1337
+Bishamon|Shinigami
+Ghostly|Vector
+Vash ||Matsuno [黒]
+Gate|Seeker
+Kojiro 月|Kitsune
+Nonce|Tmux 0xE7
+Fern|Itadori ☾
+Onyx ·|Trace
+Shigeo|Moonlight
+Chrome.sec|Probe
+Anos 凪|Hashibira
+Quantum Initrd|0xEF
+Kamina 影|Ame
+Node|Compiler 0xDEAD
+⚡ Reno|Gojo OVA
+Tor.tty0|Matrix
+Alphonse 氷|Kokoro
+Buffer|Vector 0xCD80
+⛩ Mikasa|Rengoku 404
+Net ·|Payload
+Kaneki 月|Portgas
+Block|Auditor 0xB4
+Takasugi 影|Kageyama
+Packet Beacon|0xBAAD
+Kuwabara|Baji ☾
+Binary|Circuit
+Kyoko|Senju ✿
+Probe.ssh|Arch
+Lelouch|Kyomu ⚡
+Bin.bin|Allocator
+Escanor ·|Hollow [猫]
+Syntax|Seeker 0x0A
+Obito|Ryuguji ☾
+Trap|Console
+Shanks|Nakahara ✦
+Grid.sec|Machine
+Okabe ·|Hyuga [忍]
+Drift ||Linux
+Reno|Vinsmoke
+Static|Cracker
+✿ Obito|Fushiguro JP
+Vex Rootfs|0xFFFF
+⛩ Kanao|Eclipse XL
+Net|Seeker
+Sesshomaru|Ronin ⛩
+Arc Systemd|0xBAAD
+Kakashi|Makise
+Raw|Disasm
+Reno|Kuro ⚡
+Cold|Zsh 0x01
+⛩ Kokushibo|Trafalgar EX
+Nyx|Phantom
+Celty 霧|NeoTokyo
+Frost ||Vim
+Araragi|Vinsmoke
+Obsidian.dev|Specter
+Atsushi|Hoshi
+Shard Zsh|0x7F
+Johan|Zoldyck
+Panic.tty0|Circuit
+Sasuke 桜|Sama
+Alpha Sniffer|0x8080
+Violet|Twilight
+Ghost //|Wireguard
+☾ Choso|Tomioka EX
+Cyber|Operator 0xBAAD
+Araragi|Hyuga
+Trust.bin|Panic
+Illumi 侍|Sora
+Sigma Console|0x07
+Alucard 闇|Zenin
+Onyx Matrix|0x0A
+Anya|Lawliet
+Specter Breaker|0x1F
+Tenma|Twilight
+Mutex|Trace
+Shoto 狐|Elric
+Ghost //|Syscall
+✦ Hyakkimaru|Kuro 404
+Heap //|Kernel
+★ Osamu|Kurosaki EX
+Trap|Segment
+Rei 雪|Moonlight
+Hook Zsh|0xFF
+Anya ·|Roronoa [侍]
+Ping|Scheduler 0xFFFF
+Greed 剣|Hollow
+Lib Socket|0x0A
+☾ Touka|Donquixote 02
+Quantum|Sandbox 0x64
+Mikasa|Forger ⚡
+Nyx Protocol|0x90
+Grell 雨|Kuro
+Shard|Grid
+Mereoleona 夢|Senpai
+Firm|Panic 0x07
+✿ Yusuke|Oni 24
+Prism //|Arch
+Violet|Oikawa
+Deep|Horizon
+Sungjin 虚|Tomioka
+Trace Drift|0xB4
+Askeladd ·|Sora [龍]
+Buffer ||Sector
+Jinwoo|Tsuki
+Under|Exploit 0x777
+Kurama ||Kenma [夜]
+Dark //|Sector
+Dabi 風|Senju
+Block ·|Linux
+Tanya ·|Uchiha [焔]
+Cipher|Spoofer 0x1F
+⚡ Shunsui|Tamashii XL
+Ghostly Vim|0x64
+Kaguya|Neko ✿
+Fork.sys|Wire
+Todoroki|Shinjuku
+Thread|Arch
+Yoriichi|Matsuno ⛩
+Sudo|Mainframe
+Armin ·|Zero [侍]
+Nyx ||Cluster
+Fyodor|Sama ★
+Cert ::|Probe
+⛩ Near|Kuroo XL
+Vector.tor|Pointer
+Yukine 夜|Shinazugawa
+Arc|Trace
+Ayanokoji 風|Elric
+Fault Machine|0xCAFE
+☾ Alice|Hanagaki 07
+Wraith|Segment
+Obito|Akaashi
+Back Root|0x80
+Yoru ·|Sano [蒼]
+Crypt Zero|0xB4
+Askeladd|Hanagaki
+Frost ·|Tmux
+Shikamaru 虚|Kamado
+Echo|OpenBSD 0x80
+Kogami|Phantom ★
+Stack|Wireguard
+✿ Levi|Hashibira 07
+Awk|DevNull
+Tetsuo|Yume ⚡
+Pulse Debugger|0x55
+Byakuya ||Hyuga [黒]
+Phantom ·|DevNull
+Ren ·|Yuki [蒼]
+Vault|Terminal
+Nero|Ame ✦
+Trust.sec|Node
+Edward|Nara
+Grid|Fuzzer
+Kakashi //|Yeager [剣]
+Gate.sys|Void
+Hiei|Yume
+Drift One|0x64
+⚡ Hisoka|Zoldyck 99
+Vault ·|Tmux
+Mello|Phantom
+Vault ·|Operator
+Baki|Shibuya ☾
+Trace.pgp|Obsidian
+Hiei //|Sora [紅]
+Packet //|Shell
+⛩ Sebastian|Baji 99
+Grid Breaker|0x1F
+Yujiro //|Twilight [紅]
+Opcode|POSIX
+Makima ||Shinobi [星]
+Payload Proxy|0x55
+Dabi ·|Iwakura [侍]
+Patch ||Terminal
+Yusuke|Ryuguji ✦
+Byte Shell|0xA1
+★ Reno|Akaashi OVA
+Nmap.dev|Grid
+☾ Shoto|Yeager 02
+Opcode|Handler 0x0F
+Shunsui 忍|Abyss
+Raw ::|Crackme
+Jinshi|Dazai
+Syscall Cobalt|0xBAAD
+Gabimaru 神|Raiden
+Root|Linker
+Yuji|Akaashi
+Grid|Gateway 0x80
+Genos|Nara
+Netcat|Scanner
+Homura ||Satou [影]
+Key|Systemd
+Madoka|Geass ✿
+Binary|POSIX
+Meliodas|Dazai
+Cobalt //|Parser
+★ Tsunade|Nakahara JP
+Cert|Obsidian
+Arima //|Nakahara [剣]
+Cache Hypervisor|0x07
+Ulquiorra|Ryuguji
+Fork Arch|0x90
+Minato 紅|Forger
+Netcat|Trace
+Hoshina|Raiden
+Mesh|Operator 0x90
+Kuro 雨|Solstice
+Chroot Plan9|0xD3
+Sora|Trafalgar
+Over Fuzzer|0x42
+☾ Alucard|Kamado EX
+Loop.v2|Glitch
+Yuki ·|Okkotsu [夢]
+Specter ||Operator
+Choso|Hollow
+Chrome|Debugger 0x90
+Nia|Shinigami
+Shell|Abyss
+⛩ Frieren|Starfall 404
+Loop Wire|0x404
+Kyoko|Chan
+Onyx|Encoder
+Megumi //|Raiden [蒼]
+Over ::|Glitch
+Sebastian 氷|Solstice
+Socket Bootloader|0x00
+☾ Muichiro|Uzumaki XL
+Dev|Localhost
+Gray ||NeoTokyo [風]
+Lib|Protocol 0x80
+Yami|Tokito
+Null ||Allocator
+Kogami|Akihabara ✿
+Over //|Kernel
+Shoto 焔|Sora
+Edge Chrome|0x00
+Fern|Zoldyck ✦
+Pipe|Sector 0x13
+Genos|Ame ★
+Lock //|Scanner
+Haru //|Ackerman [夢]
+Back ||Cluster
+Sasuke 星|Hyuga
+Glitch Cipher|0x42
+Rengoku|Matsuno
+Tor //|Loopback
+Batou|Kohai
+Shadow.eof|Probe
+Scar|Kuroo ⛩
+Vector.sec|Tmux
+Ciel 雪|Trafalgar
+Shard Bootloader|0xFEED
+Alucard 忍|Roronoa
+Ghostly ||OpenBSD
+Kurama|Senpai
+Fork|Scheduler 0x2A
+Celty //|Tsuki [侍]
+Echo Subnet|0xCD80
+Nagato|Shinazugawa ✦
+Net|Sector 0x0D0A
+Momo|Chan ⚡
+Raw|Hasher 0xEF
+Toji|Otaku
+Shell Cracker|0x8080
+Kogami 蒼|Donquixote
+Raw|Debugger 0xBAAD
+☾ Yhwach|Yuki 02
+Stack|Trace
+Tatsuya|Nara
+Route|Linux 0xEF
+Guts|Kenma ☾
+Vector Sandbox|0x1337
+Eren 焔|Setsuna
+Awk Relay|0x1337
+Killua //|Okkotsu [夢]
+Core.dev|Circuit
+Nezuko|Uzumaki
+Octal Cipher|0xBAAD
+Jinshi 焔|Hashibira
+Jump ·|Handler
+Haru|Hanagaki ⛩
+Cold.pgp|DevNull
+Himmel 夜|Setsuna
+Jump|Firmware 0x01
+Akira|Hanagaki ✦
+Stealth|Specter
+Yoruichi|Kurosaki ✦
+Onion Zsh|0x0D0A
+✦ Aki|Kusanagi 07
+Hex|One
+Rika|Wired
+Pipe|Daemon 0xA1
+Kurama //|Makise [黒]
+Neon.bin|Initrd
+Albedo 凪|Kenma
+Hash|Shell
+★ Kurisu|Kuro 02
+Vault ||Ring0
+Kogami 闇|Mugen
+Beacon.eof|Seeker
+Vash 光|Kyoto
+Hook|Fuzzer 0xC0
+Sagiri|Lamperouge ✿
+Cache.ring0|Vortex
+Kuwabara|Sora
+Void Overflow|0x0A
+★ Ayanokoji|Tamashii XL
+Heap Encoder|0xCD80
+Yor|Starfall
+Entropy|Carbon 0x9090
+Akaza|Hoshi ☾
+Wraith|Vim 0x13
+✦ Shanks|Nara 24
+Crimson ||Netfilter
+Rika 焔|Hyuga
+Mesh ·|Kernel
+Rukia ·|Matsuno [忍]
+Shard ·|Wire
+Merlin //|Mugen [霧]
+Vault Exploit|0x2A
+Ichigo //|Makise [星]
+Crimson OpenBSD|0x64
+Escanor|Briefs
+Dark ::|Console
+Erwin 星|Yeager
+Zero //|Circuit
+Lain ||Shibuya [夜]
+Obsidian Vortex|0xFF
+Quanxi|Kun
+Probe.x64|Sandbox
+★ Tanya|Yuki 99
+Cold|Console 0x777
+Stark 猫|Tokyo
+Daemonx.pgp|Encoder
+⛩ Madoka|Hyuga 404
+Key ::|Shell
+Kurisu|Lawliet
+Octal|Register
+⚡ Johan|Hollow EX
+Trust Parser|0xBEEF
+★ Anos|Dazai 07
+Probe Relay|0x1F
+Bishamon|Senpai
+Trace.tor|Bash
+Kaneki ·|Kenma [忍]
+Frost|Sandbox
+★ Mako|Otaku OVA
+Socket|Firewall
+Fyodor|Yume
+Probe Keygen|0xCC
+Rei ||Twilight [星]
+Hash|Localhost 0x13
+Netero|Sora
+Vault|Sandbox
+☾ Himmel|Eclipse 404
+Port|Scheduler
+Reno|Ame
+Syntax|Payload 0x01
+Saito //|Lawliet [龍]
+Hash|Vortex 0xCD80
+Neferpitou 影|Sora
+Sigma|TTY0
+Shikamaru|Tengu
+Proxy|Plan9
+Saito 虚|Zenin
+Vault|Trace 0xCAFE
+Sesshomaru ||Satou [龍]
+Jump.pgp|Spoofer
+★ Nagato|Akihabara 404
+Buffer //|Linker
+Senku 星|Oni
+Buffer Panic|0xB4
+Kobeni|NeoTokyo ★
+Silent|Overflow
+Akutagawa|Twilight
+Heap.x64|Carbon
+Erwin ·|Kageyama [光]
+Mirror|DevNull
+⛩ Vash|Geass XL
+Beacon //|Scanner
+Vash //|Shiro [夢]
+Ghost Nix|0x13
+⛩ Yusuke|Zoldyck OVA
+Lock.tty0|Circuit
+Kaguya 零|Mugen
+Octal|Phantom 0xBAAD
+Ban ·|Ame [霧]
+Over.tor|Console
+Araragi|Mugen ✦
+Kernel.ssh|Protocol
+Kaneki ||Lamperouge [蒼]
+Awk.pgp|Horizon
+Yujiro|Bankai
+Daemonx|Zero
+Dante ·|Midnight [雷]
+Sudo|Arch 0x1F
+Tanjiro //|Chan [剣]
+Onion ::|Exploit
+Erwin ·|Starfall [影]
+Drift Kernel|0xABCD
+Gon ·|Umi [猫]
+Key|Hasher 0xCD80
+✦ Sebastian|Roronoa 404
+Over|Kernel 0x3F
+☾ Ciel|Ronin EX
+Null Interrupt|0x7F
+Sebastian|Setsuna
+Pulse ::|Silicon
+Satsuki 龍|Kori
+Static.sec|Proxy
+★ Kenshin|Chan 07
+Delta Phantom|0x7F
+Tanjiro 侍|Kitsune
+Relay|Crackme
+✿ Emilia|Nocturne 404
+Prism.tty0|Phantom
+Guts 夜|Hinata
+Frost ·|Syscall
+Sesshomaru|Kage ✦
+Chroot Vortex|0x0F
+Zeref 夜|Gojo
+Block|Compiler 0xABCD
+Tanya|Donquixote ★
+Key Phantom|0x1337
+Hyakkimaru|Tamashii ⚡
+Buffer|Segment 0x00
+Madara ||Hatake [零]
+Glitch ·|Keygen
+Greed 剣|Oni
+Sub.pgp|Bootloader
+⛩ Inuyasha|Twilight 02
+Ash Silicon|0x9090
+Juuzou 紅|Matsuno
+Cobalt ||Machine
+Atsushi //|Kohai [闇]
+Neon ||Segment
+Takasugi|Nara
+Node Neovim|0xDEAD
+⚡ Kikoru|Moonlight EX
+Obsidian Cobalt|0xFF
+Subaru //|Osaka [神]
+Shell|Proxy 0xFFFF
+Alice 星|Sora
+Vortex|Cluster 0x2A
+Ciel|Eclipse
+Block Carbon|0xFEED
+Rengoku 光|Shibuya
+Prism ·|Subnet
+Saito|Trafalgar
+Loop.ring0|Netfilter
+Esdeath ·|Sano [闇]
+Shadow.ring0|Null
+Levi|Gojo ☾
+Wraith ·|Plan9
+Inuyasha 侍|Abyss
+Route|Firmware
+✿ Satsuki|Ronin 777
+Hard //|Handler
+✦ Mash|Lamperouge 24
+Binary|Sniffer
+⛩ Mikasa|Kyoto 07
+Core|Kernel 0x1337
+Yuta 雪|Senju
+Crypt Ring0|0x1337
+Ren|Shiro ★
+Netcat Obsidian|0xFFFF
+Merlin|Vinsmoke ★
+Cold|Handler 0x90
+Dabi //|Kage [星]
+Vex Firmware|0x80
+Alphonse ·|Tokyo [黒]
+Mirror|Probe 0xABCD
+Ryuk|Twilight
+Core|Vortex
+Orochimaru|Kaze ☾
+Netcat.tty0|Neovim
+Batou ||Kurosaki [夜]
+Rogue|Crackme
+⛩ Mikasa|Sora 404
+Stealth Initrd|0xCC
+Yato|Kusanagi
+Micro ·|Crackme
+⛩ Araragi|Tamashii 404
+Krypt.bin|Bytecode
+Ren|Donquixote ⛩
+Krypt Obsidian|0xC0DE
+Ulquiorra 影|Kusanagi
+Sigma|Handler
+Yoru 黒|Hyuga
+Cobalt.ring0|Node
+Kaneda 蒼|Umi
+Port|Register 0x9090
+Mako|Elric
+Vector|Firewall
+Ichigo|Agatsuma
+Phantom ·|Grid
+Shanks ||Shinigami [鬼]
+Node|Seeker
+Merlin|Starfall
+Nmap Nix|0x3F
+☾ Eto|Kitsune 99
+Block|Gateway
+Dante|Lamperouge
+Binary|Spoofer 0x55
+Yor 月|Yeager
+Sys Sector|0x55
+Gogol ·|Kun [夢]
+Grep ·|Sandbox
+Gabimaru|Otaku
+Omega|Loopback
+Sasuke|NeoTokyo ⚡
+Omega|Interrupt
+Shiro 闇|Eclipse
+Ghost ::|Initrd
+Kamui //|Umi [氷]
+Syscall Hasher|0x64
+Kenpachi|Shinjuku
+Tor|Syscall
+☾ Hitsugaya|Kuroo 777
+Syntax|Syscall 0x00
+Jiraiya 猫|Portgas
+Shard|Runner 0x01
+Zenitsu //|Hinata [霧]
+Shard Shadow|0x64
+✿ Bishamon|Kageyama 07
+Chrome.pgp|Protocol
+Shunsui|Hinata ☾
+Core.sys|Onyx
+Hyakkimaru ||Kuro [月]
+Trust|Probe 0x0D0A
+Momo //|Yuki [魂]
+Cache Socket|0xD3
+Sungjin ·|Shinigami [神]
+Grid //|Nix
+★ Rei|Tokyo 404
+Krypt Linker|0xF0
+Subaru|Uzumaki ⚡
+Hash Disasm|0x7F
+Rengoku 夜|Tengu
+Heap Handler|0x42
+Mikasa ||Zoldyck [霧]
+Trace ::|Bootloader
+Ainz|Neko ✿
+Neon Packet|0x404
+✦ Johan|Setsuna JP
+Hook.bin|Disasm
+✦ Yujiro|Sora 404
+Node|Gateway 0xD3
+☾ Eren|Akaashi EX
+Nonce|Ring0 0x07
+⛩ Sukuna|Twilight XL
+Zero.pgp|Kernel
+Reigen|Yeager ☾
+Obsidian.dev|Sandbox
+⚡ Stark|Kohai 07
+Signal|Nexus
+Kaito 凪|Bokuto
+Syntax.sec|Wire
+Kurama ·|Hyuga [霧]
+Live|Disasm 0x8080
+★ Momo|Spiegel OVA
+Nyx|Circuit 0x41
+✦ Kaneda|Dazai 02
+Entropy Encoder|0x13
+Asta 紅|Senju
+Drift Operator|0x7F
+Uta|Kaze
+Alpha|Console
+Toji|Donquixote ⛩
+Daemonx DevNull|0x01
+Alphonse|NeoTokyo ☾
+Pipe Neovim|0xD3
+Kamina ||Phantom [鬼]
+Phantom.eof|Subnet
+☾ Obito|Hinata XL
+Zero|Arch
+✦ Anos|Kuroo JP
+Edge Ghost|0x07
+Sanji|Zero
+Node Seeker|0x41
+Itachi 雪|Solstice
+Silent ·|Rootfs
+✦ Reigen|Uzumaki 777
+Grep|Cipher
+Kagura 鬼|Zero
+Ping Hasher|0xEF
+Rika|Kage ⛩
+Octal|Subnet
+✿ Kisuke|Fushiguro 24
+Nmap ||Ghost
+Mami 夜|Uchiha
+Net.sec|Socket
+Makima //|Kaze [蒼]
+Sub|Register 0xCAFE
+★ Alucard|Sano 24
+Raw.ssh|Operator
+Neferpitou|Starfall
+Wraith ::|Scanner
+Makishima ·|Shinigami [紅]
+Pipe|Console 0x64
+Nanami 雷|Tengu
+Over.sec|Fuzzer
+Merlin|Kamado ⛩
+Block|Phantom 0x64
+☾ Megumi|Iwakura OVA
+Probe ||Localhost
+Kamina //|Nocturne [龍]
+Jump.x64|Initrd
+Nagato //|Nakahara [風]
+Buffer.x64|Wraith
+☾ Rukia|Tamashii 777
+Wraith|Specter
+Mako 零|Sapporo
+Cert ::|Auditor
+Kagome 桜|Oikawa
+Buffer|Segment 0x80
+Mello|Matsuno ⚡
+Crypt Allocator|0x0D0A
+Eris ·|Zenin [紅]
+Pipe|Operator 0x0D0A
+Miyuki|Setsuna
+Cert|Subnet 0xD3
+Ciel 雷|Okabe
+Pulse Initrd|0x1F
+Stark|Oikawa ⛩
+Deep.v2|Keygen
+⛩ Kyoko|Ryuguji 777
+Heap|Gentoo
+Batou ||Sano [夜]
+Node Allocator|0xE7
+Kurapika|Lamperouge ✦
+Port|Gateway 0x7F
+Baki|Tokyo ✿
+Obsidian|Watcher
+Eris 桜|Kocho
+Dark Vortex|0x777
+Kirito|Iwakura
+Mesh|Chrome 0x13
+Giyu|Hollow
+Glitch ·|Zsh
+✦ Hitsugaya|Tengu EX
+Key Vector|0x3F
+Ryuk|Kyoto ✦
+Nmap|Circuit
+Makima|Kamado
+Vortex|Cracker 0x00
+Frieren|Kuro ✦
+Trust.tor|Netrunner
+☾ Kojiro|Ronin 02
+Cache Auditor|0x777
+Shikamaru|Tokyo ✿
+Void Localhost|0xBEEF
+Ulquiorra 星|Yume
+Node|Ring0 0xD3
+Igris 蒼|Okkotsu
+Nyx|Mainframe 0xFF
+Tanya //|Kusanagi [星]
+Crimson //|Abyss
+★ Eto|Moonlight 24
+Under ||Initrd
+Escanor 蒼|Shinigami
+Opcode //|Gateway
+Kaguya ·|Neko [風]
+Trust.pgp|Localhost
+Inuyasha|Agatsuma ★
+Vector|Syscall 0x42
+Katsura|Shinjuku
+Token.tor|OpenBSD
+⛩ Johan|Starfall OVA
+Frame.tty0|Relay
+Sayaka|Neko
+Nonce|Compiler 0x41
+Spike|Yeager ✿
+Gate.bin|Obsidian
+Yoru|Otaku
+Proxy Initrd|0x00
+Askeladd|Ronin ⛩
+Prism|Zsh 0x1F
+Nanami 忍|Kaze
+Port ::|Zero
+Obito 雪|Dazai
+Over.v2|Neovim
+Dante 闇|Kamado
+Dead|Trace 0x8080
+Gojo ||Nakahara [龍]
+Deep.tor|Localhost
+Ainz ||Kenma [光]
+Nmap ||Operator
+⚡ Gray|Umi JP
+Cyber ::|Operator
+Emilia 魂|Chan
+Panic|Null 0x3F
+Madara //|Lamperouge [侍]
+Relay Silicon|0x80
+Osamu ||Briefs [猫]
+Syscall|OpenBSD
+Shisui|Senpai
+Netcat.v2|Specter
+Kogami //|Reaper [夜]
+Frost Firewall|0x0A
+Stark 星|Shinjuku
+Mutex|Neovim 0x3F
+Arima|Nara
+Net|Neovim
+Tengen|Senju ✿
+Buffer //|Grid
+Kamui|Yeager ✿
+Buffer|Scanner 0x42
+Rebecca //|Nara [黒]
+Shell.tor|Crackme
+Neferpitou 風|Kyoto
+Pulse|Payload 0x55
+☾ Shikamaru|Forger OVA
+Syscall.v2|Shellcode
+Akane 氷|Baji
+Void Subnet|0x7F
+Loid|Tengu ✿
+Kernel ::|Arch
+⚡ Hisoka|Senpai 404
+Sys|Encoder
+Hijikata 夜|Eclipse
+Tor.bin|Wire
+Kyoko 夜|Umi
+Patch.pgp|Hypervisor
+☾ Kagome|Oni 777
+Tor.ssh|Proxy
+Kurapika|Shinazugawa
+Dead|Silicon 0x13
+Simon ·|Reaper [雨]
+Krypt|Initrd
+Yoruichi|Bokuto
+Side Nix|0xCAFE
+✦ Gintoki|Shiro 07
+Cold ·|Shadow
+Ryuk 雪|Reaper
+Wraith //|Terminal
+Hyakkimaru 星|Hollow
+Silent|Root 0x1F
+Mami ·|Chan [焔]
+Fork|Beacon
+Winry 影|Kenma
+Packet.bin|Silicon
+Anos|Okabe ★
+Daemonx|Firmware 0x55
+Frieren ||Uchiha [猫]
+Void|Compiler 0x0D0A
+Simon|Gojo
+Kernel.tor|Cracker
+Reigen|Zoldyck ★
+Heap //|Register
+★ Esdeath|Moonlight 99
+Zero TTY0|0x13
+Yuta ·|Shiro [焔]
+Quantum ||Backdoor
+Satsuki ·|Sensei [蒼]
+Opcode.x64|Cracker
+Byakuya 雪|Hinata
+Payload|Wraith 0x00
+Emilia //|Rengoku [凪]
+Onyx|Root
+Sayaka 龍|Hashibira
+Net //|Silicon
+Mina|Uzumaki ★
+Under ::|Console
+Akira|Shinigami
+Micro|Probe 0xABCD
+✦ Jellal|Geass JP
+Lib|Hasher
+Gaara //|Iwakura [魂]
+Gate ::|Cracker
+✦ Nagato|Rengoku OVA
+Alpha|Fuzzer 0x0F
+Meruem ||Sora [神]
+Sudo Loopback|0x07
+☾ Tenma|Umi XL
+Crypt|Nexus
+Kyoko|Kuro ✦
+Wraith Systemd|0xCD80
+Thorfinn|Ronin
+Specter|Horizon 0xF0
+Ban|Kamado ⛩
+Trap|Obsidian
+Izaya|Hatake ✿
+Drift ·|Protocol
+Akame|Tsuki
+Stack ·|Systemd
+★ Byakuya|Kyoto 777
+Under Root|0x13
+Gaara 狐|Lawliet
+Netcat|Plan9
+Dante|Kageyama ★
+Probe Neovim|0x404
+⛩ Jellal|Kage JP
+Vector|Arch
+Minato 夜|Kori
+Nonce Auditor|0x80
+Hisoka 猫|Sano
+Wraith.eof|Gateway
+★ Yujiro|Sano EX
+Over.ssh|Operator
+Lelouch ||NeoTokyo [夢]
+Mutex|Carbon
+⚡ Ban|Midnight 24
+Vector.sec|Scanner
+Megumi 影|Forger
+Onyx.sec|Allocator
+Shinobu ·|Hanagaki [剣]
+Back ||Onyx
+Gintoki 闇|Tokito
+Opcode|Panic
+Hisoka|Itadori
+Edge Gentoo|0xEF
+Anos ||Shinigami [雷]
+Chrome.v2|Node
+Batou ||Kitsune [侍]
+Firm|Segment 0xC0
+Kaneda 雷|Kurosaki
+Route.x64|Firewall
+✦ Sagiri|Eclipse OVA
+Daemonx ·|Loopback
+Hisoka ||Ame [鬼]
+Sudo Seeker|0xE7
+Gon 桜|Wired
+Loop.ssh|Hasher
+Killua|Kokoro ✿
+Crypt.tor|Keygen
+Mereoleona|Kaze
+Mirror|POSIX 0x1337
+☾ Kogami|Midnight 24
+Socket|Neovim 0x80
+Gojo ||Hatake [月]
+Ghostly|Protocol
+✦ Asta|Forger OVA
+Under.tor|Spoofer
+⛩ Byakuya|Baji 99
+Crypt|Firewall 0xBEEF
+Gray 虚|Ryuguji
+Neon.v2|Breaker
+★ Tenma|Akaashi 02
+Echo|Crackme 0xB4
+Mello|Solstice
+Lib|Drift
+Sora|Lawliet
+Tor|Encoder 0xFEED
+Ciel ·|Shiro [霧]
+Tor ||Loopback
+Zenitsu ·|Kohai [蒼]
+Crypt ·|Runner
+Noelle 夢|Kageyama
+Ash ::|Mainframe
+Neferpitou //|Senpai [魂]
+Nano|POSIX 0xDEAD
+⛩ Kisuke|San EX
+Dark ·|Sector
+Trafalgar|Yeager
+Rogue Subnet|0xCC
+Dabi|Hatake ⚡
+Netcat|Grid 0xDEAD
+Megumi|Portgas
+ZeroDay|Debugger
+Kyoko 雨|Ame
+Bin.pgp|Netfilter
+☾ Alucard|Shinazugawa 404
+Block|Shadow 0x80
+Dabi|Sora ★
+Node //|Handler
+Yor|Tengu
+Ping|Cobalt 0xFFFF
+Kishibe|Sapporo ⛩
+Binary Compiler|0x3F
+Akaza|Kuro
+Nonce|Packet 0x42
+Spike|Hinata
+Arc.v2|Pulse
+⛩ Reigen|Hatake 07
+Key|Wraith 0x1337
+Maomao|Tamashii ★
+Sudo Vector|0x3F
+★ Madara|Chan 99
+Core|DevNull 0x55
+Nia //|Moonlight [侍]
+Hex Sector|0x777
+Kakashi|Agatsuma ✿
+Net.ring0|Gentoo
+Eugeo 星|Akihabara
+Lib ||Ring0
+Spike|Yeager
+Syntax Wireguard|0x01
+Sanji 霧|Hatake
+Awk ||Spoofer
+Chahae|Osaka ☾
+Hook|Void
+☾ Kokushibo|Yume JP
+ZeroDay.v2|Circuit
+Gabimaru 零|Wired
+Gate Fuzzer|0x00
+Lain ·|Zenin [氷]
+Cert.tty0|Specter
+Okita|Chan ☾
+Stack.pgp|Operator
+Meruem|Starfall
+Tor|Wire 0xEF
+Kite|San ☾
+Lib OpenBSD|0xFEED
+Starrk|Kori ☾
+Stealth|Grid 0x42
+Araragi ||Yeager [闇]
+Token|Wraith 0x0D0A
+✦ Zerotwo|Lamperouge JP
+Key|Watcher
+Winry|Yuki ⚡
+Kernel ·|Gateway
+Itachi|Akihabara ⚡
+Cobalt.tty0|Operator
+⛩ Madoka|Rengoku OVA
+Ghostly.v2|Keygen
+⚡ Rukia|Hollow EX
+Sigma ·|Auditor
+⚡ Sayaka|Kuroo 24
+Ghostly Auditor|0x55
+☾ Okita|Zenin 404
+Rogue.tty0|One
+Ryo|Kageyama ★
+Rogue|Socket 0x01
+Shunsui|Iwakura
+Kernel|Zsh
+Alucard //|Nakahara [雷]
+Jump|One 0xCD80
+✦ Rika|Kokoro 404
+Bin|Linker
+Yuta 黒|Roronoa
+Chroot //|Register
+Yusuke|Shinigami ☾
+Phantom.v2|Machine
+Grimmjow|Yagami ☾
+Awk|Chrome 0x64
+Undertaker ·|Sama [狐]
+Vault Scanner|0x13
+Atsushi|Lawliet
+Chrome|Trace 0x80
+✿ Katsura|Umi 02
+Sudo|Circuit 0xDEAD
+⛩ Sungjin|Yuki 777
+Hex|Hasher
+Mikasa|Ronin
+Token|Shellcode 0xA1
+Shikamaru|Portgas
+Ghostly.bin|Node
+Asta 紅|Shinjuku
+Nano ||Wireguard
+Gogol|Akaashi ★
+Relay|Circuit
+Gray 侍|Makise
+Nonce.tor|Panic
+Mereoleona 黒|Midnight
+Alpha //|Rootfs
+Yoko 闇|Starfall
+Omega.v2|Chrome
+Simon|Tamashii
+Relay|Netrunner 0x0F
+Haru|Dazai ✿
+Chrome Breaker|0xCAFE
+Armin 紅|Kusanagi
+ZeroDay Auditor|0x1F
+✿ Muichiro|Kyoto EX
+Panic ||Circuit
+Katsura|Eclipse ⛩
+Edge Segment|0xFFFF
+Yoko ·|Fushiguro [猫]
+Sys|Nix 0xBAAD
+Erza|Uchiha ⚡
+Stack ::|Shell
+Reigen|Briefs
+Cache|Bash
+Nia|Ronin
+Static Pulse|0xFFFF
+☾ Gaara|Akihabara EX
+Void ·|Breaker
+Anos ||Valkyrie [忍]
+Micro Beacon|0xEF
+Muichiro ||Chan [紅]
+Grep Carbon|0xFFFF
+☾ Asta|Rengoku JP
+Cyber ||Spoofer
+Mami 黒|Briefs
+Wraith|Handler
+Kurisu 星|Reaper
+Cipher ::|Loopback
+Kaito|Tomioka ⚡
+Rogue|Initrd 0x07
+Shisui 光|Kitsune
+Quantum|Tunnel 0xD3
+Greed ||Dazai [桜]
+Ash ::|Rootfs
+Roy ·|Itadori [猫]
+Buffer.tty0|Systemd
+Madoka|Tokito
+Edge.v2|Abyss
+Shanks|Matsuno
+Sudo|Bytecode
+Chahae|Tomioka ⚡
+Krypt.dev|Backdoor
+Giyu //|Tokyo [鬼]
+Port Tunnel|0x64
+Kenpachi|Bokuto ☾
+Buffer Overflow|0x3F
+Erwin|Yami
+Over|Shellcode 0x9090
+Undertaker|Rengoku ☾
+Delta|Vector
+Zerotwo 侍|Sama
+Root //|Bytecode
+Rimuru //|Senpai [霧]
+Zero.v2|Circuit
+Gogol ·|Yami [黒]
+Daemon.ssh|Node
+Minato|Valkyrie ★
+Pipe|Localhost 0x404
+Uta ||Shibuya [風]
+Sigma.ssh|Trace
+Ainz //|Neko [魂]
+Sigma.eof|One
+Gon //|Yume [夢]
+Lock|Ghost
+Mello|Shiro
+Nano|Grid 0x42
+Mami|Nara
+Frost.dev|Debugger
+Ryuko ||Ame [影]
+Nyx.ring0|Chrome
+Obito|Trafalgar ⚡
+Cert|Hypervisor 0xD3
+☾ Levi|Ame JP
+Daemon|Terminal 0xE7
+⚡ Giyu|Hashibira XL
+Sys ||Glitch
+Ryo|Nocturne
+Firm|Console 0xD3
+Denji ||Sapporo [鬼]
+Thread.bin|Wire
+★ Stark|Kamado 02
+Hex Arch|0x8080
+Akutagawa 剣|Otaku
+Frost|Cluster 0xF0
+Saitama|Kyomu ⚡
+Nyx|Cipher 0x777
+Igris|Donquixote
+Kernel|Nix
+Tengen|Ackerman
+Static|One
+Quanxi ·|Lamperouge [狐]
+Lock|Glitch
+Jiraiya|Tamashii ✦
+Vortex ::|Gateway
+Takasugi|Eclipse ⚡
+Ghost|Debugger 0x2A
+Senku|Vinsmoke
+Static.v2|Onyx
+Lelouch|Matsuno ★
+Block Subnet|0xCD80
+Johan ||Oikawa [夜]
+Back ||Compiler
+Loid //|Kamado [黒]
+Root|Scanner
+✿ Grimmjow|Eclipse EX
+Loop ::|Gateway
+⛩ Kaito|Eclipse EX
+Netcat ·|Mainframe
+Akira 風|Kuro
+Proxy.ring0|Horizon
+Dabi 狐|Shinigami
+Drift //|Linux
+Kobeni 神|Tengu
+Key.bin|Bytecode
+Nero ||Shibuya [闇]
+Back|Crackme
+★ Yuki|Donquixote 24
+Hard|Circuit
+Tanya|Hyuga
+Panic.dev|Gentoo
+Fern|Okabe ☾
+Krypt|Sandbox 0xABCD
+Luffy|Hollow ⚡
+Buffer ||Null
+Satsuki 侍|Setsuna
+Daemonx.x64|Node
+★ Osamu|Phantom 99
+Stealth.pgp|Neovim
+Genos|Kage ⚡
+Node|Kernel
+Rebecca ·|Phantom [蒼]
+Mutex|Relay 0x3F
+Kurapika|Midnight
+Cipher.eof|Compiler
+✿ Eugeo|Satou 07
+Opcode Tmux|0x42
+⛩ Juuzou|Portgas EX
+Net ||Shellcode
+Tetsuo 影|Sensei
+Live.dev|Cobalt
+☾ Tatsumi|Sano JP
+Cobalt|Compiler
+Natsu|Forger ★
+Prism.v2|Runner
+Kyoko|NeoTokyo
+Sudo.pgp|Bash
+Aoi 風|Vinsmoke
+Glitch.pgp|Gentoo
+Merlin|Donquixote
+Buffer One|0xBAAD
+Akutagawa|Oikawa ☾
+Crimson|Obsidian 0xDEAD
+⚡ Mina|Hollow 02
+Edge.ring0|Sector
+Dabi //|NeoTokyo [氷]
+Dev.ssh|Ghost
+Shoto|Sensei
+Omega|Subnet 0xBAAD
+✦ Ohma|Dazai 777
+Phantom ::|Protocol
+✦ Homura|Akihabara 777
+Cobalt.tor|Ring0
+Giyu 風|Mugen
+Ghostly ·|Grid
+⛩ Motoko|NeoTokyo EX
+Binary|Abyss 0x55
+☾ Erza|Otaku XL
+Sub Firmware|0xCAFE
+Yoko|Zenin
+Tor ::|Glitch
+Sasuke|Hashibira
+Krypt ::|Daemon
+⚡ Starrk|Bankai 99
+Crimson|Subnet
+Erwin ||NeoTokyo [剣]
+Deep|Payload
+⛩ Grimmjow|Shiro 777
+Micro Chrome|0xFFFF
+Lucy|Kenma ⚡
+Grid.tor|Obsidian
+✿ Kogami|Hanagaki OVA
+Ghost Shadow|0x1F
+Shikamaru|NeoTokyo ✿
+Vex ::|Interrupt
+⛩ Ulquiorra|Elric 99
+Binary //|Protocol
+Igris 雪|Kokoro
+Core.ring0|Zero
+Askeladd|Uchiha ☾
+Specter|Crackme 0x00
+Thorfinn|Raiden ☾
+Shell.v2|Terminal
+Kamui|Tomioka
+Rogue|Auditor 0x2A
+Minato ·|Vinsmoke [紅]
+Alpha Vector|0x0D0A
+⚡ Undertaker|Hyuga 404
+Raw ||Zero
+Tsukasa|Ronin ☾
+Pipe|Root 0xE7
+Sesshomaru|Roronoa
+Entropy.pgp|Breaker
+Dazai ||Matsuno [桜]
+Mutex.dev|Wireguard
+Levi|Ame ☾
+Patch|Runner 0xD3
+Frieren //|Makise [星]
+Deep|Ghost
+☾ Noelle|Vinsmoke JP
+Beacon.ring0|Protocol
+Greed|Briefs ★
+Sys|Ghost
+Kenpachi|Uzumaki ⚡
+Vault ::|Ring0
+Mereoleona 鬼|Reaper
+Over.tty0|Sector
+Ranpo|Hyuga ✿
+Kernel|Firmware
+Edward ||Matsuno [神]
+Live|Firmware
+Minato|NeoTokyo
+Frost Subnet|0xB4
+Lucy|Nara ⚡
+Syntax Grid|0x55
+Maomao //|Yami [影]
+Neon.sys|Ghost
+⚡ Esdeath|Fushiguro 24
+Bin|Onyx
+Shinji //|Kocho [光]
+Tor.sec|Socket
+Natsu|Tokyo ☾
+Live Encoder|0x1F
+Sesshomaru ·|Mugen [焔]
+Lock.eof|TTY0
+Reno 凪|Tomioka
+Grid|Wraith
+Geto 猫|Shinazugawa
+Dev Root|0xFF
+Starrk ·|Shiro [星]
+Net Abyss|0xFEED
+Asuna 影|Yume
+Live|Shadow 0x3F
+Anya 光|Ame
+Ping|Scheduler
+Genos|Senju
+Dark //|Crackme
+Yoruichi 剣|Zoldyck
+Kernel Tmux|0x1337
+☾ Turbo|Forger JP
+Dead.bin|Proxy
+Maki 雨|Oikawa
+Block.pgp|Glitch
+Musashi|Hanagaki
+Port|Pulse 0x0A
+☾ Mine|Makise 99
+Nyx|Drift
+Ryuk|Kamado
+Cold ·|Subnet
+Miyuki|Chan ✿
+Syntax ::|Hasher
+Rei|Rengoku ☾
+Side ::|Localhost
+Grell //|Ame [闇]
+Tor Hasher|0x3F
+Escanor //|Satou [剣]
+Vector|Exploit
+Armin|Tomioka
+Hex|Glitch
+⚡ Kogami|Bokuto 24
+Mesh|Wireguard
+Kamui //|Kyomu [光]
+Dark|Node
+✿ Shinobu|Hashibira JP
+Omega|Compiler
+⛩ Rukia|Wired 02
+Firm ||Abyss
+Sasuke|Okkotsu
+Block Backdoor|0x42
+Tenma 雪|Moonlight
+Proxy Trace|0x7F
+Sungjin|Abyss ✦
+Hash DevNull|0xFF
+★ Zeref|Oikawa 99
+Onion ·|Pulse
+✿ Kakashi|Yuki JP
+Relay.tor|Register
+Dororo|Portgas ✿
+Nyx //|Machine
+Tengen|Wired
+Opcode Zero|0x1337
+Bishamon|Neko
+Edge.bin|Linux
+Gen 焔|Tokito
+Proxy ::|Firewall
+Ryo|Rengoku
+Dark.tty0|Rootfs
+Violet|Kokoro ☾
+Hard|Spoofer
+Toji|Kyomu
+Null.bin|Overflow
+Senku 狐|Tsuki
+Cipher ::|Scanner
+Kishibe|Sama ☾
+Hash|Trace
+✦ Madara|Raiden JP
+Void|Scheduler 0x00
+Hiei|Shibuya
+Crimson.dev|Subnet
+Dante|Twilight ☾
+Loop|Debugger
+Okabe|Mugen ☾
+Trust ·|Pulse
+✿ Aoi|NeoTokyo XL
+Echo ||Nix
+Lucy|Vinsmoke
+Nmap Scanner|0x0A
+Ayanokoji|Zero
+Cipher ||Matrix
+Juuzou 忍|Kage
+Tor.ssh|Nix
+Violet|Okabe
+Mirror|Node
+Dabi 侍|Kyomu
+Grep ::|TTY0
+Inosuke|Kyoto ☾
+Glitch|Proxy 0xCC
+Stark ·|Zenin [氷]
+Over|Matrix
+Fern|Kaze
+Side.v2|Console
+Kakashi 光|Kage
+Dark Rootfs|0x41
+Geto 紅|Reaper
+Vector Proxy|0x41
+☾ Alphonse|Kaze XL
+ZeroDay ::|Matrix
+Shinobu|Briefs ✿
+Phantom|Silicon
+Rukia|Kohai ✿
+Beacon|Fuzzer
+Mina ||Shibuya [侍]
+Echo.ssh|Interrupt
+Luffy 鬼|Midnight
+Frame Breaker|0xEF
+✿ Akame|Hoshi 02
+Socket Gateway|0xB4
+Reno //|Kusanagi [虚]
+Under|Parser 0xC0DE
+Okita|Kyomu ✿
+Mesh|Operator 0x777
+Kishibe 黒|Hashibira
+Cyber.ring0|Breaker
+Kakashi|Nakahara
+Port.tty0|Wraith
+Kaguya 星|Hoshi
+Static|Bootloader
+Ryuk|Otaku
+Loop|Vim 0x64
+Natsu|Iwakura ★
+Byte|Compiler 0xABCD
+Dororo|Kuro
+Loop.tor|Console
+✿ Dante|Oni 404
+Hash Sandbox|0xC0
+Kobeni|Shinazugawa
+Dead.ring0|Proxy
+Asta|Kuro
+Chrome Sector|0xFEED
+Gon|Lamperouge ☾
+Mirror Vector|0xEF
+★ Homura|Shinigami 24
+Micro //|Firewall
+Mako ||Hoshi [桜]
+Dev ::|Syscall
+Eugeo 神|Yuki
+Trap|Gentoo
+Tatsuya|Zero ✿
+Kernel Node|0xEF
+Garou 桜|Kurosaki
+Bin|Parser
+Reno //|Shibuya [猫]
+Deep ·|OpenBSD
+Kikoru 夢|Sano
+Panic ·|Zero
+✦ Kaneda|Hoshi XL
+Hook|Debugger
+Maki //|Kageyama [氷]
+Sub|Ghost 0xB4
+Sanji 狐|Makise
+ZeroDay|Register
+Illumi|Senju ★
+Onyx ·|Loopback
+Atsushi 影|Kun
+Grep //|Debugger
+✿ Rebecca|Baji 24
+Nano|Localhost 0xFF
+★ Ryuko|Eclipse JP
+Stack Crackme|0xBAAD
+★ Hiei|Oikawa 777
+Vector //|OpenBSD
+Akame|Zenin
+Buffer Console|0x9090
+Denji|Nara
+Ping|Bytecode
+✦ Chahae|Kenma 99
+Arc Overflow|0x07
+Chahae|Kyomu ✦
+Signal.bin|Firewall
+★ Emilia|Tokyo 02
+Net ||Wire
+Violet|Phantom
+Buffer|Subnet
+Okabe 霧|Ackerman
+Vex ·|Scheduler
+Ranpo|NeoTokyo
+Heap|Wireguard
+Kuro|Elric ✦
+Key ||Sector
+Winry|Ronin
+Daemonx Packet|0xD3
+Undertaker //|Shiro [雨]
+Quantum|Scheduler 0xEF
+Mine|Lawliet
+Dead.tor|Payload
+Ryo 虚|Kuro
+Silent|Mainframe
+Guts|Zoldyck ⛩
+Fault.tty0|Root
+Gabimaru|Tsuki
+Shell ||Auditor
+☾ Chrollo|Itadori 404
+Back ·|Packet
+Kenshin|Akihabara
+Beacon|Beacon 0xFF
+Homura 凪|Okabe
+Onyx //|Allocator
+⛩ Dororo|Trafalgar 02
+Key|Netfilter 0x80
+Sebastian|Hanagaki ✿
+Vault //|Overflow
+Haru|Senpai ⚡
+Stack.tty0|Sector
+Kenshin ||Oni [龍]
+Shard|Node 0x404
+Emilia ·|Oikawa [猫]
+Stealth.dev|Systemd
+Yukine ||Midnight [夢]
+Ghost|Relay
+☾ Dororo|Agatsuma 99
+Chroot Zsh|0x64
+Juuzou|Kurosaki ☾
+Trace ||Terminal
+★ Kaito|Reaper OVA
+Crimson|Relay 0xC0
+Sasuke|Zoldyck ★
+Beacon|Debugger 0xDEAD
+Okita ·|Phantom [剣]
+Ghostly Proxy|0xBEEF
+✦ Sesshomaru|Agatsuma 99
+Back.tor|Ghost
+Ryo|Donquixote
+Trust|Glitch
+Reno 魂|Akihabara
+Hex|Protocol
+Miyuki //|Dazai [龍]
+Beacon|Scheduler
+Ryuko ||Sensei [霧]
+Neon ||Debugger
+Chahae|Raiden ⛩
+Syscall ::|Proxy
+Loid|Zoldyck
+Cipher Ghost|0x90
+⚡ Ging|Iwakura 24
+Kernel|Vector
+Yoko|Rengoku
+Side Interrupt|0x777
+Motoko 魂|Kori
+Pulse Cracker|0xFFFF
+Mina|Nocturne ✦
+Relay.eof|Chrome
+Yuki //|Ame [魂]
+Phantom //|Systemd
+★ Kurapika|Kori 24
+Alpha Shell|0x90
+Jiraiya|Geass ✿
+Hex|DevNull 0x00
+Sanji|Agatsuma ⛩
+Edge|Gentoo 0xCC
+Natsu|Sapporo ✿
+Null ·|Nexus
+Rimuru|Elric
+ZeroDay Loopback|0xC0
+Celty|Yami
+Vector|Beacon
+Byakuya ||Sensei [零]
+Ping ::|Firmware
+☾ Muichiro|Okkotsu 404
+Daemon.bin|Relay
+Merlin|Bankai ⛩
+Phantom //|Plan9
+Tengen|Midnight
+Chrome|Protocol
+Juuzou|Eclipse
+Entropy|Nexus 0x1F
+★ Akira|Sano EX
+Port|Console
+☾ Askeladd|Chan 02
+Stealth|Crackme 0x41
+Ayanokoji|Baji ☾
+Pipe ·|Segment
+✦ Homura|Kage XL
+Obsidian|Subnet 0xA1
+Yoriichi|Matsuno
+Fork //|Socket
+Tetsuo 神|Ryuguji
+Mirror|Relay 0xCC
+Eris 虚|Kohai
+Grep Wireguard|0x7F
+⚡ Ciel|Hinata 07
+Side Wraith|0x777
+Kamui ||Shinazugawa [雷]
+Drift.tor|Mainframe
+Albedo 侍|Forger
+Thread|Arch 0xC0DE
+Kurama 魂|Elric
+Glitch|Socket 0x0F
+Zeref|Ryuguji ⛩
+Edge|Rootfs 0x55
+Takasugi|Ackerman
+Node|OpenBSD 0x404
+Yuki|Mugen
+Byte|Node 0x1F
+✿ Anos|Hanagaki 99
+Prism|Firewall
+Lucy 光|Kurosaki
+Omega|Void
+Mikasa|Agatsuma
+Token ·|Daemon
+Kikoru 雷|Yume
+Null ||Drift
+Kanao 虚|Yami
+Syscall.tor|Cracker
+★ Loid|Neko 99
+Under.tor|Circuit
+Sayaka //|Midnight [月]
+Netcat TTY0|0x13
+Senku|Trafalgar
+Packet Exploit|0xCD80
+Simon ||Uzumaki [鬼]
+Socket|Netfilter 0x3F
+Johan 桜|Portgas
+Fork|Backdoor 0xC0
+Lelouch //|Kaze [黒]
+Live.sys|Obsidian
+☾ Ranpo|Uzumaki 07
+Port|Handler
+⛩ Kaneki|Kohai 777
+Onion|Fuzzer
+Eto ||Hollow [忍]
+Packet ||Neovim
+⚡ Gaara|Otaku 777
+Entropy.x64|Arch
+Hijikata|Shinjuku
+Block|Systemd 0xCD80
+☾ Kiyotaka|Eclipse 02
+Binary|Sector 0x07
+Asta|Itadori
+Trust Carbon|0x80
+Nero //|Donquixote [氷]
+Salt|Ghost
+★ Kuwabara|Tomioka 404
+Null|Socket
+Garou|Tokito
+Sys|Proxy
+Yusuke //|Domain [剣]
+Syntax ·|Node
+Senku|Yuki ⚡
+Frame.bin|Node
+Reno|Tamashii ⚡
+Trace ::|Runner
+Jinshi 氷|San
+Fork|Encoder 0x1F
+Near //|Kuroo [夢]
+Nano|Scheduler 0xBAAD
+Jellal 忍|Elric
+Dev|Gateway 0x41
+Haru ·|Shinobi [零]
+Phantom|Vortex
+Sanji ·|Hanagaki [虚]
+Shadow //|Operator
+Shanks ||Domain [風]
+Vector Proxy|0x7F
+Orochimaru 凪|Reaper
+Frost Disasm|0xBAAD
+Meliodas //|Kuroo [影]
+Vector|Bytecode
+Miyuki ·|Sama [侍]
+Over ::|Tmux
+Winry ||Tokito [猫]
+Vex ||Protocol
+⛩ Sungjin|Elric EX
+Drift Handler|0x2A
+Erza //|Hanagaki [黒]
+Cipher.sys|Vector
+Lain //|Shinigami [光]
+Jump.sec|Runner
+Tenma|Kocho
+Cache|Ghost 0x0D0A
+Natsu ||Tamashii [神]
+Route|Tmux
+Merlin|Uchiha ⛩
+Shadow //|Nexus
+✿ Chrollo|Gojo 02
+Shadow ::|Carbon
+Giyu|Baji ✿
+Over|Sniffer
+Bishamon ·|Senju [光]
+Thread|Spoofer 0x90
+✿ Sesshomaru|Wired 777
+Zero|Payload
+Kenshin ||Yagami [雷]
+Dev ::|Shadow
+Senku //|Shibuya [光]
+Daemon|Pulse 0x00
+Shinji 氷|Satou
+Under Firewall|0x80
+Kurapika|Kamado ⛩
+Ash|Drift 0xEF
+☾ Gabimaru|Senpai 99
+Hash|Matrix 0xC0
+Power 星|Hashibira
+Specter|Breaker
+Chahae 凪|Hanagaki
+Frost|Fuzzer
+★ Gintoki|Wired 24
+Micro.ring0|Gentoo
+Kagura|Kocho ★
+Kernel.ring0|Linux
+Kisuke 雨|Starfall
+Prism|Auditor 0x07
+Osamu ·|Itadori [龍]
+Shell Tmux|0xFF
+Grell|Portgas
+Hex|Gentoo 0x0D0A
+Shikamaru|Kurosaki ⛩
+Trust|Systemd 0xF0
+Rei|Fushiguro ✿
+Frost.ring0|Bytecode
+Miyuki ·|Kuroo [雷]
+Hash|Specter
+Gon|Briefs ★
+Prism Operator|0x3F
+Inosuke //|Sama [夢]
+Binary|Bootloader 0xBAAD
+Okita|Sapporo
+Sub //|Glitch
+Simon ||Ryuguji [鬼]
+Key Obsidian|0x13
+Atsushi ·|Sano [氷]
+Fork ||Wireguard
+Ohma 雨|Nocturne
+Hex|One 0x55
+Kaneda|Makise ✦
+Gate|Scheduler 0x55
+Zenitsu|Bokuto
+Kernel Root|0xBEEF
+✦ Mikasa|Ryuguji 02
+Prism.ring0|Scanner
+⛩ Uta|Yagami 404
+Hook ||Drift
+★ Motoko|Hollow 404
+Socket Shellcode|0xD3
+Himmel 影|Starfall
+Salt|Console
+Hyakkimaru|Satou
+Key.x64|Specter
+Vash 蒼|Domain
+Probe.sec|Silicon
+Askeladd 紅|Tokyo
+Netcat|Horizon 0x80
+Shiro|Uzumaki
+Syscall.bin|Horizon
+✦ Ayanokoji|Fushiguro 24
+Shell|Pulse
+Makishima|Dazai ★
+Probe|Fuzzer 0x42
+Mine 紅|Moonlight
+Over ::|Node
+Starrk|NeoTokyo ☾
+Shard TTY0|0x00
+Ryo|Kitsune
+Ghost ::|Beacon
+✦ Rika|Starfall 24
+Side|Vortex
+Subaru 桜|Sora
+Live ::|Neovim
+★ Ging|Portgas 99
+Relay|Debugger
+Makishima ·|Okkotsu [龍]
+Prism ·|Netrunner
+Edward|Uchiha ✦
+Shell|Machine
+Reno 龍|Yume
+Dark Gateway|0xCAFE
+Dazai|Lawliet ★
+Panic|Disasm
+Kurama 氷|Valkyrie
+Zero|Chrome
+Ryuko|Wired
+Syntax|Allocator 0x42
+Zeref|Yeager
+Entropy ||DevNull
+⚡ Araragi|Okkotsu 99
+Payload|Tmux
+Kyoko|Shibuya
+Fork|Glitch
+Loid|Hanagaki
+Awk ||Loopback
+Gojo|Kaze ⚡
+Boot|Horizon
+Okarun|Sensei
+Daemon|Wraith
+Miyuki ||Kuroo [影]
+Quantum.sys|Packet
+Makishima 龍|Fushiguro
+Core.v2|Carbon
+Sora 桜|Roronoa
+Side ||TTY0
+✦ Illumi|Hanagaki 02
+Lock.bin|Chrome
+Mello|Lamperouge ★
+Specter //|Keygen
+Touka|Sora ⛩
+Bin Pulse|0x64
+Ryuk|Kocho ★
+Chroot|Handler 0xD3
+Gaara|Starfall
+Cobalt|Ring0 0xBAAD
+Saito|Abyss
+Node|Nix
+Tanya|Umi ⚡
+Vault ·|Console
+Johan|Satou
+Glitch|Debugger 0x13
+Natsu|Kitsune
+Trace.bin|Wire
+✿ Frieren|Otaku JP
+Nmap ||Horizon
+Kaneki|Akaashi ✿
+Sudo|Segment 0x80
+Inuyasha ||Midnight [月]
+Netcat ||Horizon
+Sebastian|Elric
+Ash.dev|DevNull
+Quanxi ||Okabe [剣]
+Alpha|Specter 0x55
+Motoko 闇|Kohai
+Crypt Root|0x90
+✦ Mina|Kocho 777
+Bin Wire|0x64
+Dante 雷|Kohai
+Crypt Bash|0x07
+Stark 凪|Sora
+Syscall.tty0|Register
+Shigeo|Shinjuku
+Port Console|0x404
+✿ Shiro|Abyss 07
+Drift ::|Initrd
+Saito|Tsuki
+Void|Neovim 0x0A
+Yoriichi|Kenma ⛩
+Firm|Terminal
+✿ Ranpo|NeoTokyo 24
+Lock Protocol|0x9090
+✿ Frieren|Tokito 07
+Beacon ||Terminal
+Tanjiro //|Roronoa [侍]
+Shell //|Packet
+⚡ Rukia|Solstice XL
+Thread Relay|0x01
+Sayaka|Ame
+Void|Daemon 0x90
+Saitama //|Mugen [零]
+Onyx.v2|Disasm
+Ranpo|Elric
+Beacon.tor|OpenBSD
+⛩ Hitsugaya|Shinazugawa 404
+Rogue|Spoofer
+Gabimaru ||Kokoro [影]
+Binary|Firmware
+Zerotwo|Itadori ⚡
+Lock|Cobalt
+Turbo|Mugen ✿
+Vault //|Keygen
+Choso|Sama
+Net|Root
+Killua|Osaka
+Void Firewall|0xFF
+☾ Ciel|Lamperouge OVA
+Lib|Protocol 0x01
+⛩ Bishamon|Senpai XL
+Nano|Subnet 0xE7
+Edward ||Kocho [夢]
+Token|Wireguard 0xC0DE
+✿ Alucard|Kyoto 24
+Opcode Chrome|0xDEAD
+★ Alice|Kokoro 07
+Bin Mainframe|0xF0
+✦ Ciel|Donquixote 02
+Dev Pointer|0x55
+Akutagawa|Geass ✿
+Net|Horizon 0x9090
+Maki 神|Spiegel
+Alpha|Hasher 0x0F
+✦ Johan|Hollow XL
+Dev|Vortex 0xFEED
+Ryuko 魂|Yeager
+Ghostly|Mainframe 0xC0DE
+Vergil|Fushiguro
+Awk Runner|0x1F
+✿ Grimmjow|Gojo 404
+Drift.tty0|Shadow
+✿ Luffy|Tengu 07
+Socket|Fuzzer 0xFF
+Okita|Baji
+Silent|POSIX 0xE7
+Rika|Ronin
+Hard|Bash
+Ryuko //|Ackerman [黒]
+Pulse.ring0|Syscall
+Reno|Yagami ⚡
+Route Breaker|0x3F
+Hiei|Portgas
+Silent.tty0|Crackme
+Ging|Kyomu ☾
+Under|Localhost 0x01
+Rebecca|Starfall ☾
+Alpha|Rootfs 0xFF
+Itachi ·|Phantom [龍]
+Rogue|TTY0
+Noelle //|Vinsmoke [剣]
+Trap|Sector
+Illumi //|Ackerman [雪]
+Rogue Node|0xCC
+Mello|Sama ⛩
+Core|Wireguard
+Saitama //|Okkotsu [鬼]
+Drift //|Drift
+Katsura|Bankai
+Awk.bin|Tunnel
+Grimmjow|Forger
+Netcat|Ghost
+Garou|Bankai
+Sys|Gateway
+Zerotwo|Kohai ★
+Patch ::|Pointer
+Kyoko ·|Senpai [雨]
+Daemon|Fuzzer
+Winry|Shinjuku
+Vault Zero|0xA1
+Osamu|Yuki ✦
+Crimson|Drift
+Grimmjow|Vinsmoke
+Frost.eof|POSIX
+Sora 魂|Shinjuku
+Omega.dev|Wire
+Yuji 龍|Setsuna
+Cold|Hypervisor 0x55
+✿ Quanxi|Lamperouge 777
+Edge|One
+Stark 月|Baji
+Shell Socket|0x42
+Okabe|Valkyrie ✿
+Stealth Payload|0xD3
+Kamui|Tsuki ✦
+Krypt Linux|0xBEEF
+Aizen 雨|Kenma
+Port|Crackme
+★ Hitsugaya|Okabe 07
+Over Zsh|0x777
+Sanji 龍|Bokuto
+Dead.eof|Segment
+✿ Grimmjow|Tengu XL
+Neon Parser|0xFEED
+Mako|Tokyo
+Net.ring0|Auditor
+Thorfinn 龍|Satou
+Raw Beacon|0x41
+Winry|Oikawa
+Kernel Watcher|0xA1
+Vergil 夢|Kori
+Nyx|POSIX 0x7F
+Erwin|Okkotsu ⚡
+Omega Terminal|0xCD80
+Hitsugaya ||Bankai [桜]
+Void|Grid 0x42
+⛩ Erza|Shiro JP
+Loop|Vector 0x1337
+★ Makima|Wired 07
+Specter ::|Payload
+Meruem ·|Kyomu [霧]
+Zero ·|Sector
+Senku|Gojo ⚡
+Static ·|Arch
+Genos|Mugen ★
+Grep.bin|Tunnel
+Kenshin|Shiro ⚡
+Payload ·|Initrd
+Yhwach 風|Okabe
+Cipher.bin|Sector
+Hoshina|Eclipse ✿
+Jump|Syscall 0x1337
+Miyuki|Tengu ⛩
+Side Arch|0x404
+Kagura|Agatsuma
+Specter|Specter
+Nagato|Shinazugawa
+Quantum Pulse|0x13
+Kirito|Geass
+Obsidian Bootloader|0x2A
+Kafka 霧|Umi
+Crypt ::|Gentoo
+⚡ Gray|Ryuguji 404
+Netcat Allocator|0x41
+Neferpitou|Kamado
+Thread.sec|DevNull
+☾ Kiyotaka|Lawliet 99
+Deep|Root
+David|Nocturne
+Thread|Bootloader
+Alphonse|Kun
+Grid Terminal|0x64
+Saito|Hollow ☾
+ZeroDay|Bash 0xABCD
+Sanji|Yeager ☾
+Nonce|Tunnel
+⚡ Asta|Hatake OVA
+Grid|Socket
+Rei 雪|Uzumaki
+Grep Plan9|0x0A
+Shinobu|Kurosaki ✿
+Back|OpenBSD 0x64
+Netero|Bokuto ✿
+Frame Console|0xABCD
+Kaneda 剣|Shinigami
+Alpha ||Daemon
+Himmel 龍|Shibuya
+Live ·|Tmux
+David 闇|Abyss
+Vault.sys|Runner
+Luffy 魂|Agatsuma
+Hash|Runner
+Tetsuo //|Tsuki [夢]
+Kernel|Void 0xDEAD
+Kenshin 龍|Neko
+Shell|Sandbox 0x3F
+Subaru //|Abyss [霧]
+Trace|Fuzzer
+Mako|Matsuno ☾
+Key //|Arch
+Rengoku ·|Shiro [蒼]
+Frame.dev|POSIX
+✦ Shiro|Ronin EX
+Opcode.ring0|Daemon
+Jinshi 黒|Sama
+Opcode|Probe
+Grimmjow ·|Zoldyck [雨]
+Arc|TTY0
+Yuta ·|Tokito [雷]
+Krypt DevNull|0x0D0A
+✿ Tenma|Agatsuma 99
+Chrome|Ring0 0xB4
+Momo //|Ryuguji [猫]
+Krypt ::|Ring0
+Ren|NeoTokyo
+Sys ·|Auditor
+Yhwach|Sapporo
+Zero|Nix
+⛩ Ryuk|Geass 07
+Firm|Syscall 0xC0DE
+Natsu ||Satou [桜]
+Syscall Nix|0x2A
+Minato 猫|Osaka
+Cold ||Cluster
+Kojiro|Sapporo
+Krypt //|Chrome
+Rukia //|Agatsuma [影]
+Vector ::|Cobalt
+Shinobu|Lawliet
+Ping ·|Disasm
+Loid|Zenin
+Socket|Beacon
+Guts ·|Bankai [闇]
+Mirror|Segment 0xEF
+✦ Kamui|Uchiha 24
+Crypt.ssh|Wraith
+Haru ·|Oni [星]
+Lock.eof|Linux
+Akame 雨|Hyuga
+Side|Gentoo 0x1F
+Jiraiya ||Mugen [狐]
+Back.ring0|Vector
+☾ Araragi|Kamado 24
+Loop.sec|Abyss
+Sesshomaru|Yami ✦
+Onion.tty0|Circuit
+Okita|Kyoto
+Jump ·|Relay
+Ban|Kuro ⛩
+Hex Trace|0x41
+Rimuru|Rengoku ★
+Trust.ssh|Abyss
+Askeladd ·|Iwakura [焔]
+Vector.ssh|Obsidian
+Meruem 月|Otaku
+Micro Netfilter|0xB4
+✦ Akame|Tomioka 99
+Panic ::|Wireguard
+Reno|Wired
+Alpha.pgp|Bootloader
+★ Byakuya|Yagami 07
+Sys //|Segment
+⚡ Zerotwo|San 777
+Fork.ssh|Nexus
+Bishamon|Chan ★
+Entropy|Horizon
+Ayanokoji 雨|Dazai
+Chrome|Gateway 0x0A
+Aki 蒼|Tokyo
+Signal|Neovim
+Dazai 凪|Kitsune
+Ash ·|Relay
+★ Roy|Hoshi 24
+Hook //|Cipher
+Aki ·|Rengoku [月]
+Octal Cluster|0x0D0A
+✿ Yami|Kaze 777
+Cipher.sec|Sector
+Shunsui|Ryuguji ⛩
+Entropy.sys|Keygen
+Genos 零|Elric
+Loop Vortex|0x55
+Stark|Nocturne
+Awk Compiler|0x1337
+Violet ·|Kurosaki [零]
+Trust ·|Segment
+✿ Ryuk|Tokito XL
+Boot|Hypervisor 0xC0
+⛩ Maki|Yume XL
+Cyber|Carbon
+Quanxi ·|Lamperouge [魂]
+Over ·|Neovim
+Rukia|Kageyama ✿
+Relay|Relay 0x13
+Yoru|Uchiha ⚡
+Live Syscall|0xA1
+Kiyotaka|Osaka ★
+Sigma|Hypervisor
+Sesshomaru|Umi ☾
+Silent Arch|0xF0
+Kokushibo ||Trafalgar [凪]
+Proxy.v2|Gentoo
+Sukuna 氷|Wired
+Mesh Drift|0x0D0A
+Kaneki|Hoshi
+Back|Terminal
+Jellal|Solstice ✦
+Frame.ssh|Arch
+Orochimaru|Baji ✿
+Byte Ghost|0x777
+Yusuke|Domain ✿
+Nonce|Systemd
+Kagura|Phantom ★
+Pulse Nexus|0x404
+⚡ Shikamaru|Zenin 07
+Panic Machine|0x0D0A
+★ Spike|Hinata EX
+Thread|Handler 0x0A
+Baki|Tsuki
+Proxy|Firewall
+Kiyotaka|Nocturne ★
+Lib.tor|Root
+Yoko ·|Forger [紅]
+Pulse|Parser 0xB4
+Johan 風|Umi
+Nonce Cipher|0xCC
+Armin|Shinjuku ✦
+Alpha Node|0xB4
+Edward 焔|Raiden
+Relay ||Probe
+Garou ||Kitsune [雷]
+Sys.x64|Gentoo
+Yuki|Kitsune ★
+Wraith.tor|Abyss
+★ Sungjin|Sano 24
+Probe|Subnet 0xC0DE
+⚡ Itachi|Tomioka XL
+Syscall Bootloader|0xCD80
+Miyuki|Tsuki ✿
+Drift //|Handler
+Jinshi //|Neko [闇]
+Nmap //|Encoder
+Motoko|Rengoku
+Vex ::|Plan9
+Dororo|Tsuki ✦
+Micro ::|Beacon
+Jellal 雷|Ame
+Onion|Grid
+⚡ Yuta|Bokuto OVA
+Ash ||Ring0
+Kurama|Tsuki
+Crimson|Gateway
+Kaneki ||Reaper [魂]
+Ghost ::|Loopback
+Scar|Kamado
+Omega Protocol|0xDEAD
+Sanji 風|Yagami
+Cobalt|Bytecode 0x01
+Natsu ||Gojo [黒]
+Tor|Beacon 0xABCD
+Roy ·|Gojo [夜]
+Vex|Parser
+★ Neferpitou|Satou 404
+Frame.pgp|Bytecode
+Takasugi 夢|Domain
+Node|Protocol 0xBEEF
+⚡ Chahae|Zenin 07
+Vex|Keygen 0xDEAD
+Garou|Fushiguro
+Hard|Circuit 0x404
+Ayanokoji 凪|Trafalgar
+Deep.bin|Root
+Atsushi|Senju
+Panic ·|Nexus
+Yuji|Kitsune
+Ping Drift|0x8080
+Vash|Hyuga ☾
+Sys|Initrd
+Natsu 風|Yume
+Crypt ||Seeker
+Vash|Ame
+Onion Kernel|0x41
+Hyakkimaru|Chan ☾
+Nyx Zero|0x7F
+Zenitsu|Gojo
+Nonce.sys|Netrunner
+Scar|Tamashii
+Phantom //|Vortex
+Trafalgar ||Mugen [剣]
+Lib.x64|Void
+Satsuki 光|Dazai
+Net.bin|Sector
+Feitan|NeoTokyo ✦
+Pipe|Rootfs 0xFEED
+Undertaker|Sano
+Cold ||Bytecode
+Reigen|Matsuno
+Wraith|Pointer
+Tenma|Solstice ⚡
+Lib Node|0x0D0A
+Takasugi|Raiden
+Crypt Ring0|0x64
+Yoru 桜|Twilight
+Buffer.eof|Keygen
+Inuyasha|Akihabara ✿
+Mutex Sniffer|0x1337
+Akutagawa 霧|Matsuno
+Specter Packet|0x42
+⛩ Zerotwo|Tengu 02
+Octal.x64|Parser
+Kite|Sora ☾
+Opcode.tty0|Circuit
+Himmel|NeoTokyo ✿
+Shard|Localhost 0xFFFF
+Okita|Yume ✦
+Grep|Encoder 0x90
+Asta|Tokito
+Bin Nix|0xBEEF
+Akame|Spiegel ☾
+Arc|Initrd 0x7F
+Shinji|Kun ☾
+Lib|Shell 0xFEED
+Tsunade|Roronoa
+Pulse Protocol|0xA1
+✿ Hyakkimaru|Tsuki 24
+Omega.sys|Socket
+⛩ Kikoru|Neko 07
+Vex.dev|Sandbox
+Lain ||Tokyo [虚]
+Nonce|Cracker 0x90
+Yhwach|Okkotsu ☾
+Sub.eof|Zsh
+Yhwach|Mugen ☾
+Patch.ssh|Null
+Mine|Trafalgar
+Prism //|Cluster
+Zoro|Tsuki ⚡
+Tor ||Grid
+Shunsui|Forger ✦
+Bin Ring0|0x13
+Momo|Iwakura
+Key Machine|0xBAAD
+Chahae ·|Zero [虚]
+Nano ::|Cobalt
+Natsu 神|Domain
+Trust|Firewall
+Shisui|Elric ⚡
+Sys.tor|Allocator
+Ryuk|Eclipse
+Chrome ::|Phantom
+Yujiro ·|Briefs [侍]
+Cold|Specter
+Denji //|Reaper [月]
+Hash.dev|Bash
+☾ Mikasa|Chan 404
+Ghost|Circuit 0x404
+Fern|Uzumaki ✦
+Opcode|Handler 0xCC
+Vash|San ✦
+Pulse.v2|One
+Tetsuo //|Nara [蒼]
+Payload Exploit|0xB4
+David 猫|Kun
+Stealth.x64|Payload
+Okarun|Nakahara
+Mesh|Relay
+Violet|Yuki ★
+Glitch|Segment 0xD3
+✿ Trafalgar|Akihabara 24
+Back ||Bash
+✿ Gabimaru|Midnight 07
+Rogue ·|Spoofer
+⛩ Asuna|Dazai 02
+Micro ||DevNull
+Gen|Sano ✿
+Ghostly.pgp|Fuzzer
+✦ Aoi|Okabe XL
+Sigma Register|0x42
+Alphonse|Yume ⚡
+ZeroDay|Vector
+Kuwabara|Abyss ✦
+Neon|Bootloader 0xCAFE
+Yoru 焔|Sensei
+Entropy.sys|Relay
+Natsu 夢|Hanagaki
+Loop Neovim|0x00
+☾ Inosuke|Kamado 24
+Wraith.bin|Linux
+Igris|Forger ⚡
+Stack Nix|0xBAAD
+Shizuo 虚|Senju
+Salt ||DevNull
+✦ Levi|Kurosaki 07
+Frame.dev|Linker
+Gaara ·|Kamado [鬼]
+Sys|Seeker
+Saito ||Solstice [鬼]
+Key|Interrupt
+⚡ Hijikata|Kusanagi 777
+Pipe ::|Socket
+Kokushibo|Kori
+Quantum.ring0|Watcher
+✦ Tengen|Akaashi 24
+Syscall.bin|Shell
+Ulquiorra 虚|Wired
+Chroot Abyss|0xDEAD
+Yuji //|Zero [狐]
+Onyx|Hypervisor 0x2A
+Levi|Hinata ⚡
+Micro|Beacon
+Denji|Hatake
+Relay|Horizon
+Kurisu 零|Tomioka
+Lib.sec|POSIX
+Megumi|Hoshi ⛩
+Cobalt|Segment 0xDEAD
+Ichigo 風|Phantom
+Hex.ring0|Ring0
+★ Inuyasha|Tamashii 99
+Syntax.sec|Backdoor
+✿ Gintoki|Oikawa 777
+Nmap ||Protocol
+Erza 虚|Midnight
+Sub|Mainframe
+☾ Quanxi|Nakahara 99
+Cert.v2|Null
+Uta 狐|Kun
+Onyx Matrix|0x0F
+⛩ Akame|Vinsmoke XL
+Edge.tty0|Pulse
+Starrk|Valkyrie
+Thread.ssh|Backdoor
+Rukia|Oikawa ⚡
+Proxy Vortex|0x01
+Makishima //|Satou [猫]
+Crypt Scheduler|0x1F
+Akane|Sensei ✿
+Arc ::|Console
+Satsuki 紅|Chan
+Entropy.sys|Tunnel
+Hange ||Akaashi [焔]
+Hex|Abyss 0x8080
+Kurapika 闇|Tsuki
+Heap|Overflow
+✿ Juuzou|Reaper JP
+Rogue Kernel|0xABCD
+Makima|Hollow ✿
+Port|Wraith 0xBEEF
+Aoi 月|Abyss
+Nyx ::|Breaker
+✦ Ging|Sapporo 02
+Frame.dev|Plan9
+⛩ Stark|Zoldyck JP
+Ghost|OpenBSD 0xEF
+Eren|Hanagaki ⚡
+Stealth ||Null
+Makima ||Kageyama [零]
+Firm Protocol|0xBEEF
+Miyuki 闇|Eclipse
+Nonce.tty0|Cobalt
+Asta 虚|Zoldyck
+Glitch|Machine 0x9090
+Sesshomaru ||Twilight [風]
+Side Crackme|0xFEED
+Nia|Baji ✦
+Hex Tunnel|0x90
+Tanya 魂|Hanagaki
+Mirror Void|0xC0
+☾ Todoroki|Agatsuma 777
+Binary.pgp|DevNull
+Near //|Sama [夢]
+Delta|Operator 0x13
+Stark|Nocturne ⛩
+Binary ::|Operator
+Shinji //|Tokito [蒼]
+Rogue|Proxy 0x2A
+Nanami //|Geass [凪]
+Port Encoder|0x9090
+Uta|Baji
+Root|Null 0xCC
+Rei|Shibuya
+Lock ||Tmux
+Alphonse //|Kokoro [光]
+Syntax ·|POSIX
+Undertaker|Yagami ✦
+Obsidian|Glitch
+Subaru //|Okkotsu [龍]
+Mirror ·|Tmux
+✿ Inosuke|Senju XL
+Shadow.pgp|Gateway
+Gen //|Kohai [風]
+Omega|Interrupt 0xBAAD
+Juuzou ·|Zenin [紅]
+Vex ||Null
+Alucard 光|Yeager
+Ghostly|Sector 0x7F
+Kurapika ||Abyss [夢]
+Lock Wraith|0xD3
+Kojiro|Twilight
+Sudo|Breaker
+✿ Kiyotaka|Hatake XL
+Hex Compiler|0x00
+Maomao 焔|Nara
+Over.dev|Bytecode
+Tatsumi|Ronin ☾
+Cobalt|Relay 0x3F
+⛩ Rika|Portgas 07
+Bin|Encoder
+Kagome ||Kenma [紅]
+Nano ·|Specter
+Johan ||Nakahara [紅]
+Crimson|Sandbox 0x80
+☾ Killua|Neko JP
+Dev|Vim
+⛩ Meruem|Kusanagi EX
+Heap ::|Syscall
+Rei 雨|Kuro
+Under.eof|Machine
+Okabe 虚|Okkotsu
+Mesh|Relay 0x7F
+Kuro 雨|Okkotsu
+Silent Arch|0xA1
+Saitama|Wired
+Net ||Debugger
+⚡ Ayanokoji|Ame OVA
+Delta|Carbon 0x80
+Mine ·|Starfall [焔]
+Syntax.tty0|Phantom
+Nanami 闇|Shibuya
+Trap|Void
+✿ Yuta|Vinsmoke 404
+Stack Disasm|0x07
+Uta ·|Dazai [魂]
+Kernel|Wraith 0xABCD
+Toji 忍|Moonlight
+Glitch|Silicon
+Winry //|Tengu [龍]
+Dark|Vim 0xEF
+Mash|Zero
+Live.ssh|Backdoor
+Ohma|Hashibira ⛩
+Syntax|Arch
+Reno|Okabe ⚡
+Stack.ring0|Operator
+Sungjin 霧|Midnight
+Key Abyss|0x90
+Alice 狐|Hoshi
+Netcat|Nix 0x9090
+Yukine 鬼|Briefs
+Hook|Nexus 0x3F
+⛩ Yukine|Umi JP
+Proxy|Abyss 0xFFFF
+Megumi|Kage ✦
+Rogue|Circuit 0x8080
+Maomao ·|Ackerman [風]
+Hex.ssh|Drift
+Yuki|Sano
+Hex Shell|0xCAFE
+Natsu 龍|Solstice
+Trace.dev|Nexus
+Dororo|Kyomu ✿
+Ghostly Vortex|0xB4
+Yukine|Uzumaki ✦
+Ping|Daemon
+Shisui|Ronin
+Sigma.ssh|Crackme
+Kiyotaka|Solstice ⚡
+Bin.eof|POSIX
+Tanjiro|Hanagaki
+Net Vector|0xFEED
+Gabimaru|Senpai
+Cyber|Subnet 0x9090
+Asuka|Ame ☾
+Node|Kernel 0x80
+Uta ||Rengoku [蒼]
+Sudo.ssh|Overflow
+Luffy 鬼|Uzumaki
+Firm ::|One
+Momo|Akihabara
+Lib Matrix|0x1F
+Rika|Kitsune ⚡
+Under|Nix
+★ Zenitsu|Makise XL
+Onyx.bin|Wireguard
+Saitama|Oni
+Glitch OpenBSD|0x80
+Erwin|Senpai
+Sub.pgp|Initrd
+Armin ·|Yagami [龍]
+Chrome.tty0|Syscall
+Motoko|Shinobi
+Raw ||Spoofer
+Illumi 氷|Bokuto
+Under Gateway|0x404
+Mello 雪|Ryuguji
+Socket|Cluster
+Meruem ·|Zoldyck [桜]
+Hash Arch|0xE7
+Luffy|Sora ✿
+Gate Payload|0xABCD
+Ban|Lawliet ⚡
+Netcat.v2|Matrix
+Kyoko ||Kitsune [魂]
+Side.dev|Shell
+Armin|Bankai ☾
+Static|Relay 0x01
+Kirito|Kohai
+Phantom|Shellcode 0x777
+☾ Kogami|Solstice 777
+Root|Handler
+Vergil|Hoshi
+Dev ·|Bash
+Kite 夜|Shibuya
+Pulse ::|Neovim
+Rengoku ||Yuki [猫]
+Ash|Interrupt
+Shizuo ·|Itadori [闇]
+Shell.ring0|One
+Natsu ·|Hinata [狐]
+Lock|Obsidian 0xD3
+⛩ Nia|Forger 07
+Beacon.sec|One
+Yoruichi|Spiegel ★
+Trust Loopback|0x42
+Levi //|Valkyrie [霧]
+Stack Tunnel|0xF0
+Nezuko 虚|Forger
+Dead ·|Keygen
+Eto 焔|Wired
+Vex ::|Chrome
+Orochimaru 風|Sano
+Tor ||Watcher
+Zenitsu 忍|Senpai
+Crypt|Systemd 0xCD80
+Eugeo|Uchiha
+Shell.sec|Relay
+Ban //|Hyuga [侍]
+Lib Fuzzer|0x777
+Gen 氷|Phantom
+Signal Vector|0x64
+Yor 狐|Donquixote
+Jump Wireguard|0xABCD
+Eren|Roronoa ⛩
+Key ||Matrix
+Byakuya|Trafalgar ★
+Grep.ssh|Sector
+Loid|Portgas ☾
+Cobalt Gentoo|0xABCD
+Yhwach|Kaze
+Grep Relay|0x00
+Shikamaru|Zero
+Silent|Crackme 0x13
+Tengen|Kocho
+Lock Nexus|0x0D0A
+Guts 氷|Wired
+Binary|Shellcode
+Meliodas|Eclipse
+Wraith ::|Specter
+Sora ||Ame [焔]
+Relay|Vortex
+Makima|Twilight ⛩
+Deep.v2|Scheduler
+Ren 魂|Bankai
+Mesh|Cluster 0x64
+Todoroki 影|Bankai
+Bin Hasher|0x9090
+Johan ·|Wired [蒼]
+Phantom //|OpenBSD
+Edward 影|Agatsuma
+Echo|Pulse 0x8080
+Akane|Yami
+Syscall ·|Cobalt
+Mami 氷|Otaku
+Patch Terminal|0xDEAD
+Kamina ·|Bokuto [月]
+Mirror Nexus|0xCAFE
+Winry|Solstice ✿
+Specter.sys|Arch
+Shiro 桜|Kitsune
+Opcode|Glitch
+Emilia ||Sensei [零]
+Alpha|Void 0xBAAD
+★ Frieren|Tomioka 07
+Onyx|DevNull
+Meliodas 氷|Kageyama
+Daemonx|Subnet
+Homura 蒼|Zero
+Buffer|Beacon 0xFF
+⛩ Ban|Kun 02
+Sudo|Panic
+✦ Nanami|Portgas JP
+Syscall|Wraith
+Rebecca ·|Kun [霧]
+Wraith|Shell
+★ Jiraiya|Bokuto OVA
+Grep.v2|Sandbox
+★ Sasuke|Kamado OVA
+Block ::|Bytecode
+Eto 龍|Tamashii
+Ping|Bootloader 0xABCD
+Anos //|Fushiguro [霧]
+Packet.pgp|Vortex
+Frieren|Shiro
+Kernel ·|Parser
+Tsukasa|Yami ✦
+Obsidian.bin|Spoofer
+Mereoleona ||Eclipse [凪]
+Micro.v2|Allocator
+Ciel //|Uzumaki [闇]
+Trust Operator|0xABCD
+☾ Itachi|Makise JP
+Wraith Compiler|0xA1
+★ Grimmjow|Iwakura 777
+Stealth Pointer|0x01
+Rukia ||Otaku [侍]
+Daemonx.v2|Syscall
+Kurapika|Hashibira ☾
+Stack.sys|Relay
+Albedo|Shinigami
+Trap.dev|Subnet
+✦ Netero|Twilight 404
+Relay Cracker|0x55
+Yuki ||Kageyama [黒]
+Daemon|Vortex 0x13
+Chuuya 蒼|Kaze
+Static.pgp|Gateway
+Takasugi 闇|Kuroo
+Octal ·|Specter
+Katsura|Gojo
+Trust|Tunnel
+Rebecca ·|Sama [猫]
+Live|Firewall
+✿ Alphonse|Hashibira 404
+Token|Pulse 0x0D0A
+★ Johan|Kuro 99
+Hard|Socket
+Haru //|Spiegel [紅]
+Glitch ||Arch
+Denji|Agatsuma ☾
+Grep Shell|0xCAFE
+Kishibe 魂|Trafalgar
+Cold ·|Root
+Yoko ·|Kuro [影]
+Null.ssh|Initrd
+✿ Erwin|Tamashii JP
+Nyx|Overflow 0xD3
+Atsushi|Okabe ☾
+Quantum|Ring0
+Dabi ·|Oni [夜]
+Wraith.x64|Interrupt
+✿ Izaya|Kuro XL
+Back|Carbon
+Ulquiorra 狐|Kocho
+Daemonx.v2|DevNull
+Akame ||Kurosaki [蒼]
+Stealth|Compiler
+Mikasa //|Oikawa [夜]
+Cobalt|Zero 0x2A
+Winry 凪|Neko
+Nmap //|Hasher
+Haru 鬼|Wired
+Hex Bash|0xCAFE
+Juuzou ·|Hollow [雪]
+Hard|Carbon
+Kenshin|Hyuga
+Stack.tor|Seeker
+⛩ Gaara|Oni JP
+Shell ::|Zero
+Mash //|Kitsune [風]
+Fault ||Scheduler
+Jinwoo|Okkotsu
+Nano Probe|0xCC
+Toji 風|Phantom
+Shell ||Encoder
+✿ Greed|Kyoto 99
+Packet.x64|Firewall
+Starrk|Okkotsu
+Cyber ||Auditor
+Igris|Kocho ⚡
+Chroot Nix|0xFF
+Garou|Shinjuku ✿
+Mesh|OpenBSD 0x90
+Tatsuya //|Kuro [神]
+Void|Sector 0xCD80
+Guts|Neko
+Trace|Circuit
+Kaito 龍|Roronoa
+Hook|Carbon 0x1F
+Turbo|Abyss
+Daemonx|Proxy
+Tenma ||Geass [焔]
+Relay Onyx|0x0A
+Haru 桜|Yume
+Grid Loopback|0x9090
+Kisuke 忍|Roronoa
+Cyber|Phantom 0x00
+Makishima|Elric
+Trace.sec|Cobalt
+★ Yuki|Dazai EX
+Specter|Panic 0xFEED
+Albedo|Midnight
+Grid.dev|Trace
+Arima|Ackerman
+Stealth ::|Firewall
+Saitama|Bokuto ✦
+Silent|OpenBSD
+Kagura 魂|Shibuya
+Sub.sec|Kernel
+Kamui 雷|Twilight
+Cache Console|0xC0DE
+Sora|Tamashii
+Vector|Shellcode
+⛩ Byakuya|Zoldyck 99
+Vex.tty0|Interrupt
+✦ Geto|NeoTokyo 07
+Crimson Root|0x1F
+Hange|Yuki
+Echo|Gentoo
+Madoka|Midnight ★
+Fault|Zsh
+⛩ Lelouch|Roronoa 02
+Dev.bin|One
+Asta ·|Nakahara [霧]
+Loop|Subnet 0xCD80
+Violet|Makise
+Drift|Machine 0xE7
+✦ Kaguya|Senju 02
+Hash|Phantom
+Chrollo ·|Umi [零]
+Frost ::|Horizon
+Yuji|Tokyo
+Sigma|Packet
+Lain ·|Itadori [焔]
+Lock ::|Packet
+☾ Tanya|Sensei 404
+Over|Segment
+Netero //|Portgas [忍]
+Bin.bin|Keygen
+Grimmjow ·|Neko [桜]
+Ghost ·|Bytecode
+Bishamon 星|Ryuguji
+Syntax Node|0x55
+Kafka|Nara
+Grid Machine|0x55
+David 凪|Vinsmoke
+Lib.ring0|Pulse
+Mami ||Kun [狐]
+Gate|Disasm 0xFF
+✦ Mami|Mugen 02
+Nano POSIX|0x8080
+Madara //|Akihabara [桜]
+Static Breaker|0x3F
+Kanao|Otaku ⛩
+Cold|Vim 0x2A
+Sebastian 猫|Uzumaki
+Block.sec|Crackme
+Nia|Bokuto ⛩
+Ghostly Keygen|0x3F
+Kogami ||Kaze [雪]
+Daemon ·|Arch
+Nero ||Kage [剣]
+Ghostly|Drift 0xBAAD
+Yami 忍|Uchiha
+Payload.bin|Horizon
+⛩ Fern|Portgas 02
+Core Carbon|0x42
+✦ Feitan|Moonlight 24
+Dev|Panic
+Homura|Kori ⛩
+Pulse|Neovim 0x01
+✦ Luffy|Hatake 02
+Ping ||Plan9
+Mako|Solstice ☾
+Syntax|Syscall
+Garou 月|Kenma
+Root Firmware|0xBAAD
+Haru 夜|Tokito
+Socket Gentoo|0xEF
+Chrollo|Shinigami
+Probe Cipher|0xD3
+Shikamaru 雪|Sama
+Key Gateway|0xDEAD
+☾ Mello|Tokyo OVA
+Bin.x64|Exploit
+Mina|Spiegel ✦
+Node ::|Specter
+★ Yor|Solstice 777
+Void.bin|Wraith
+Gojo 夜|Agatsuma
+Vortex Linux|0xBEEF
+Meliodas|Hatake ⚡
+Heap.tty0|Pointer
+Yami 黒|Eclipse
+Dark ||Gentoo
+Toji|Mugen ⚡
+Binary|Encoder
+Rebecca ||Kenma [風]
+Cobalt Zsh|0x80
+Homura|Elric ⚡
+Signal ::|Watcher
+Araragi 月|Tokyo
+Static.v2|Scheduler
+Lucy|Twilight
+Obsidian|Subnet
+✦ Todoroki|Twilight 404
+Byte Backdoor|0xBAAD
+Tatsumi 夢|Shiro
+Block Subnet|0x7F
+Kogami|Kaze ★
+Fork|Null
+Araragi ·|Oikawa [雷]
+Awk //|Seeker
+Gintoki|Hyuga
+Obsidian|Crackme
+Stark 零|Makise
+Glitch|Zero 0x2A
+Ging|Nara ☾
+Trust|Scheduler
+☾ Gray|Nara 02
+Neon Scheduler|0xCC
+Nezuko|Yagami
+Over.x64|Crackme
+Kyoko //|San [雷]
+Arc|OpenBSD
+Shiro ||Hanagaki [龍]
+Chrome|Abyss 0xC0DE
+Alice|Twilight ✦
+Syntax|Bash
+Tsukasa ·|Yeager [雨]
+Buffer|Backdoor 0xA1
+Loid|Tengu ✦
+Deep|Gateway
+Kite 神|Shinjuku
+Lock.sys|Matrix
+Baki|Otaku ☾
+Obsidian ·|Vector
+Katsura|Ronin
+Thread|Console 0x1F
+Garou //|NeoTokyo [夢]
+Heap.ssh|Node
+Alice 虚|Shinazugawa
+Stack //|Auditor
+Loid|Abyss ⛩
+Shell|Vector 0x90
+Kaneki //|Kokoro [雪]
+Probe|Gateway
+Asta 雨|Mugen
+Jump ·|Matrix
+Hijikata 風|Ryuguji
+Trust.v2|POSIX
+Kaguya|Twilight
+Socket|Auditor
+Sayaka ||Lamperouge [黒]
+Ghost Overflow|0x41
+Akutagawa|Kenma
+Root|Linux 0x0D0A
+Asta|Okabe ☾
+Thread|Sandbox 0xC0
+✿ Yukine|Agatsuma XL
+Byte|Linker 0xFEED
+Nagato //|Sano [猫]
+Patch ·|Obsidian
+Zenitsu|Oikawa ⚡
+Syntax|Packet
+Hiei|Tamashii
+Sudo|Vortex
+Nero 霧|Kyoto
+Null ·|Seeker
+Zeref 神|Hyuga
+Zero|Abyss 0x42
+Byakuya|Wired
+Token One|0x01
+Kakashi ·|Hollow [忍]
+Kernel.sys|Root
+Nezuko|Kocho
+Null|Watcher
+Rei //|Shinobi [紅]
+Packet.dev|Subnet
+Turbo|Shinigami ⚡
+Root Localhost|0x80
+Hisoka|Uzumaki
+Loop Gateway|0x07
+Meliodas|Chan ☾
+Neon Fuzzer|0x404
+Alice|Valkyrie
+Beacon //|Shadow
+Dabi|Valkyrie
+Ping|Trace 0x404
+⚡ Gogol|Tsuki 02
+Chroot|Tmux
+Itachi 雪|Setsuna
+Frost Tunnel|0x01
+✦ Yuno|Kyomu EX
+Frost|Payload 0x07
+Choso 風|Hoshi
+Back|Scanner 0xD3
+Yoru 侍|Nakahara
+Bin.ring0|Debugger
+Minato 龍|Kori
+Root //|Payload
+Eto|Spiegel ☾
+Port|Wire
+⛩ Obito|Gojo OVA
+Kernel|Socket 0xCC
+✦ Genos|Kori 24
+Void Packet|0x0F
+☾ Hijikata|Phantom 404
+Hex ::|Ghost
+Stark|Abyss ⚡
+Syscall ·|Payload
+Thorfinn|Tengu
+Buffer Beacon|0x90
+Shunsui|Kurosaki
+Fault|Wire
+Kuro|Yagami
+Pipe.dev|Seeker
+Jinwoo|Okabe
+Glitch|Handler
+Haru //|Shinazugawa [猫]
+Byte.ring0|Relay
+Asuka|Donquixote
+Pipe|Subnet 0x13
+Shizuo 影|Sora
+Live ::|Disasm
+Mami|Reaper
+Cyber|Node
+Quanxi|Ackerman
+Frame|Bootloader
+★ Okarun|Otaku 24
+Sigma|Crackme 0x0F
+Inuyasha 桜|Setsuna
+Hook|Shadow
+★ Gogol|Kamado 99
+Alpha|Initrd
+Madara 神|Twilight
+Sys.ring0|Compiler
+Ohma|Mugen
+Salt|Drift
+Nia 夢|San
+Nmap|Firewall 0xC0
+Asta 猫|Kenma
+Daemon Trace|0xFF
+Momo 夢|Sensei
+Panic.dev|Rootfs
+Mako|Abyss ⚡
+Salt.tty0|Carbon
+Akira|Akaashi
+Core.dev|Loopback
+Senku ||Shinobi [凪]
+Shadow|Runner
+✿ Escanor|Lawliet 07
+Under.eof|Allocator
+Zoro|Starfall ✿
+Delta|Seeker 0xE7
+Ichigo|Agatsuma ⛩
+Vex Terminal|0x41
+Aki ||Kenma [風]
+Grep|Payload 0x0D0A
+Mine|Tengu ⛩
+Stack|Abyss 0xCAFE
+Momo 氷|Chan
+Tor.sys|Shellcode
+Fern|Shiro
+Edge ·|Wire
+Kiyotaka|Tamashii ☾
+Cache ·|Terminal
+Near ·|Kusanagi [侍]
+Rogue Fuzzer|0x7F
+Akame ||Zoldyck [夢]
+Vault Bootloader|0xB4
+★ Sukuna|Shinobi 404
+Lib.tty0|Sandbox
+Akame 蒼|Shinobi
+Stack.sec|Carbon
+Kaito 雨|Kuro
+Pulse //|Carbon
+Mereoleona|Uzumaki
+Phantom.sec|Gateway
+✦ Chrollo|Neko EX
+Shadow ::|Grid
+✿ Armin|Starfall 07
+Micro //|Runner
+Choso 凪|Shinigami
+Byte|Shellcode
+Ban 霧|Raiden
+Onyx|Register 0xCAFE
+Sebastian|Kage
+Glitch.x64|Cracker
+★ Muichiro|Yuki 24
+Dead|OpenBSD
+Kaneki|Agatsuma ✿
+Quantum ·|Encoder
+Satsuki 零|Kuro
+Raw ·|Ring0
+Dororo 龍|Satou
+Jump Spoofer|0xC0
+⛩ Dante|Twilight OVA
+Daemonx|Ring0
+Okita //|Oikawa [零]
+Drift|Carbon 0x8080
+Eris 雷|Donquixote
+Cipher|Silicon
+Askeladd|Tokito
+Hash.bin|Hasher
+Stark //|Oikawa [猫]
+Phantom.sys|Hasher
+⛩ Armin|Satou 99
+Gate Bash|0x13
+Hijikata //|Yume [雷]
+Raw|Hasher 0x1337
+Eren //|Phantom [光]
+Mirror|Fuzzer
+Kaito|Kenma
+Tor|DevNull
+Kisuke 零|Gojo
+Crimson|Sector
+Mine ||Kamado [剣]
+Buffer ||Wraith
+Akame ||Hanagaki [虚]
+Syntax|POSIX
+Grimmjow|Valkyrie
+Byte|Kernel 0xE7
+✿ Shinji|Kyomu 07
+Frame|Tmux 0x2A
+⛩ Jinwoo|Nocturne XL
+Hook ||Relay
+Shigeo|Yume
+Nano|Disasm 0xC0DE
+Kaguya|Briefs ✦
+Sigma Cluster|0xFF
+Mereoleona 夜|Kori
+Core ::|Terminal
+Dante|Kamado
+Delta Null|0xDEAD
+Ban|Kurosaki ☾
+Probe Protocol|0x777
+Sukuna ·|Sano [雪]
+Hash //|Chrome
+Araragi|Lamperouge
+Edge Ring0|0xEF
+Yujiro 剣|Elric
+Onion.sys|Relay
+Denji|Starfall
+Root.sys|Ring0
+Vash 神|Okkotsu
+Route.ring0|POSIX
+Hange ||Osaka [紅]
+Trap Spoofer|0xA1
+Kenshin ·|Akaashi [侍]
+Token|Auditor 0x7F
+Fyodor|Chan ⛩
+Echo|Matrix
+Subaru|Phantom
+Nano|Drift
+Chahae|Hashibira ✿
+Obsidian|Overflow
+✦ Akame|Yuki 777
+Glitch ·|Bash
+Kaguya|Zenin
+Thread.dev|Wire
+Choso 蒼|Spiegel
+Buffer //|Horizon
+Sagiri|Kitsune ⛩
+Cert|Backdoor 0x13
+Mereoleona ||Sano [雷]
+Stack ||Sandbox
+Meruem ||Valkyrie [光]
+Onyx //|Tunnel
+Tetsuo 虚|Otaku
+Mutex Drift|0x777
+Eris //|Okabe [剣]
+Route|Keygen 0xFF
+Shikamaru 影|Kocho
+Root ·|Plan9
+Asta 忍|Uzumaki
+Under.bin|Subnet
+Hiei|Phantom
+Krypt|Daemon
+☾ Saito|Kurosaki 777
+Loop|Syscall 0xE7
+☾ Stark|Sapporo EX
+Token ||Shadow
+Tsukasa ·|Rengoku [桜]
+Void ::|Overflow
+Obito|Senpai ✦
+Panic|Vortex 0xBEEF
+Sagiri 闇|Roronoa
+Prism|Beacon
+Turbo|Sama ⚡
+Gate|Shadow
+✿ Jellal|Kaze 02
+Core ::|Bootloader
+Kojiro ·|Domain [霧]
+Side Breaker|0xBEEF
+Trafalgar 光|Nara
+Specter //|Probe
+✦ Araragi|Yagami JP
+Deep|Overflow
+Sagiri|Gojo
+Ash.v2|Nix
+Yato|Oni
+Sys|Sandbox
+Shunsui ·|San [星]
+Patch|Packet
+Fyodor ·|Hashibira [凪]
+Nyx|Spoofer
+Fyodor ||Roronoa [虚]
+Patch ·|Fuzzer
+Homura 剣|Zero
+Stack ||Loopback
+Eris|Bokuto
+Cache|Keygen 0xCAFE
+Kagura ||Yume [猫]
+Arc ||Bytecode
+Anya|Hoshi ✿
+Lib|Compiler
+Killua 雨|Otaku
+Trace ||Fuzzer
+✦ Shiro|Satou OVA
+Cobalt OpenBSD|0x1337
+Akutagawa|Sensei
+Dead ::|TTY0
+Dabi 蒼|Kokoro
+Phantom.tor|Node
+Erza //|Shinigami [星]
+Over Carbon|0xE7
+Inuyasha 月|Eclipse
+Proxy|Vector 0x1F
+Madoka ||Gojo [雪]
+Daemonx|Circuit
+Hyakkimaru //|Zenin [風]
+ZeroDay Drift|0xD3
+Katsura|Solstice ★
+Trust Scanner|0xF0
+Tetsuo //|Makise [霧]
+Lock|Segment
+Sesshomaru 夜|Kageyama
+Phantom|Tmux
+Jinwoo 剣|Oikawa
+Neon ::|Drift
+Okarun 雪|Hollow
+Gate|Zero 0x9090
+Shinobu //|Donquixote [夢]
+Shard.v2|Breaker
+Gojo|Twilight
+Nonce.sys|Shell
+Yujiro ||Sama [月]
+Mutex.x64|Register
+Meliodas|Uzumaki ⛩
+Core Wraith|0xABCD
+★ Madara|Kuro 07
+Delta|Bytecode 0xABCD
+Johan|Shinobi
+Obsidian|POSIX
+Kagura|Senju ★
+Probe.v2|Probe
+Yor|Trafalgar
+Entropy //|Spoofer
+Himmel ·|Oni [鬼]
+Opcode|Console 0x01
+Violet 剣|Kocho
+Omega|Socket 0x9090
+Choso|San ★
+Krypt //|Subnet
+Akutagawa ||Kuro [霧]
+Relay|Compiler
+Mako ||Kori [忍]
+Edge.sys|Vector
+Turbo ||Bokuto [夜]
+Phantom|Crackme
+Homura //|Kurosaki [月]
+Onion ||Compiler
+Yukine|Shinjuku
+Payload Firewall|0xFF
+Frieren 雷|Hashibira
+Pipe Operator|0x404
+⛩ Kokushibo|Hinata OVA
+Netcat ||Panic
+Akaza|Chan
+Drift ·|Sniffer
+Eren 影|Kuroo
+Gate|Protocol
+Hyakkimaru|Phantom ✦
+Lock //|Linux
+Chuuya 闇|Reaper
+Net|Grid 0xC0DE
+★ Uta|Donquixote 99
+Cert Breaker|0xFEED
+⚡ Ulquiorra|Kyoto 02
+Onion|Drift 0x90
+Killua|Geass
+Vortex|Firmware 0x80
+Sukuna|Bokuto ✿
+Beacon|Spoofer 0x0A
+Dororo|Donquixote ✦
+Fork //|Packet
+Sagiri 剣|Wired
+Lock ·|Rootfs
+Tsunade|Portgas ★
+Opcode ·|Trace
+Mash|Rengoku ☾
+Heap|Obsidian
+Fyodor|Kyomu
+Drift.x64|Chrome
+Askeladd ·|Shinjuku [黒]
+Pipe|TTY0
+✿ Sanji|Itadori JP
+Chrome Parser|0x9090
+Igris|Valkyrie ⚡
+Cipher.ssh|Payload
+Satsuki|Kage
+Crimson Cracker|0x9090
+✦ Stark|Ronin 24
+Static|Gateway 0xDEAD
+Escanor ||Zoldyck [雷]
+Packet|Shell
+Frieren 雨|Lawliet
+Sigma.sys|Systemd
+Nagato 夜|Geass
+Gate Scanner|0x0D0A
+Mikasa ||Kenma [星]
+Dark|Relay 0x0A
+Katsura 猫|Ryuguji
+Net|Drift 0x3F
+Saitama|Kuro ⚡
+Cert Linux|0xF0
+Satsuki //|Tengu [侍]
+Phantom Circuit|0xABCD
+Yukine 蒼|Akihabara
+Route|TTY0 0x0F
+Haru|Ame ✿
+Omega Tmux|0x90
+✿ Garou|Yami 02
+Frame Shadow|0x64
+⚡ Yuno|Osaka 404
+Prism|Encoder
+Saito|Valkyrie ☾
+Netcat ·|Bytecode
+✦ Yuki|Mugen 777
+Ping.sys|Cracker
+Itachi 夢|Ryuguji
+Omega|Nix 0xFFFF
+Dante|Tomioka
+Zero Null|0x1337
+Inuyasha|Senju ★
+Cert ·|Netfilter
+⛩ Akira|Zero JP
+Core.sec|Backdoor
+Illumi 星|Hollow
+Jump.bin|Bytecode
+Gabimaru 夢|Kyomu
+Pipe|Drift
+Eris|Senju ⚡
+Cache.v2|Daemon
+✿ Garou|Senpai 07
+Shard Daemon|0xA1
+Stark ·|Hinata [蒼]
+Shard|Rootfs 0x404
+Eugeo 焔|Trafalgar
+Octal|Null
+Emilia|Hashibira ★
+Omega.eof|Keygen
+Akira|Nocturne ☾
+Sys ::|Nix
+Obito 桜|Uchiha
+Cobalt|Terminal 0x0D0A
+Eren ·|Tamashii [忍]
+Mesh.eof|Rootfs
+✿ Nero|Moonlight JP
+Grep ·|Glitch
+Hiei //|Valkyrie [夢]
+Specter|Gentoo 0xCC
+★ Uta|Kyomu 404
+Patch|Encoder
+Okabe|Kurosaki ★
+Token|Interrupt 0xCD80
+Zenitsu 月|San
+Neon|Watcher 0x07
+Yami|Yuki ☾
+Wraith Daemon|0xA1
+Vergil|Gojo
+Grid Root|0x0A
+Quanxi|Nocturne ✿
+Proxy|Linux 0xB4
+Yoruichi|Chan
+Silent ||Abyss
+✿ Ayanokoji|Roronoa 404
+Cold|Drift 0xCD80
+Inosuke|Shibuya ⚡
+Frame.tty0|Debugger
+☾ Zoro|Otaku 99
+Alpha|Gateway
+Mikasa|Uzumaki ✿
+Live Gentoo|0x8080
+★ Noelle|Gojo 07
+Null Keygen|0x64
+Yor //|Roronoa [夢]
+Binary ::|Bash
+Edward //|Shinazugawa [焔]
+Mesh|Segment
+Ban|Ackerman ★
+Key|Shellcode 0xA1
+Sora|Uchiha
+Cipher Linker|0x3F
+Armin|Kyomu
+Awk.ring0|Plan9
+Rengoku 虚|Yume
+Trace|Firmware 0x00
+Himmel 零|Tokyo
+Nano ·|Linker
+Kagome|Shinazugawa
+Dev.tor|Overflow
+Gaara|Ryuguji
+Shard ||Sandbox
+Mello|Kyomu ⛩
+Proxy //|Obsidian
+Ichigo|Lamperouge
+Kernel|Bash
+⚡ Kojiro|Setsuna OVA
+Jump.sys|Firmware
+Vash|Kuroo ★
+Vortex|Probe
+⛩ Greed|Mugen OVA
+Deep //|Firewall
+Batou ·|Nakahara [凪]
+Lock|Proxy
+☾ Ciel|Kage 02
+Hard.v2|Bootloader
+Todoroki|Shibuya ☾
+Mirror Register|0x1F
+Kiyotaka|Neko
+Fault Operator|0xC0
+Rei|Nocturne
+Back Grid|0xFEED
+Katsura ||Yume [雪]
+Wraith.tty0|Rootfs
+Shigeo ·|Chan [氷]
+Onyx //|Backdoor
+Asta 蒼|Tomioka
+Shadow.x64|Cobalt
+Tsunade 霧|Matsuno
+Onyx.sys|Zsh
+☾ Hange|Yuki OVA
+Sigma|Allocator
+Winry|Phantom ⛩
+Mesh.pgp|Netrunner
+Edward 桜|Kokoro
+Syscall|Panic 0xBAAD
+Gray //|Tokyo [零]
+Prism|Nix 0x07
+Kogami|Domain ☾
+Vector ::|Circuit
+Gray|Geass ☾
+Vortex|Disasm
+Aizen 月|Iwakura
+Lock|Pointer 0x3F
+Ciel 雨|Setsuna
+Mesh Ghost|0xBEEF
+Chuuya|Kurosaki
+Route.ssh|Phantom
+Kaito //|Uzumaki [狐]
+Hex Gateway|0xCC
+Mikasa 影|Ackerman
+Prism|Scheduler
+✦ Mash|Matsuno EX
+Rogue.ring0|Sandbox
+Starrk|Spiegel ✦
+Crimson.v2|Silicon
+★ Genos|Wired XL
+Nonce ||Rootfs
+Denji|Akihabara ⚡
+Trust Arch|0x00
+Ren ||Kyoto [影]
+Key|Operator 0xEF
+Gon ·|Sapporo [虚]
+Back|Circuit
+Kurisu 影|Ame
+Frame Sniffer|0x00
+Ayanokoji|Okkotsu ★
+Beacon //|Machine
+Reno|Abyss ✦
+Zero|Beacon
+⚡ Noelle|Roronoa 02
+Sigma Loopback|0xE7
+Arima|Solstice
+Mirror|Interrupt
+Okita|Mugen
+Alpha.pgp|Zsh
+Batou ·|Baji [凪]
+Boot|Abyss
+Sinon|Sano ★
+Edge|Protocol
+✦ Gaara|Setsuna XL
+Lock Localhost|0x777
+Jinshi|Moonlight ⛩
+Loop|Specter 0x41
+Fyodor 霧|Yuki
+Mirror Beacon|0xBAAD
+Lucy 凪|Nakahara
+Vortex|Packet
+Kojiro ·|Sora [黒]
+Mutex.ring0|Sector
+Ulquiorra|Shinobi
+Live.pgp|OpenBSD
+Makishima 虚|Yuki
+Vault Crackme|0xDEAD
+⚡ Giyu|NeoTokyo 777
+Sys Breaker|0xC0
+Nero|Dazai
+Thread ::|Root
+Sora|Geass ✿
+Live //|TTY0
+Eren 剣|Kyoto
+Relay|Node 0x1337
+⛩ Kisuke|Uzumaki XL
+Daemonx|Payload
+☾ Gintoki|Trafalgar OVA
+Buffer|OpenBSD
+✿ Ainz|Kurosaki 777
+Jump|Bytecode 0xCC
+Jinshi ·|Moonlight [虚]
+Crimson Proxy|0x00
+☾ Sukuna|Kuro 404
+Obsidian ||Grid
+Yoru|Itadori ☾
+Wraith ::|DevNull
+Gray ||NeoTokyo [紅]
+Crimson Interrupt|0x80
+Hisoka //|San [夜]

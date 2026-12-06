@@ -1,0 +1,12 @@
+README.md
+check_tdata.py
+pyproject.toml
+telegram_cli/__init__.py
+telegram_cli/app.py
+telegram_cli/ui.py
+telegram_session_suite.egg-info/PKG-INFO
+telegram_session_suite.egg-info/SOURCES.txt
+telegram_session_suite.egg-info/dependency_links.txt
+telegram_session_suite.egg-info/entry_points.txt
+telegram_session_suite.egg-info/requires.txt
+telegram_session_suite.egg-info/top_level.txt

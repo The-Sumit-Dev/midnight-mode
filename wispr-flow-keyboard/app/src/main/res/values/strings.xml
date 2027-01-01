@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wispr Flow Keyboard</string>
+    <string name="ime_name">Wispr Flow Voice</string>
+    <string name="ime_subtype_voice">Wispr Flow Voice</string>
+    <string name="setup_subtitle">Use Wispr Flow directly from your keyboard without floating overlays or Accessibility permissions.</string>
+
+    <string name="status_tap_to_speak">Tap mic to dictate with Wispr Flow</string>
+    <string name="status_connecting">Connecting to Wispr Flow…</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_processing">Transcribing…</string>
+    <string name="status_mic_permission_needed">Microphone permission needed</string>
+    <string name="status_wispr_missing">Patched Wispr Flow app not detected</string>
+
+    <string name="key_space">Wispr Flow</string>
+    <string name="btn_grant_mic">1. Grant Microphone Permission</string>
+    <string name="btn_enable_ime">2. Enable Wispr Flow Keyboard</string>
+    <string name="btn_select_ime">3. Switch to Wispr Flow Keyboard</string>
+
+    <string name="cd_mic">Start or stop voice dictation</string>
+    <string name="cd_switch_keyboard">Switch keyboard</string>
+    <string name="cd_settings">Keyboard settings</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_enter">Enter</string>
+</resources>
